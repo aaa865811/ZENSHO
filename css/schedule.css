@@ -1,0 +1,216 @@
+/* Schedule page only. Keep the existing site.css and header.css unchanged. */
+.exam-schedule-page {
+  --schedule-accent: var(--exam-accent, #235a9f);
+  --schedule-dark: var(--exam-accent-dark, #184579);
+  --schedule-line: #d8e1ec;
+  --schedule-muted: #596679;
+  font-family: "BIZ UDGothic", "Yu Gothic", "Hiragino Kaku Gothic ProN", "Noto Sans CJK JP", sans-serif;
+  color: #202b3b;
+  line-height: 1.65;
+  background: #fff;
+}
+.exam-schedule-page .schedule-root { padding-top: 80px; }
+.exam-schedule-page .schedule-hero { display: block; padding: 0; margin: 0; }
+.exam-schedule-page .schedule-hero .hero {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 42px 0 38px;
+}
+.exam-schedule-page .schedule-hero h1 { font-size: clamp(1.7rem, 3.7vw, 2.65rem); }
+.exam-schedule-page .schedule-hero .lead { font-size: 1rem; margin-top: 12px; }
+.exam-schedule-page .schedule-main {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 28px 0 64px;
+}
+.exam-schedule-page .schedule-year,
+.exam-schedule-page .schedule-group,
+.exam-schedule-page #schedule-main { scroll-margin-top: 96px; }
+.exam-schedule-page .schedule-years {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 32px;
+}
+.exam-schedule-page .schedule-year-link {
+  display: block;
+  padding: 12px 18px;
+  border: 1px solid var(--schedule-line);
+  background: #fff;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--schedule-dark);
+  text-align: center;
+  text-decoration: none;
+}
+.exam-schedule-page .schedule-year-link span { display: block; font-weight: 400; font-size: .8rem; }
+.exam-schedule-page .schedule-year-link--primary { background: var(--schedule-dark); color: #fff; border-color: var(--schedule-dark); }
+.exam-schedule-page .schedule-year-link:not(.schedule-year-link--primary):hover { background: #f0f5fb; }
+.exam-schedule-page .schedule-year { margin-bottom: 40px; }
+.exam-schedule-page .schedule-section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  padding-bottom: 9px;
+  margin-bottom: 18px;
+  border-bottom: 3px solid var(--schedule-accent);
+}
+.exam-schedule-page .schedule-section-heading h2 { margin: 0; font-size: clamp(1.3rem, 2.6vw, 1.6rem); line-height: 1.45; }
+.exam-schedule-page .schedule-section-heading > span { color: var(--schedule-muted); font-size: .84rem; }
+.exam-schedule-page .schedule-source-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 26px;
+  border: 1px solid var(--schedule-line);
+  border-left: 4px solid var(--schedule-accent);
+  border-radius: 8px;
+  padding: 20px 22px;
+  background: #f7faff;
+}
+.exam-schedule-page .schedule-source-card h3 { font-size: 1.08rem; margin: 0 0 8px; }
+.exam-schedule-page .schedule-source-card p { margin: 0; }
+.exam-schedule-page .schedule-source-credit { color: var(--schedule-muted); font-size: .8rem; padding-top: 8px; }
+.exam-schedule-page .schedule-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex: 0 0 auto;
+  min-height: 46px;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: .9rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--schedule-dark);
+  text-decoration: none;
+}
+.exam-schedule-page .schedule-button:hover { background: var(--schedule-accent); }
+.exam-schedule-page .schedule-reference-note { color: var(--schedule-muted); font-size: .9rem; margin: 0 0 14px; }
+.exam-schedule-page .schedule-jump {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.exam-schedule-page .schedule-jump a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 46px;
+  padding: 8px 10px;
+  border: 1px solid var(--schedule-line);
+  border-radius: 6px;
+  color: var(--schedule-dark);
+  background: #fff;
+  font-size: .85rem;
+  font-weight: 700;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+.exam-schedule-page .schedule-jump a:hover { background: #eaf2fc; }
+.exam-schedule-page .schedule-format-note { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: .78rem; color: var(--schedule-muted); margin: 0 0 20px; }
+.exam-schedule-page .schedule-group { margin: 0 0 26px; }
+.exam-schedule-page .schedule-group h3 {
+  padding: 10px 13px;
+  margin: 0;
+  border-left: 4px solid var(--schedule-accent);
+  background: #eaf2fc;
+  color: var(--schedule-dark);
+  font-size: 1.05rem;
+  line-height: 1.45;
+  border-radius: 4px 4px 0 0;
+}
+.exam-schedule-page .schedule-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .88rem; }
+.exam-schedule-page .schedule-col-round { width: 10%; }
+.exam-schedule-page .schedule-col-subject { width: 19%; }
+.exam-schedule-page .schedule-col-mode { width: 11%; }
+.exam-schedule-page .schedule-col-date { width: 30%; }
+.exam-schedule-page .schedule-table th,
+.exam-schedule-page .schedule-table td { padding: 12px 11px; border: 1px solid var(--schedule-line); text-align: left; vertical-align: middle; overflow-wrap: anywhere; }
+.exam-schedule-page .schedule-table thead th { background: #f5f7fa; font-weight: 700; color: #465568; font-size: .79rem; text-align: center; }
+.exam-schedule-page .schedule-table tbody th { font-weight: 700; }
+.exam-schedule-page .schedule-table tbody tr:nth-child(even) { background: #fafbfd; }
+.exam-schedule-page .schedule-table tbody td:nth-child(3) { text-align: center; }
+.exam-schedule-page .schedule-exam-date { font-weight: 700; color: #203b59; }
+.exam-schedule-page .schedule-apply-date { color: #414d5e; }
+.exam-schedule-page .schedule-table time { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.exam-schedule-page .schedule-mode { display: inline-block; border-radius: 4px; padding: 3px 6px; font-size: .76rem; font-weight: 700; line-height: 1.4; }
+.exam-schedule-page .schedule-mode--pbt { background: #e6eef9; color: #184579; }
+.exam-schedule-page .schedule-mode--cbt { background: #e6f4ec; color: #226645; }
+.exam-schedule-page .schedule-mode--mark { background: #edf0f4; color: #475569; }
+.exam-schedule-page .schedule-source { margin: 20px 0 0; padding: 15px 18px; border: 1px solid var(--schedule-line); border-radius: 6px; background: #f8fafc; font-size: .87rem; }
+.exam-schedule-page .schedule-source p { margin: 4px 0; }
+.exam-schedule-page .schedule-notes { padding-top: 4px; }
+.exam-schedule-page .schedule-notes h2 { font-size: 1.25rem; padding-bottom: 8px; margin-bottom: 14px; border-bottom: 1px solid var(--schedule-line); }
+.exam-schedule-page .schedule-notes ul { padding-left: 1.5em; margin-bottom: 12px; list-style: disc; }
+.exam-schedule-page .schedule-notes li { margin: 6px 0; }
+.exam-schedule-page .schedule-notes a, .exam-schedule-page .schedule-source a { text-decoration: underline; text-underline-offset: 3px; }
+.exam-schedule-page .schedule-skip { position: fixed; top: 8px; left: 12px; z-index: 1200; transform: translateY(-180%); background: #fff; color: #184579; padding: 8px 14px; border: 2px solid #184579; }
+.exam-schedule-page .schedule-skip:focus { transform: none; }
+.exam-schedule-page a:focus-visible, .exam-schedule-page button:focus-visible { outline: 3px solid #4577b8; outline-offset: 3px; }
+.exam-schedule-page .site-footer { margin-top: 0; }
+@media (max-width: 1024px) {
+  .exam-schedule-page .schedule-root { padding-top: 60px; }
+  .exam-schedule-page .schedule-year, .exam-schedule-page .schedule-group, .exam-schedule-page #schedule-main { scroll-margin-top: 76px; }
+  .exam-schedule-page .header__res > .logo { flex: 0 1 290px; width: min(65%, 290px); min-width: 0; margin-left: 10px; }
+  .exam-schedule-page .header__res .header__logo--img { width: 100%; max-height: 54px; object-fit: contain; }
+  .exam-schedule-page .header__res .burger { flex: 0 0 auto; padding: 0; background: none; border: 0; }
+}
+@media (max-width: 760px) {
+  .exam-schedule-page .schedule-hero .hero, .exam-schedule-page .schedule-main { width: calc(100% - 28px); }
+  .exam-schedule-page .schedule-hero .hero { padding: 28px 0 26px; }
+  .exam-schedule-page .schedule-main { padding: 20px 0 44px; }
+  .exam-schedule-page .schedule-years { gap: 8px; margin-bottom: 24px; }
+  .exam-schedule-page .schedule-year-link { padding: 10px 6px; font-size: 1rem; }
+  .exam-schedule-page .schedule-year-link span { font-size: .72rem; }
+  .exam-schedule-page .schedule-year { margin-bottom: 28px; }
+  .exam-schedule-page .schedule-section-heading { display: block; }
+  .exam-schedule-page .schedule-source-card { flex-direction: column; align-items: stretch; padding: 16px; gap: 14px; }
+  .exam-schedule-page .schedule-jump { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .exam-schedule-page .schedule-table, .exam-schedule-page .schedule-table tbody, .exam-schedule-page .schedule-table tr { display: block; }
+  .exam-schedule-page .schedule-table colgroup { display: none; }
+  .exam-schedule-page .schedule-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .exam-schedule-page .schedule-table tbody tr { padding: 12px 12px 10px; border: 1px solid var(--schedule-line); border-top: 0; }
+  .exam-schedule-page .schedule-table tbody th, .exam-schedule-page .schedule-table tbody td { display: grid; grid-template-columns: 6.6em minmax(0,1fr); gap: 5px 10px; align-items: baseline; border: 0; padding: 5px 0; text-align: left; }
+  .exam-schedule-page .schedule-table tbody th::before, .exam-schedule-page .schedule-table tbody td::before { content: attr(data-label); color: var(--schedule-muted); font-size: .76rem; font-weight: 400; }
+  .exam-schedule-page .schedule-table tbody td:nth-child(3) { text-align: left; }
+  .exam-schedule-page .schedule-mode { justify-self: start; }
+  .exam-schedule-page .schedule-exam-date, .exam-schedule-page .schedule-apply-date { font-size: .85rem; }
+  .exam-schedule-page .schedule-table td time { white-space: normal; }
+  .exam-schedule-page .schedule-table td.schedule-exam-date, .exam-schedule-page .schedule-table td.schedule-apply-date { display: block; padding-top: 8px; }
+  .exam-schedule-page .schedule-table td.schedule-exam-date::before, .exam-schedule-page .schedule-table td.schedule-apply-date::before { display: block; margin-bottom: 2px; }
+}
+@media print {
+  .exam-schedule-page .header, .exam-schedule-page .header__res, .exam-schedule-page .schedule-years, .exam-schedule-page .schedule-jump { display: none !important; }
+  .exam-schedule-page .schedule-root { padding: 0; }
+  .exam-schedule-page .schedule-main { width: 100%; }
+  .exam-schedule-page .schedule-group { break-inside: avoid; }
+}
+
+/* R9 schedule: period overview and four-column exam tables. */
+.exam-schedule-page .schedule-r9-jump { margin-top: 20px; }
+.exam-schedule-page .schedule-cbt-overview { margin: 24px 0 20px; }
+.exam-schedule-page .schedule-cbt-overview h3 { font-size: 1.08rem; margin: 0 0 10px; color: var(--schedule-dark); }
+.exam-schedule-page .schedule-cbt-periods { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 0 0 10px; }
+.exam-schedule-page .schedule-cbt-periods > div { border: 1px solid var(--schedule-line); border-top: 3px solid #438268; border-radius: 5px; padding: 12px 14px; background: #f6faf8; }
+.exam-schedule-page .schedule-cbt-periods dt { font-weight: 700; color: #226645; margin: 0 0 4px; }
+.exam-schedule-page .schedule-cbt-periods dd { font-weight: 700; margin: 0; font-size: .9rem; color: #203b59; }
+.exam-schedule-page .schedule-cbt-periods time { font-variant-numeric: tabular-nums; }
+.exam-schedule-page .schedule-table--r9 .schedule-col-round { width: 11%; }
+.exam-schedule-page .schedule-table--r9 .schedule-col-subject { width: 30%; }
+.exam-schedule-page .schedule-table--r9 .schedule-col-mode { width: 11%; }
+.exam-schedule-page .schedule-table--r9 .schedule-col-date { width: 48%; }
+.exam-schedule-page .schedule-table--r9 .schedule-period-label { display: inline-block; font-size: .75rem; font-weight: 400; color: var(--schedule-muted); margin-right: 4px; }
+@media (max-width: 760px) {
+  .exam-schedule-page .schedule-cbt-periods { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .exam-schedule-page .schedule-cbt-periods > div { padding: 10px; }
+  .exam-schedule-page .schedule-cbt-periods dd { font-size: .82rem; }
+}

@@ -717,7 +717,8 @@ svg {
 /*Reset and Base Styles*/
 
 body {
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  /*font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;*/
+  font-family: "BIZUDGothic";
   background-color: #ffffff;
   color: #333333;
   min-height: 100vh;
@@ -1090,7 +1091,8 @@ html {
 body {
   background-color: white;
   color: var(--color-gray-900);
-  font-family: var(--font-sans);
+  /*font-family: var(--font-sans);*/
+  font-family: "BIZUDGothic";
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -1435,7 +1437,7 @@ html {
   margin: 0;
   color: var(--exam-ink);
   background: #fff;
-  font-family: "BIZ UDPGothic", "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  font-family: "BIZ UDGothic", "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
   line-height: 1.85;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -1731,9 +1733,16 @@ html {
   font-weight: 700;
 }
 
+@counter-style fullwidth-decimal {
+  system: numeric;
+  symbols: "０" " １" "２" "３" "４" "５" "６" "７" "８" "９";
+  suffix: "．";
+}
+
 .exam-main .general-method ol {
   margin: 0;
-  padding-left: 1.4rem;
+  padding-left: 2rem;
+  list-style-type: fullwidth-decimal;
 }
 
 .exam-main .general-method li+li {
@@ -2554,7 +2563,7 @@ table.ledger .ledger-total td:nth-child(3n) {
   }
 }
 @media (min-width: 769px){
-  .res-ph{
+  .res-sp{
     display: none;
   }
 }
