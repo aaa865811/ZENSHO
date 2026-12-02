@@ -9,92 +9,14 @@
   <title>第17回 財務会計検定試験 解説</title>
   <link href="../../css/site.css" rel="stylesheet" />
   <link href="../../css/header.css" rel="stylesheet" />
+  <script src="../../js/main.js" defer></script>
+  <script src="../../includes/header.js" defer></script>
 </head>
 
 <body class="page-wrapper exam-learning-page bookkeeping-learning-page" id="top">
-  <header class="header">
-    <a class="logo" href="../../index.html">
-      <img alt="ロゴ" class="header__logo--img" src="../../img/ZenSho-PAST.png" />
-    </a>
-    <nav class="header__nav" id="header__nav">
-      <ul>
-        <li>
-          <a href="../index.html">
-            <span class="nav__en">全商検定</span>
-            <span class="nav__jp">過去問解説</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">GUIDELINES</span>
-            <span class="nav__jp">各検定の指針</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">INFORMATION</span>
-            <span class="nav__jp">進路情報</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">COLUMN</span>
-            <span class="nav__jp">コラム・その他</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">全商主催</span>
-            <span class="nav__jp">各競技大会について</span>
-          </a>
-        </li>
-      </ul>
-    </nav>
-  </header>
-  <header class="header__res">
-    <a class="logo" href="../../index.html">
-      <img alt="ロゴ" class="header__logo--img" height="auto" src="../../img/index_logo 1.png" width="auto" />
-    </a>
-    <nav class="header__nav">
-      <ul class="heder__nav--list">
-        <li>
-          <a href="../index.html">
-            <span class="nav__en">全商検定</span>
-            <span class="nav__jp">過去問解説</span>
-          </a>
-        </li>
-        <li>
-          <a href="works.html">
-            <span class="nav__en">GUIDELINES</span>
-            <span class="nav__jp">各検定の指針</span>
-          </a>
-        </li>
-        <li>
-          <a href="about.html">
-            <span class="nav__en">INFORMATION</span>
-            <span class="nav__jp">進路情報</span>
-          </a>
-        </li>
-        <li>
-          <a href="company.html">
-            <span class="nav__en">COLUMN</span>
-            <span class="nav__jp">コラム・その他</span>
-          </a>
-        </li>
-        <li>
-          <a href="contact.html">
-            <span class="nav__en">全商主催</span>
-            <span class="nav__jp">各競技大会について</span>
-          </a>
-        </li>
-      </ul>
-    </nav>
-    <div class="burger">
-      <div class="line1"></div>
-      <div class="line2"></div>
-      <div class="line3"></div>
-    </div>
-  </header>
+  <div data-include="header">
+  </div>
+
   <div id="root">
     <div class="app-container">
       <div class="content-wrapper">
@@ -352,7 +274,7 @@
               </blockquote>
               <div class="general-method">
                 <img src="../../img/asshukuPc.png" class="res-pc">
-                <img src="../../img/asshukuPh.png" class="res-ph">
+                <img src="../../img/asshukuPh.png" class="res-sp">
               </div>
               <p class="explanation-text">
                 国庫補助金を使用して購入した固定資産でも、取得原価は実際の金額（国庫補助金＋自己資金分）で計上されます。しかしながら、これをもとに減価償却を行っていくと、自己資金から支払っていない分まで損失に計上されてしまいます。そのため、「圧縮記帳」を行います。<br>
@@ -1958,7 +1880,6 @@
       <p class="footer-text">© 2026 全商関係hp. All Rights Reserved.</p>
     </div>
   </footer>
-  <script src="../../js/main.js"></script>
   <script>
     (() => {
       const topButton = document.getElementById('pageTopButton');
