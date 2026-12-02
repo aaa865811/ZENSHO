@@ -7,97 +7,13 @@
   <title>ZenSho-PAST</title>
   <link rel="stylesheet" href="css/index.css" />
   <link rel="stylesheet" href="css/header.css" />
+  <link rel="icon" href="img/favicon.png">
+  <script src="js/main.js" defer></script>
+  <script src="includes/header.js" defer></script>
 </head>
 
 <body class="page-wrapper">
-  <header class="header">
-    <a href="index.html" class="logo">
-      <img class="header__logo--img" src="img/ZenSho-PAST.png" alt="ロゴ" width="240px" height="auto" />
-    </a>
-    <nav class="header__nav" id="header__nav">
-      <ul>
-        <li>
-          <a href="explanation_pastexams/index.html">
-            <span class="nav__en">全商検定</span>
-            <span class="nav__jp">過去問解説</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">GUIDELINES</span>
-            <span class="nav__jp">各検定の指針</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">INFORMATION</span>
-            <span class="nav__jp">進路情報</span>
-          </a>
-        </li>
-        <li>
-          <a href="column/index.html">
-            <span class="nav__en">COLUMN</span>
-            <span class="nav__jp">コラム・その他</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">全商主催</span>
-            <span class="nav__jp">各競技大会について</span>
-          </a>
-        </li>
-      </ul>
-    </nav>
-  </header>
-
-  <!--
-  レスポンシブ
-  -->
-  <header class="header__res">
-    <script src="js/main.js"></script>
-    <a href="index.html" class="logo">
-      <img class="header__logo--img" src="img/ZenSho-PAST.png" alt="ロゴ" width="100%" height="auto" />
-    </a>
-    <nav class="header__nav">
-      <ul class="heder__nav--list">
-        <li>
-          <a href="explanation_pastexams/index.html">
-            <span class="nav__en">全商検定</span>
-            <span class="nav__jp">過去問解説</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">GUIDELINES</span>
-            <span class="nav__jp">各検定の指針</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">INFORMATION</span>
-            <span class="nav__jp">進路情報</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">COLUMN</span>
-            <span class="nav__jp">コラム・その他</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">全商主催</span>
-            <span class="nav__jp">各競技大会について</span>
-          </a>
-        </li>
-      </ul>
-    </nav>
-    <div class="burger">
-      <div class="line1"></div>
-      <div class="line2"></div>
-      <div class="line3"></div>
-    </div>
-  </header>
+  <div data-include="header"></div>
 
   <div class="content-container">
     <!-- 赤 -->
@@ -170,7 +86,6 @@
       <p class="footer-text">&copy; 2026 全商関係hp. All Rights Reserved.</p>
     </div>
   </footer>
-  <script src="main.js"></script>
 </body>
 
 </html>
