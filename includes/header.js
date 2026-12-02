@@ -52,7 +52,7 @@
   </header>
   <header class="header__res">
     <a class="logo" href="${root}index.html">
-      <img alt="ロゴ" class="header__logo--img" height="auto" src="${root}img/Zensho-PAST.png" width="auto" />
+      <img alt="ロゴ" class="header__logo--img" height="auto" src="${root}img/ZenSho-PAST.png" width="auto" />
     </a>
     <nav class="header__nav">
       <ul class="heder__nav--list">
