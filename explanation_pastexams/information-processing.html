@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="情報処理検定試験 新科目 サンプル問題 第２版 解説。令和8年3月公表のサンプル問題第２版に基づく学習用解説。" name="description"/>
+<title>情報処理検定試験 新科目 サンプル問題 第２版 解説</title>
+<link href="../../css/site.css" rel="stylesheet"/>
+<link href="../../css/header.css" rel="stylesheet"/>
+<style>
+.sample-subquestion {margin-block: 1.2rem; scroll-margin-top: 8rem;}
+.sample-subquestion .content-title-orange {font-size: inherit; font-weight: bold;}
+.sample-subquestion .answer-red-bold-underline {text-align: right; overflow-wrap: anywhere;}
+.question-nav.bookkeeping-question-nav {display: flex; flex-wrap: wrap; gap: .45rem;}
+.question-nav.bookkeeping-question-nav a {width: auto; max-width: 100%; height: auto; padding: .5em .8em; white-space: normal;}
+.exam-toc-questions {display: block;}
+.exam-toc-questions li {margin-bottom: .35rem;}
+.exam-toc-questions a {display: block; height: auto; width: auto; text-align: left; white-space: normal;}
+.exam-main pre, .exam-main .explanation-box-green {max-width: 100%;}
+.exam-main code {overflow-wrap: anywhere;}
+.exam-main table {max-width: 100%;}
+</style></head>
+<body class="page-wrapper exam-learning-page bookkeeping-learning-page" id="top">
+<header class="header">
+<a class="logo" href="../../index.html">
+<img alt="ロゴ" class="header__logo--img" src="../../img/ZenSho-PAST.png"/>
+</a>
+<nav class="header__nav" id="header__nav">
+<ul>
+<li>
+<a href="../index.html">
+<span class="nav__en">全商検定</span>
+<span class="nav__jp">過去問解説</span>
+</a>
+</li>
+<li>
+<a href="">
+<span class="nav__en">GUIDELINES</span>
+<span class="nav__jp">各検定の指針</span>
+</a>
+</li>
+<li>
+<a href="">
+<span class="nav__en">INFORMATION</span>
+<span class="nav__jp">進路情報</span>
+</a>
+</li>
+<li>
+<a href="">
+<span class="nav__en">COLUMN</span>
+<span class="nav__jp">コラム・その他</span>
+</a>
+</li>
+<li>
+<a href="">
+<span class="nav__en">全商主催</span>
+<span class="nav__jp">各競技大会について</span>
+</a>
+</li>
+</ul>
+</nav>
+</header>
+<header class="header__res">
+<a class="logo" href="../../index.html">
+<img alt="ロゴ" class="header__logo--img" height="auto" src="../../img/ZenSho-PAST.png" width="auto"/>
+</a>
+<nav class="header__nav">
+<ul class="heder__nav--list">
+<li>
+<a href="../index.html">
+<span class="nav__en">全商検定</span>
+<span class="nav__jp">過去問解説</span>
+</a>
+</li>
+<li>
+<a href="works.html">
+<span class="nav__en">GUIDELINES</span>
+<span class="nav__jp">各検定の指針</span>
+</a>
+</li>
+<li>
+<a href="about.html">
+<span class="nav__en">INFORMATION</span>
+<span class="nav__jp">進路情報</span>
+</a>
+</li>
+<li>
+<a href="company.html">
+<span class="nav__en">COLUMN</span>
+<span class="nav__jp">コラム・その他</span>
+</a>
+</li>
+<li>
+<a href="contact.html">
+<span class="nav__en">全商主催</span>
+<span class="nav__jp">各競技大会について</span>
+</a>
+</li>
+</ul>
+</nav>
+<div class="burger">
+<div class="line1"></div>
+<div class="line2"></div>
+<div class="line3"></div>
+</div>
+</header>
+<div id="root">
+<div class="app-container">
+<div class="content-wrapper">
+<header aria-labelledby="page-title" class="exam-hero main-header">
+<div class="hero header-content">
+<p class="eyebrow">全商検定 過去問解説</p>
+<h1 class="header-title" id="page-title">情報処理検定試験 新科目 サンプル問題 第２版 解説</h1>
+<p class="lead">令和8年3月公表の新制度サンプル問題第２版に基づく解説です。公式問題・図表と併用し、正答の根拠と解法を確認してください。</p>
+</div>
+</header>
+<section class="page exam-learning-layout">
+<main class="exam-main main-content"><section aria-labelledby="usage-title" class="instruction-section reveal"><h2 id="usage-title">解答するときの注意</h2><p>本ページは解説専用です。問題文と図表は公式PDFを参照してください。参考問題の解答は独自の解答例として示します。公式審査基準と問題条件に相違がある場合は両者を区別して記載しています。</p></section>
+<section aria-labelledby="legend-title" class="legend-section reveal"><h2 id="legend-title">解説の凡例</h2><div class="legend-grid"><div class="legend-card"><b>一般的な解法</b><p>各論点の判断手順を示します。</p></div><div class="legend-card"><b>解説・計算</b><p>正答の根拠、途中計算や式を示します。</p></div><div class="legend-card"><b>正答・解答例</b><p>公式正答または参考問題の解答例です。</p></div><div class="legend-card"><b>注意・補足</b><p>誤りやすい点、公式資料との不一致などを示します。</p></div></div></section>
+<div class="source-box"><p>公益財団法人 全国商業高等学校協会『情報処理検定試験 新科目 サンプル問題 第２版』（令和8年3月）</p><p>科目別の冊子ページは各解説の冒頭をご覧ください。</p><p class="source-note">掲載科目：情報基礎、情報処理、ソフトウェア活用、プログラミング。</p><p class="source-note">本記事は全商協会による公式解説ではありません。</p></div><h2 id="question-list">設問一覧</h2><nav aria-label="設問へのリンク" class="question-nav bookkeeping-question-nav"><a href="#basic">情報基礎</a><a href="#basic-group-1">情報基礎：企業活動と情報処理（問1～14）</a><a href="#basic-group-2">情報基礎：コンピュータシステムと情報通信ネットワーク（問15～34）</a><a href="#basic-group-3">情報基礎：情報の集計と分析（問35～50）</a><a href="#processing">情報処理</a><a href="#processing-group-1">情報処理：CBT方式試験（問1～25）</a><a href="#processing-group-2">情報処理：実技試験　売上報告書（冊子31～34ページ）</a><a href="#software">ソフトウェア活用</a><a href="#software-group-1">ソフトウェア活用：PBT方式試験（1回分）</a><a href="#software-group-2">ソフトウェア活用：【1】用語選択（冊子35ページ）</a><a href="#software-group-3">ソフトウェア活用：【2】用語と説明文の対応（冊子35ページ）</a><a href="#software-group-4">ソフトウェア活用：【3】計算・用語（冊子36～37ページ）</a><a href="#software-group-5">ソフトウェア活用：【4】経営分析・ネットワーク（冊子38～40ページ）</a><a href="#software-group-6">ソフトウェア活用：【5】関係データベース（冊子41～42ページ）</a><a href="#software-group-7">ソフトウェア活用：【6】表計算・マクロ（冊子43～44ページ）</a><a href="#software-group-8">ソフトウェア活用：【7】新商品の販売分析（冊子45～46ページ）</a><a href="#software-group-9">ソフトウェア活用：PBT方式試験（参考問題）</a><a href="#software-group-10">ソフトウェア活用：【1】用語選択（冊子49ページ）</a><a href="#software-group-11">ソフトウェア活用：【2】用語と説明文（冊子49ページ）</a><a href="#software-group-12">ソフトウェア活用：【3】在庫管理（冊子50ページ）</a><a href="#software-group-13">ソフトウェア活用：【4】製造計画（冊子50ページ）</a><a href="#software-group-14">ソフトウェア活用：【7】カフェチェーンの売上分析（冊子51～52ページ）</a><a href="#programming">プログラミング</a><a href="#programming-group-1">プログラミング：PBT方式試験（1回分）</a><a href="#programming-group-2">プログラミング：【1】用語選択（冊子53ページ）</a><a href="#programming-group-3">プログラミング：【2】用語と説明文の対応（冊子53ページ）</a><a href="#programming-group-4">プログラミング：【3】用語・計算（冊子54ページ）</a><a href="#programming-group-5">プログラミング：【4】流れ図のトレース（冊子55ページ）</a><a href="#programming-group-6">プログラミング：【5】プログラム（冊子56～58ページ）</a><a href="#programming-group-7">プログラミング：【6】流れ図・贈答品売上集計（冊子59～60ページ）</a><a href="#programming-group-8">プログラミング：【7】流れ図・売上数下位商品の抽出（冊子61～62ページ）</a><a href="#programming-group-9">プログラミング：PBT方式試験（参考問題）</a><a href="#programming-group-10">プログラミング：参考❶ 【2】用語と説明文（冊子65ページ）</a><a href="#programming-group-11">プログラミング：参考❷ 【3】論理演算・計算（冊子66ページ）</a><a href="#programming-group-12">プログラミング：参考❸ 【3】UMLの図（冊子67ページ）</a></nav><h2 id="answers">正答一覧</h2><details class="official-question"><summary class="official-question__header">正答・解答例を確認する（クリックで開閉）</summary><div aria-label="正答一覧（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0"><table class="summary-table"><thead><tr><th>区分</th><th>設問・論点</th><th>正答・解答例</th></tr></thead><tbody><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q1">問1　ICT</a></td><td>Ａ．2．ICT</td></tr><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q2">問2　SNSの課題</a></td><td>Ａ．4．ア、イ、ウ、エ</td></tr><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q3">問3　VR（仮想現実）</a></td><td>Ａ．3．仮想空間に入り込んだような体験を得る技術</td></tr><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q4">問4　機械学習</a></td><td>Ａ．3．データから関係性や判断方法を学習すること</td></tr><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q5">問5　ピクトグラム</a></td><td>Ａ．4．ピクトグラム</td></tr><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q6">問6　メディアの分類</a></td><td>Ａ．2．伝達メディア</td></tr><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q7">問7　読みやすい情報デザイン</a></td><td>Ａ．4．文章のまとまりごとにタイトルを付ける</td></tr><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q8">問8　光の三原色</a></td><td>Ａ．1．赤、緑、青を最大の強さで合わせると白</td></tr><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q9">問9　不正アクセス禁止法</a></td><td>Ａ．3．不正アクセス禁止法</td></tr><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q10">問10　ワンクリック詐欺</a></td><td>Ａ．2．クリックのみで契約成立を装う不正請求</td></tr><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q11">問11　個人情報保護法</a></td><td>正答（公式）：4</td></tr><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q12">問12　肖像権とプライバシー</a></td><td>Ａ．2．ア＝肖像権、イ＝プライバシー</td></tr><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q13">問13　著作権の発生</a></td><td>Ａ．1．創作時に発生する無方式主義</td></tr><tr><td>情報基礎 / 企業活動と情報処理（問1～14）</td><td><a href="#basic-group-1-q14">問14　著作物の利用</a></td><td>Ａ．1．文化祭でキャラクターを印刷したうちわを配布する行為</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q1">問15　ハードウェアとソフトウェア</a></td><td>Ａ．3、4．キーボード、プリンタ</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q2">問16　RAMとROM</a></td><td>Ａ．2．RAM</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q3">問17　バーコード</a></td><td>Ａ．1．読み取れない場合に目視で入力するため</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q4">問18　HDD</a></td><td>Ａ．1．HDD</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q5">問19　音声のデジタル化</a></td><td>Ａ．2．標本化</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q6">問20　OSS</a></td><td>Ａ．1．OSS</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q7">問21　バイナリファイル</a></td><td>Ａ．3．バイナリファイル</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q8">問22　フリーウェア</a></td><td>正答（公式）：1</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q9">問23　ドメイン名</a></td><td>Ａ．3．ドメイン名</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q10">問24　アクセスポイント</a></td><td>Ａ．4．アクセスポイント</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q11">問25　ハイパーリンク</a></td><td>Ａ．3．ハイパーリンク</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q12">問26　プリントサーバ</a></td><td>Ａ．1．正常に印刷される</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q13">問27　SEO</a></td><td>Ａ．4．SEO</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q14">問28　Webアクセシビリティ</a></td><td>Ａ．1．画像への代替テキストの付与</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q15">問29　圧縮・暗号化・解凍・復号</a></td><td>Ａ．1．圧縮</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q16">問30　大容量ファイルのメール送信</a></td><td>Ａ．1．ファイルを圧縮して送信する</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q17">問31　アドウェア</a></td><td>Ａ．1．アドウェア</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q18">問32　インシデント</a></td><td>Ａ．1、2、3</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q19">問33　ワンタイムパスワード</a></td><td>Ａ．4．ワンタイムパスワード</td></tr><tr><td>情報基礎 / コンピュータシステムと情報通信ネットワーク（問15～34）</td><td><a href="#basic-group-2-q20">問34　文字列の暗号化</a></td><td>Ａ．1．おひよえごじいみす</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q1">問35　標本誤差</a></td><td>Ａ．2．標本誤差</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q2">問36　尺度水準</a></td><td>Ａ．3．間隔尺度</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q3">問37　箱ひげ図</a></td><td>Ａ．4．箱ひげ図</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q4">問38　度数分布表の分析</a></td><td>Ａ．2．Bさん</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q5">問39　散布図と相関係数</a></td><td>Ａ．3</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q6">問40　ABC分析</a></td><td>Ａ．2．Bさん</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q7">問41　グラフの選択（構成比）</a></td><td>Ａ．1．円グラフ</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q8">問42　集合縦棒グラフの読み取り</a></td><td>Ａ．2</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q9">問43　グラフの選択（バランス）</a></td><td>Ａ．4．レーダーチャート</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q10">問44　Zグラフ</a></td><td>Ａ．2</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q11">問45　MECE</a></td><td>Ａ．2．MECE</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q12">問46　デシジョンテーブル</a></td><td>Ａ．3</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q13">問47　モンテカルロ法</a></td><td>Ａ．4．モンテカルロ法</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q14">問48　費用のシミュレーション</a></td><td>Ａ．4．C社に委託する</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q15">問49　流れ図のトレース</a></td><td>Ａ．5</td></tr><tr><td>情報基礎 / 情報の集計と分析（問35～50）</td><td><a href="#basic-group-3-q16">問50　最大値を求める流れ図</a></td><td>Ａ．1．k ＞ Max</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q1">問1　著作隣接権</a></td><td>Ａ．3．著作隣接権</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q2">問2　文字コード</a></td><td>Ａ．3．Unicode</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q3">問3　音声ファイル形式</a></td><td>Ａ．4．wav</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q4">問4　ワイルドカードによる検索</a></td><td>Ａ．1、2、3</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q5">問5　パケット</a></td><td>Ａ．3．パケット</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q6">問6　XML</a></td><td>Ａ．4．XML</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q7">問7　プロキシサーバ</a></td><td>Ａ．4．プロキシサーバ</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q8">問8　サブネットマスクとホスト数</a></td><td>Ａ．3．62</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q9">問9　可逆圧縮</a></td><td>Ａ．1．可逆圧縮</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q10">問10　デュプレックスシステム</a></td><td>Ａ．3．デュプレックスシステム</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q11">問11　オンデマンド配信</a></td><td>Ａ．1</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q12">問12　ソーシャルエンジニアリング</a></td><td>Ａ．4．ソーシャルエンジニアリング</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q13">問13　不正のトライアングル</a></td><td>Ａ．1．動機・機会・正当化</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q14">問14　生体認証の種類</a></td><td>Ａ．4．網膜認証</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q15">問15　他人受入率と本人拒否率</a></td><td>Ａ．2．他人受入率が低いほど安全、本人拒否率が低いほど便利</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q16">問16　電子透かし</a></td><td>Ａ．4．電子透かし</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q17">問17　アクセスログ</a></td><td>Ａ．1．アクセス日時・アクセス元のURL・アクセスしたファイル</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q18">問18　行の挿入</a></td><td>Ａ．3．8行目を選択</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q19">問19　目的に合った資料作成</a></td><td>Ａ．1</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q20">問20　相対参照・絶対参照・複合参照</a></td><td>Ａ．2</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q21">問21　SUM関数</a></td><td>Ａ．1． =SUM(B3:B6)</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q22">問22　VLOOKUP関数（近似一致）</a></td><td>Ａ．3． =VLOOKUP(E6,$A$24:$C$26,3,TRUE)</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q23">問23　円グラフのデータ範囲</a></td><td>Ａ．3．A2:A6 と D2:D6</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q24">問24　グラフのタイトル</a></td><td>Ａ．1．駅前店の4月～6月の来店者数の推移</td></tr><tr><td>情報処理 / CBT方式試験（問1～25）</td><td><a href="#processing-group-1-q25">問25　ノンバーバルコミュニケーション</a></td><td>Ａ．4．言語</td></tr><tr><td>ソフトウェア活用 / 【1】用語選択（冊子35ページ）</td><td><a href="#software-group-2-q2">1．無線LANの識別名</a></td><td>Ａ．カ．SSID</td></tr><tr><td>ソフトウェア活用 / 【1】用語選択（冊子35ページ）</td><td><a href="#software-group-2-q3">2．ファイルのまとめ・展開</a></td><td>Ａ．エ．アーカイバ</td></tr><tr><td>ソフトウェア活用 / 【1】用語選択（冊子35ページ）</td><td><a href="#software-group-2-q4">3．標本の抽出方法</a></td><td>Ａ．コ．無作為抽出法</td></tr><tr><td>ソフトウェア活用 / 【1】用語選択（冊子35ページ）</td><td><a href="#software-group-2-q5">4．インボイス</a></td><td>問題文に基づく解答：キ．インボイス / 公式審査基準（冊子48ページ）：ウ</td></tr><tr><td>ソフトウェア活用 / 【1】用語選択（冊子35ページ）</td><td><a href="#software-group-2-q6">5．認証サーバ</a></td><td>Ａ．ケ．認証サーバ</td></tr><tr><td>ソフトウェア活用 / 【2】用語と説明文の対応（冊子35ページ）</td><td><a href="#software-group-3-q1">1．TCO</a></td><td>Ａ．ケ</td></tr><tr><td>ソフトウェア活用 / 【2】用語と説明文の対応（冊子35ページ）</td><td><a href="#software-group-3-q2">2．シンクライアント</a></td><td>Ａ．エ</td></tr><tr><td>ソフトウェア活用 / 【2】用語と説明文の対応（冊子35ページ）</td><td><a href="#software-group-3-q3">3．フールプルーフ</a></td><td>Ａ．イ</td></tr><tr><td>ソフトウェア活用 / 【2】用語と説明文の対応（冊子35ページ）</td><td><a href="#software-group-3-q4">4．ERP</a></td><td>Ａ．ウ</td></tr><tr><td>ソフトウェア活用 / 【2】用語と説明文の対応（冊子35ページ）</td><td><a href="#software-group-3-q5">5．トレーサビリティ</a></td><td>Ａ．オ</td></tr><tr><td>ソフトウェア活用 / 【3】計算・用語（冊子36～37ページ）</td><td><a href="#software-group-4-q1">問1　回帰分析</a></td><td>Ａ．イ．230個</td></tr><tr><td>ソフトウェア活用 / 【3】計算・用語（冊子36～37ページ）</td><td><a href="#software-group-4-q2">問2　平均故障間隔（MTBF）</a></td><td>問題文に基づく解答：イ．30時間 / 公式審査基準（冊子48ページ）：ウ．45時間</td></tr><tr><td>ソフトウェア活用 / 【3】計算・用語（冊子36～37ページ）</td><td><a href="#software-group-4-q3">問3　公開鍵暗号方式</a></td><td>Ａ．ア</td></tr><tr><td>ソフトウェア活用 / 【3】計算・用語（冊子36～37ページ）</td><td><a href="#software-group-4-q4">問4　M/M/1待ち行列</a></td><td>Ａ．ア．0.5分</td></tr><tr><td>ソフトウェア活用 / 【3】計算・用語（冊子36～37ページ）</td><td><a href="#software-group-4-q5">問5　圧縮率</a></td><td>Ａ．イ．500MB</td></tr><tr><td>ソフトウェア活用 / 【4】経営分析・ネットワーク（冊子38～40ページ）</td><td><a href="#software-group-5-q1">問1　全数調査と標本調査</a></td><td>Ａ．イ</td></tr><tr><td>ソフトウェア活用 / 【4】経営分析・ネットワーク（冊子38～40ページ）</td><td><a href="#software-group-5-q2">問2　クロス集計表</a></td><td>Ａ．ウ</td></tr><tr><td>ソフトウェア活用 / 【4】経営分析・ネットワーク（冊子38～40ページ）</td><td><a href="#software-group-5-q3">問3　アローダイアグラム</a></td><td>Ａ．イ</td></tr><tr><td>ソフトウェア活用 / 【4】経営分析・ネットワーク（冊子38～40ページ）</td><td><a href="#software-group-5-q4">問4　売上数量・気温・日照時間</a></td><td>Ａ．ウ</td></tr><tr><td>ソフトウェア活用 / 【4】経営分析・ネットワーク（冊子38～40ページ）</td><td><a href="#software-group-5-q5">問5　IPv4アドレスの設定</a></td><td>Ａ．ウ</td></tr><tr><td>ソフトウェア活用 / 【5】関係データベース（冊子41～42ページ）</td><td><a href="#software-group-6-q2">問1　主キーと外部キー</a></td><td>Ａ．イ</td></tr><tr><td>ソフトウェア活用 / 【5】関係データベース（冊子41～42ページ）</td><td><a href="#software-group-6-q3">問2　SQLの結合・抽出</a></td><td>Ａ．ア．〇〇〇〇、一般</td></tr><tr><td>ソフトウェア活用 / 【5】関係データベース（冊子41～42ページ）</td><td><a href="#software-group-6-q4">問3　GROUP BYとHAVING</a></td><td>Ａ．ア</td></tr><tr><td>ソフトウェア活用 / 【5】関係データベース（冊子41～42ページ）</td><td><a href="#software-group-6-q5">問4　複数項目のグループ化</a></td><td>Ａ．イ</td></tr><tr><td>ソフトウェア活用 / 【5】関係データベース（冊子41～42ページ）</td><td><a href="#software-group-6-q6">問5　NOT IN</a></td><td>Ａ．ウ．NOT IN</td></tr><tr><td>ソフトウェア活用 / 【6】表計算・マクロ（冊子43～44ページ）</td><td><a href="#software-group-7-q1">問1　DATE・WEEKDAY・AND関数</a></td><td>Ａ．ウ．毎週木曜日が定休日だが第5木曜日は休みにしない</td></tr><tr><td>ソフトウェア活用 / 【6】表計算・マクロ（冊子43～44ページ）</td><td><a href="#software-group-7-q2">問2　COUNTIFS関数</a></td><td>Ａ．イ</td></tr><tr><td>ソフトウェア活用 / 【6】表計算・マクロ（冊子43～44ページ）</td><td><a href="#software-group-7-q3">問3　金種計算（INT・MOD・IFERROR）</a></td><td>公式正答：イ</td></tr><tr><td>ソフトウェア活用 / 【6】表計算・マクロ（冊子43～44ページ）</td><td><a href="#software-group-7-q4">問4　CORREL関数</a></td><td>Ａ．ア．強い正の相関</td></tr><tr><td>ソフトウェア活用 / 【6】表計算・マクロ（冊子43～44ページ）</td><td><a href="#software-group-7-q5">問5　VBAによる空欄補完</a></td><td>Ａ．イ． n = n + 1</td></tr><tr><td>ソフトウェア活用 / 【7】新商品の販売分析（冊子45～46ページ）</td><td><a href="#software-group-8-q2">問1　ファンチャート</a></td><td>Ａ．ファンチャート</td></tr><tr><td>ソフトウェア活用 / 【7】新商品の販売分析（冊子45～46ページ）</td><td><a href="#software-group-8-q3">問2　CSVファイルの取り込み先</a></td><td>問題文に基づく解答：イ． Cells(2,1) / 公式審査基準（冊子48ページ）：ア</td></tr><tr><td>ソフトウェア活用 / 【7】新商品の販売分析（冊子45～46ページ）</td><td><a href="#software-group-8-q4">問3　SUMIFS関数</a></td><td>Ａ．イ．SUMIFS</td></tr><tr><td>ソフトウェア活用 / 【7】新商品の販売分析（冊子45～46ページ）</td><td><a href="#software-group-8-q5">問4　基準月の固定</a></td><td>Ａ． $C5</td></tr><tr><td>ソフトウェア活用 / 【7】新商品の販売分析（冊子45～46ページ）</td><td><a href="#software-group-8-q6">問5　グラフの分析</a></td><td>Ａ．和シュー</td></tr><tr><td>ソフトウェア活用 / 【1】用語選択（冊子49ページ）</td><td><a href="#software-group-10-q1">1．イニシャルコスト</a></td><td>解答例：オ．イニシャルコスト</td></tr><tr><td>ソフトウェア活用 / 【1】用語選択（冊子49ページ）</td><td><a href="#software-group-10-q2">2．テザリング</a></td><td>解答例：ア．テザリング</td></tr><tr><td>ソフトウェア活用 / 【1】用語選択（冊子49ページ）</td><td><a href="#software-group-10-q3">3．フォールトアボイダンス</a></td><td>解答例：キ．フォールトアボイダンス</td></tr><tr><td>ソフトウェア活用 / 【1】用語選択（冊子49ページ）</td><td><a href="#software-group-10-q4">4．オンプレミス</a></td><td>解答例：イ．オンプレミス</td></tr><tr><td>ソフトウェア活用 / 【1】用語選択（冊子49ページ）</td><td><a href="#software-group-10-q5">5．差分バックアップ</a></td><td>解答例：ク．差分バックアップ</td></tr><tr><td>ソフトウェア活用 / 【2】用語と説明文（冊子49ページ）</td><td><a href="#software-group-11-q1">1．UPS</a></td><td>解答例：ア</td></tr><tr><td>ソフトウェア活用 / 【2】用語と説明文（冊子49ページ）</td><td><a href="#software-group-11-q2">2．ロールバック</a></td><td>解答例：カ</td></tr><tr><td>ソフトウェア活用 / 【2】用語と説明文（冊子49ページ）</td><td><a href="#software-group-11-q3">3．RAID</a></td><td>解答例：オ</td></tr><tr><td>ソフトウェア活用 / 【2】用語と説明文（冊子49ページ）</td><td><a href="#software-group-11-q4">4．ナッシュ均衡</a></td><td>解答例：ケ</td></tr><tr><td>ソフトウェア活用 / 【2】用語と説明文（冊子49ページ）</td><td><a href="#software-group-11-q5">5．情報セキュリティマネジメント</a></td><td>解答例：ウ</td></tr><tr><td>ソフトウェア活用 / 【3】在庫管理（冊子50ページ）</td><td><a href="#software-group-12-q1">問1　定量発注方式の発注点</a></td><td>解答例：ア</td></tr><tr><td>ソフトウェア活用 / 【3】在庫管理（冊子50ページ）</td><td><a href="#software-group-12-q2">問2　経済的発注量（EOQ）</a></td><td>解答例：ア．500個</td></tr><tr><td>ソフトウェア活用 / 【4】製造計画（冊子50ページ）</td><td><a href="#software-group-13-q1">問1　線形計画法</a></td><td>解答例：イ</td></tr><tr><td>ソフトウェア活用 / 【7】カフェチェーンの売上分析（冊子51～52ページ）</td><td><a href="#software-group-14-q1">問1　VLOOKUPと絶対参照</a></td><td>解答例：ア（意図された選択肢）</td></tr><tr><td>ソフトウェア活用 / 【7】カフェチェーンの売上分析（冊子51～52ページ）</td><td><a href="#software-group-14-q2">問2　IF・OR</a></td><td>解答例：(a) エ．OR、(b) カ．10%、(c) イ．&lt;=</td></tr><tr><td>ソフトウェア活用 / 【7】カフェチェーンの売上分析（冊子51～52ページ）</td><td><a href="#software-group-14-q3">問3　SUMIFS関数</a></td><td>解答例：SUMIFS</td></tr><tr><td>ソフトウェア活用 / 【7】カフェチェーンの売上分析（冊子51～52ページ）</td><td><a href="#software-group-14-q4">問4　ROUNDUP関数</a></td><td>解答例：(a) ROUNDUP、(b) 3</td></tr><tr><td>ソフトウェア活用 / 【7】カフェチェーンの売上分析（冊子51～52ページ）</td><td><a href="#software-group-14-q5">問5　VBAの並べ替え</a></td><td>解答例： G6:G17 （順位のキー範囲）</td></tr><tr><td>プログラミング / 【1】用語選択（冊子53ページ）</td><td><a href="#programming-group-2-q1">1．コーディング</a></td><td>Ａ．ク．コーディング</td></tr><tr><td>プログラミング / 【1】用語選択（冊子53ページ）</td><td><a href="#programming-group-2-q2">2．打ち切り誤差</a></td><td>Ａ．ア．打ち切り誤差</td></tr><tr><td>プログラミング / 【1】用語選択（冊子53ページ）</td><td><a href="#programming-group-2-q3">3．全加算器</a></td><td>Ａ．オ．全加算器</td></tr><tr><td>プログラミング / 【1】用語選択（冊子53ページ）</td><td><a href="#programming-group-2-q4">4．命令サイクル</a></td><td>Ａ．コ．命令サイクル</td></tr><tr><td>プログラミング / 【1】用語選択（冊子53ページ）</td><td><a href="#programming-group-2-q5">5．多重プログラミング</a></td><td>Ａ．ウ．多重プログラミング</td></tr><tr><td>プログラミング / 【2】用語と説明文の対応（冊子53ページ）</td><td><a href="#programming-group-3-q1">1．木構造</a></td><td>Ａ．イ</td></tr><tr><td>プログラミング / 【2】用語と説明文の対応（冊子53ページ）</td><td><a href="#programming-group-3-q2">2．アジャイルモデル</a></td><td>Ａ．キ</td></tr><tr><td>プログラミング / 【2】用語と説明文の対応（冊子53ページ）</td><td><a href="#programming-group-3-q3">3．フェールセーフ</a></td><td>Ａ．カ</td></tr><tr><td>プログラミング / 【2】用語と説明文の対応（冊子53ページ）</td><td><a href="#programming-group-3-q4">4．文法エラー</a></td><td>Ａ．ア</td></tr><tr><td>プログラミング / 【2】用語と説明文の対応（冊子53ページ）</td><td><a href="#programming-group-3-q5">5．間接アドレス指定方式</a></td><td>Ａ．コ</td></tr><tr><td>プログラミング / 【3】用語・計算（冊子54ページ）</td><td><a href="#programming-group-4-q1">1．算術シフト</a></td><td>Ａ．ア．8倍</td></tr><tr><td>プログラミング / 【3】用語・計算（冊子54ページ）</td><td><a href="#programming-group-4-q2">2．論理演算と図形</a></td><td>Ａ．ウ．論理和</td></tr><tr><td>プログラミング / 【3】用語・計算（冊子54ページ）</td><td><a href="#programming-group-4-q3">3．スタック</a></td><td>Ａ．イ．8</td></tr><tr><td>プログラミング / 【3】用語・計算（冊子54ページ）</td><td><a href="#programming-group-4-q4">4．デュアルシステムとミラーリング</a></td><td>Ａ．イ</td></tr><tr><td>プログラミング / 【3】用語・計算（冊子54ページ）</td><td><a href="#programming-group-4-q5">5．稼働率</a></td><td>Ａ．96％</td></tr><tr><td>プログラミング / 【4】流れ図のトレース（冊子55ページ）</td><td><a href="#programming-group-5-q2">⑴ n＝9のときの2回目の出力</a></td><td>Ａ．30</td></tr><tr><td>プログラミング / 【4】流れ図のトレース（冊子55ページ）</td><td><a href="#programming-group-5-q3">⑵ n＝9のときのc</a></td><td>Ａ．88</td></tr><tr><td>プログラミング / 【4】流れ図のトレース（冊子55ページ）</td><td><a href="#programming-group-5-q4">⑶ n＝4のときの出力回数</a></td><td>Ａ．7回</td></tr><tr><td>プログラミング / 【4】流れ図のトレース（冊子55ページ）</td><td><a href="#programming-group-5-q5">⑷ n＝4のときのc</a></td><td>Ａ．220</td></tr><tr><td>プログラミング / 【4】流れ図のトレース（冊子55ページ）</td><td><a href="#programming-group-5-q6">⑸ 流れ図の意味</a></td><td>Ａ．ア</td></tr><tr><td>プログラミング / 【5】プログラム（冊子56～58ページ）</td><td><a href="#programming-group-6-q1">問1　合計と平均：⑴ 合計の更新</a></td><td>Ａ．エ．Atai</td></tr><tr><td>プログラミング / 【5】プログラム（冊子56～58ページ）</td><td><a href="#programming-group-6-q2">問1　合計と平均：⑵ 件数の更新</a></td><td>Ａ．ウ．1</td></tr><tr><td>プログラミング / 【5】プログラム（冊子56～58ページ）</td><td><a href="#programming-group-6-q3">問2　最小値とコード：⑴ 最小値の初期設定</a></td><td>問題文・選択肢に基づく解答：カ．999 / 公式審査基準（冊子64ページ）：オ</td></tr><tr><td>プログラミング / 【5】プログラム（冊子56～58ページ）</td><td><a href="#programming-group-6-q4">問2　最小値とコード：⑵ 最小値の判定</a></td><td>Ａ．ア． Su &lt; MinSu</td></tr><tr><td>プログラミング / 【5】プログラム（冊子56～58ページ）</td><td><a href="#programming-group-6-q5">問2　最小値とコード：⑶ 最小値のコードの更新</a></td><td>Ａ．イ． MinCode = Code</td></tr><tr><td>プログラミング / 【6】流れ図・贈答品売上集計（冊子59～60ページ）</td><td><a href="#programming-group-7-q2">⑴ 売上金額を求める</a></td><td>Ａ．オ． Suryo × Tanka(Sban) → Ukin</td></tr><tr><td>プログラミング / 【6】流れ図・贈答品売上集計（冊子59～60ページ）</td><td><a href="#programming-group-7-q3">⑵ Workの初期化</a></td><td>Ａ．コ． k → Work(k)</td></tr><tr><td>プログラミング / 【6】流れ図・贈答品売上集計（冊子59～60ページ）</td><td><a href="#programming-group-7-q4">⑶ 最大値の位置を探す</a></td><td>Ａ．エ． Skei(i,Work(p)) ＞ Skei(i,Work(Max))</td></tr><tr><td>プログラミング / 【6】流れ図・贈答品売上集計（冊子59～60ページ）</td><td><a href="#programming-group-7-q5">⑷ 3点交換</a></td><td>Ａ．キ． Work(Max) → Work(m)</td></tr><tr><td>プログラミング / 【6】流れ図・贈答品売上集計（冊子59～60ページ）</td><td><a href="#programming-group-7-q6">⑸ 並べ替え後の表示</a></td><td>Ａ．ア． Tmei(Work(r)), Skei(i,Work(r))</td></tr><tr><td>プログラミング / 【7】流れ図・売上数下位商品の抽出（冊子61～62ページ）</td><td><a href="#programming-group-8-q2">⑴ 分析手法</a></td><td>Ａ．ABC分析</td></tr><tr><td>プログラミング / 【7】流れ図・売上数下位商品の抽出（冊子61～62ページ）</td><td><a href="#programming-group-8-q3">⑵ 商品コードの探索</a></td><td>Ａ．ク． j + 1 → j</td></tr><tr><td>プログラミング / 【7】流れ図・売上数下位商品の抽出（冊子61～62ページ）</td><td><a href="#programming-group-8-q4">⑶ 総売上数の集計</a></td><td>Ａ．ア． Gkei + Ssu → Gkei</td></tr><tr><td>プログラミング / 【7】流れ図・売上数下位商品の抽出（冊子61～62ページ）</td><td><a href="#programming-group-8-q5">⑷ 隣接交換法の比較条件</a></td><td>Ａ．エ． Ds(n) ＜ Ds(n+1)</td></tr><tr><td>プログラミング / 【7】流れ図・売上数下位商品の抽出（冊子61～62ページ）</td><td><a href="#programming-group-8-q6">⑸ 下位累積構成比の計算</a></td><td>Ａ．ウ． Ds(m+1) × 100 ÷ Gkei</td></tr><tr><td>プログラミング / 参考❶ 【2】用語と説明文（冊子65ページ）</td><td><a href="#programming-group-10-q1">1．インタプリタ</a></td><td>Ａ．ア</td></tr><tr><td>プログラミング / 参考❶ 【2】用語と説明文（冊子65ページ）</td><td><a href="#programming-group-10-q2">2．デバッグ</a></td><td>Ａ．イ</td></tr><tr><td>プログラミング / 参考❶ 【2】用語と説明文（冊子65ページ）</td><td><a href="#programming-group-10-q3">3．シーケンスチェック</a></td><td>Ａ．ウ</td></tr><tr><td>プログラミング / 参考❶ 【2】用語と説明文（冊子65ページ）</td><td><a href="#programming-group-10-q4">4．情報落ち</a></td><td>Ａ．エ</td></tr><tr><td>プログラミング / 参考❶ 【2】用語と説明文（冊子65ページ）</td><td><a href="#programming-group-10-q5">5．オブジェクト</a></td><td>Ａ．オ</td></tr><tr><td>プログラミング / 参考❷ 【3】論理演算・計算（冊子66ページ）</td><td><a href="#programming-group-11-q1">1．図形の差集合</a></td><td>Ａ．ア．否定</td></tr><tr><td>プログラミング / 参考❷ 【3】論理演算・計算（冊子66ページ）</td><td><a href="#programming-group-11-q2">2．15ビットの表現範囲</a></td><td>Ａ．ア．0～32,767</td></tr><tr><td>プログラミング / 参考❷ 【3】論理演算・計算（冊子66ページ）</td><td><a href="#programming-group-11-q3">3．CPUの平均命令実行回数</a></td><td>問題文に基づく解答：約17.14億回/秒 / 公式資料末尾の解答：15億回</td></tr><tr><td>プログラミング / 参考❷ 【3】論理演算・計算（冊子66ページ）</td><td><a href="#programming-group-11-q4">4．共同作業の所要日数</a></td><td>問題文に基づく解答：10日間 / 公式資料末尾の解答：18日間</td></tr><tr><td>プログラミング / 参考❷ 【3】論理演算・計算（冊子66ページ）</td><td><a href="#programming-group-11-q5">5．並列システムの稼働率</a></td><td>問題文に基づく解答：0.997（独立を仮定） / 公式資料末尾の解答：0.999</td></tr><tr><td>プログラミング / 参考❸ 【3】UMLの図（冊子67ページ）</td><td><a href="#programming-group-12-q1">1．シーケンス図</a></td><td>解答例：ア．シーケンス図</td></tr><tr><td>プログラミング / 参考❸ 【3】UMLの図（冊子67ページ）</td><td><a href="#programming-group-12-q2">2．クラス図</a></td><td>解答例：ア．クラス図</td></tr></tbody></table></div></details><h2 id="explanations">設問別解説</h2><section class="question-section reveal" id="basic"><div class="question-main-title"><h2>情報基礎</h2></div><div class="question-subheader-blue">サンプル問題 第２版</div><div class="source-box"><p class="explanation-text">出典：全国商業高等学校協会『情報処理検定試験 新科目 サンプル問題 第２版』（令和8年3月）、冊子2～19ページ。問題文・図表は公式PDFを参照してください。以下の番号は第2版の設問番号です。正答は公式資料の表記を基本とし、説明上の注意を補足しています。</p>
+</div></section><section class="question-section reveal" id="basic-group-1"><div class="question-main-title"><h2>企業活動と情報処理（問1～14）</h2></div><section class="sample-subquestion" id="basic-group-1-q1"><h3 class="content-title-orange">問1　ICT</h3><p class="explanation-text">ICT（Information and Communication Technology）は情報通信技術の略称。コンピュータによる情報処理だけでなく、通信ネットワークを活用した情報の伝達・共有も含む。GPSは衛星測位システム、AIは人工知能、SSDは半導体を用いた補助記憶装置である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2．ICT</b></div>
+</section><section class="sample-subquestion" id="basic-group-1-q2"><h3 class="content-title-orange">問2　SNSの課題</h3><p class="explanation-text">SNS（Social Networking Service）は利用者同士が情報を共有できるサービスである。一方、アの個人情報の漏えい、イの無断転載等による著作権侵害、ウの誤情報・偽情報の拡散、エの誹謗中傷やプライバシー侵害は、いずれも利用に伴う問題である。発信前に内容と公開範囲を確認し、受信した情報も出典や信頼性を確かめることが重要である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．ア、イ、ウ、エ</b></div>
+</section><section class="sample-subquestion" id="basic-group-1-q3"><h3 class="content-title-orange">問3　VR（仮想現実）</h3><p class="explanation-text">VR（Virtual Reality）はCGなどで作られた仮想空間に入り込んだような体験を得る技術。AR（Augmented Reality）は現実の風景に情報を重ねて見せる技術、MR（Mixed Reality）は現実空間と仮想物体を融合させ、相互に作用するように扱う技術である。選択肢1はMR、2はARに対応し、4はAIの説明である。現実を拡張するのか、仮想空間を体験するのかに着目する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．仮想空間に入り込んだような体験を得る技術</b></div>
+</section><section class="sample-subquestion" id="basic-group-1-q4"><h3 class="content-title-orange">問4　機械学習</h3><p class="explanation-text">機械学習は、コンピュータにデータを与え、その規則性や関係性を学習させて、予測や分類などに利用する技術である。選択肢1は人が定めた動作・手順の記憶、2はeラーニング、4は専門家の知識や判断規則を用いるエキスパートシステムの考え方に近い。機械学習では、答えを導くための規則をデータから学習する点が特徴である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．データから関係性や判断方法を学習すること</b></div>
+</section><section class="sample-subquestion" id="basic-group-1-q5"><h3 class="content-title-orange">問5　ピクトグラム</h3><p class="explanation-text">ピクトグラムは、伝えたい情報の特徴を単純な図形や記号によって表現したもの。非常口、トイレ、案内標識などに用いられ、言語が異なる人にも意味を伝えやすい。非常口は図が示す個別の意味であり、図記号の総称ではない。マスメディアは多くの人に情報を伝える媒体、SNSは利用者間の交流サービスである。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．ピクトグラム</b></div>
+</section><section class="sample-subquestion" id="basic-group-1-q6"><h3 class="content-title-orange">問6　メディアの分類</h3><p class="explanation-text">情報を表す文字・画像・音声などは表現メディア、情報を保存する紙や記憶媒体などは記録メディア、情報を届ける新聞やテレビなどは伝達メディアに分類される。本問では、不特定多数の人に情報を届ける役割に注目する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2．伝達メディア</b></div>
+</section><section class="sample-subquestion" id="basic-group-1-q7"><h3 class="content-title-orange">問7　読みやすい情報デザイン</h3><p class="explanation-text">読み手が文章の構成を把握できるよう、内容のまとまりごとに見出しを付けるとよい。字間や行間を極端に狭くしたり、改行や句読点を減らしたりすると文章の区切りが分かりにくくなる。また、中学生向けの資料では専門用語や難しい漢字を必要以上に使用せず、読み手に合わせた表現を選ぶ。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．文章のまとまりごとにタイトルを付ける</b></div>
+</section><section class="sample-subquestion" id="basic-group-1-q8"><h3 class="content-title-orange">問8　光の三原色</h3><p class="explanation-text">光の三原色は赤（Red）、緑（Green）、青（Blue）であり、RGBと呼ぶ。光を重ねるほど明るくなり、3色を最大の強さで合わせると白になる（加法混色）。これに対し、色料の三原色はシアン、マゼンタ、イエロー（CMY）であり、理想的には重ねると黒になる（減法混色）。印刷では黒（K）を加えたCMYKがよく用いられる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．赤、緑、青を最大の強さで合わせると白</b></div>
+</section><section class="sample-subquestion" id="basic-group-1-q9"><h3 class="content-title-orange">問9　不正アクセス禁止法</h3><p class="explanation-text">他人のID・パスワードを無断使用し、アクセス制御されたコンピュータに接続する行為は、不正アクセス禁止法が規制する不正アクセス行為に該当する。個人情報保護法は個人情報の適正な取扱い、著作権法は著作物の保護、特許法は発明の保護に関する法律である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．不正アクセス禁止法</b></div>
+</section><section class="sample-subquestion" id="basic-group-1-q10"><h3 class="content-title-orange">問10　ワンクリック詐欺</h3><p class="explanation-text">ワンクリック詐欺は、リンクやボタンをクリックしただけで契約が成立したかのように表示し、不当に料金を請求する手口。選択肢1はフィッシング、3はショルダーハッキング（のぞき見）、4はトラッシング（廃棄物からの情報取得）の説明である。身に覚えのない請求画面が出ても、慌てて支払ったり、表示された連絡先へ個人情報を送ったりしないことが重要である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2．クリックのみで契約成立を装う不正請求</b></div>
+</section><section class="sample-subquestion" id="basic-group-1-q11"><h3 class="content-title-orange">問11　個人情報保護法</h3><p class="explanation-text">個人情報を扱う企業には、利用目的の特定・目的外利用の制限、安全管理措置などが求められる。取引先から請求されたという理由だけで、個人データを提供する義務が生じるわけではない。第三者提供には原則として本人の同意が必要であるため、出題意図から4を選ぶ。</p>
+<aside aria-label="注意・補足" class="exam-tip">補足：選択肢2は、一般の個人情報の取得時に常に本人の同意が必要であるかのような表現になっている。実際には、原則として利用目的の通知・公表等が必要であり、要配慮個人情報などを除き、取得自体に本人の同意が一律に要求されるわけではない。試験上の正答と法令上の厳密な取扱いを区別すること。</aside>
+<div class="answer-red-bold-underline"><b>正答（公式）：4</b></div>
+<p class="explanation-text">参考：個人情報保護委員会「事業者が、あらかじめ本人の同意を得ないで、私の個人情報を取得したが問題ではないか。」 https://www.ppc.go.jp/all_fad_index/fad1-1-1-q5/ ／「個人情報の保護に関する法律についてのガイドライン（通則編）」 https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/</p>
+</section><section class="sample-subquestion" id="basic-group-1-q12"><h3 class="content-title-orange">問12　肖像権とプライバシー</h3><p class="explanation-text">本人の容貌や姿をみだりに撮影・公表されない利益を保護するのが肖像権である。一方、私生活上の事柄をみだりに公開されない利益を保護するのがプライバシーである。写真に本人の顔が写っている点は肖像権、部屋の様子が写っている点はプライバシーに関係する。撮影者の著作権とは別に、写っている本人の権利にも配慮する必要がある。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2．ア＝肖像権、イ＝プライバシー</b></div>
+</section><section class="sample-subquestion" id="basic-group-1-q13"><h3 class="content-title-orange">問13　著作権の発生</h3><p class="explanation-text">著作権は原則として著作物を創作した時点で発生し、登録・申請・公表といった手続きを必要としない。この考え方を無方式主義という。公表されていない作品も保護され得る。特許権のように出願・登録によって権利が成立する制度とは異なる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．創作時に発生する無方式主義</b></div>
+</section><section class="sample-subquestion" id="basic-group-1-q14"><h3 class="content-title-orange">問14　著作物の利用</h3><p class="explanation-text">本問は、許諾なしで利用「できない」行為を選ぶ問題である。文化祭でキャラクターを印刷したうちわを来場者に配る行為は、無料であっても私的使用の範囲を超えるため、原則として許諾が必要である。一方、論文への引用は公正な慣行・引用の必要性・主従関係・明確な区別・出典の明示などの要件を満たせば認められる。適法に入手したCDの自宅用コピーや画像の自室用印刷は、原則として私的使用のための複製に該当する（違法ダウンロード等の例外には注意）。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．文化祭でキャラクターを印刷したうちわを配布する行為</b></div>
+</section></section><section class="question-section reveal" id="basic-group-2"><div class="question-main-title"><h2>コンピュータシステムと情報通信ネットワーク（問15～34）</h2></div><section class="sample-subquestion" id="basic-group-2-q1"><h3 class="content-title-orange">問15　ハードウェアとソフトウェア</h3><p class="explanation-text">ハードウェアは、コンピュータ本体や周辺機器など物理的な装置である。キーボードは入力装置、プリンタは出力装置であるため、いずれもハードウェアに分類される。OSとアプリケーションソフトウェアは、装置上で動作するプログラムである。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3、4．キーボード、プリンタ</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q2"><h3 class="content-title-orange">問16　RAMとROM</h3><p class="explanation-text">RAM（Random Access Memory）はデータの読み書きに使用され、主記憶装置で一般的に使われるRAMは電源を切ると内容が失われる（揮発性）。ROM（Read Only Memory）は読み出しを主とする不揮発性メモリで、起動用プログラムなどの保存に使われる。通常のファイル保存先であるHDDやSSDとは区別する。CDは光ディスク、RFIDは電波を利用した非接触の識別技術である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2．RAM</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q3"><h3 class="content-title-orange">問17　バーコード</h3><p class="explanation-text">バーコードは線と空白の幅の組み合わせによって商品コードなどを表す。下部の数字は、同じコードを人が読める形で示したものなので、読み取り機器で読めなかった場合に数字を手入力できる。線と数字が別々の情報（商品データ・店舗データなど）を表しているわけではない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．読み取れない場合に目視で入力するため</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q4"><h3 class="content-title-orange">問18　HDD</h3><p class="explanation-text">HDD（Hard Disk Drive）は磁性体を備えた回転するディスクに磁気ヘッドで情報を記録する装置である。SSDとUSBメモリは一般にフラッシュメモリを利用し、回転する磁気ディスクを持たない。HDMIは映像や音声を伝送するためのインターフェースであり、記憶装置ではない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．HDD</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q5"><h3 class="content-title-orange">問19　音声のデジタル化</h3><p class="explanation-text">アナログ音声のデジタル化は、①標本化（一定の時間間隔で信号の大きさを測る）、②量子化（測定値を決められた段階の値に近似する）、③符号化（その値を2進数などの符号で表す）の順で行う。「一定の周期で測定」という記述は標本化を指す。2進法は数の表現方法であり、測定処理ではない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2．標本化</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q6"><h3 class="content-title-orange">問20　OSS</h3><p class="explanation-text">OSS（Open Source Software）は、ソースコードを公開し、ライセンスに従って利用・改変・再配布できるソフトウェアである。OSはコンピュータの基本ソフトウェア、シェアウェアは試用などを経て代金を支払う形態のソフトウェア、サイトライセンスは組織など一定の範囲でソフトウェアの利用を認める契約である。OSSであっても著作権は存在し、ライセンス条件を守る必要がある。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．OSS</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q7"><h3 class="content-title-orange">問21　バイナリファイル</h3><p class="explanation-text">テキストファイルは文字コードに従って文字として読み取れる形式である。一方、画像・動画・音声などの一般的なバイナリファイルは、それぞれの形式に対応したソフトウェアで解釈する必要がある。ディレクトリはファイル等を階層的に管理する場所、フォーマットはデータの形式や記憶媒体の初期化を指す。すべてのコンピュータ上のデータは最終的にはビット列なので、「0と1で表現される」ことだけではテキストとバイナリを区別できない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．バイナリファイル</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q8"><h3 class="content-title-orange">問22　フリーウェア</h3><p class="explanation-text">フリーウェアは無償で利用できるソフトウェアである。無償であることは著作権の放棄を意味しないため、改変や再配布が認められているとは限らない。実際の可否は配布元のライセンスに従う。官庁の許可を受けた者だけが開発できるわけではなく、マルウェアへの感染リスクがないともいえない。</p>
+<div class="answer-red-bold-underline"><b>正答（公式）：1</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q9"><h3 class="content-title-orange">問23　ドメイン名</h3><p class="explanation-text">ドメイン名はインターネット上の組織やネットワークなどを識別する、人が読みやすい名前である。例えば電子メールアドレスの「@」より後ろの部分はドメイン名である。IPアドレスは通信相手を識別する数値のアドレス、サーバ名は個々のサーバを識別する名称、ファイル名はファイルの名称である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．ドメイン名</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q10"><h3 class="content-title-orange">問24　アクセスポイント</h3><p class="explanation-text">無線LANのアクセスポイントは、無線端末とネットワークの間を中継する装置である。DNSはドメイン名とIPアドレスなどの対応を解決する仕組み、ISPはインターネット接続サービスを提供する事業者、IPアドレスは通信機器の識別に用いるアドレスである。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．アクセスポイント</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q11"><h3 class="content-title-orange">問25　ハイパーリンク</h3><p class="explanation-text">ハイパーリンクは文字や画像などに別のページや文書への参照先を設定し、クリック等で移動できる仕組みである。CSSはWebページの見た目を指定する言語、URLは情報の所在を表す文字列、ブラウザはWebページを閲覧するソフトウェアである。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．ハイパーリンク</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q12"><h3 class="content-title-orange">問26　プリントサーバ</h3><p class="explanation-text">プリントサーバは印刷命令・データを受け取り、プリンタへの印刷処理を管理する。本問では印刷に必要な命令をすべて受け取ったことが条件となっている。このため、送信元のコンピュータが途中で異常終了しても、受信済みの印刷処理は続けられる。送信元の終了だけで印刷中止命令が送られるとは限らない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．正常に印刷される</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q13"><h3 class="content-title-orange">問27　SEO</h3><p class="explanation-text">SEO（Search Engine Optimization）は、検索エンジンで適切に評価・表示されるようにWebサイトの内容や構造を最適化する取り組みである。BCC（Blind Carbon Copy）は電子メールの宛先を他の受信者に表示しない送信方法、EOS（Electronic Ordering System）は電子発注システム、OSSはオープンソースソフトウェアである。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．SEO</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q14"><h3 class="content-title-orange">問28　Webアクセシビリティ</h3><p class="explanation-text">Webアクセシビリティとは、障害の有無や利用環境によらず、Web上の情報・サービスを利用できるようにする考え方である。画像に内容を適切に表す代替テキストを付けると、画像を見られない利用者も読み上げソフトなどで情報を理解できる。極端に小さい文字、タップだけに限定した操作、必要性のない新規ウィンドウの強制は利用しにくさにつながる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．画像への代替テキストの付与</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q15"><h3 class="content-title-orange">問29　圧縮・暗号化・解凍・復号</h3><p class="explanation-text">圧縮は、データの意味や必要な情報を保ちながらファイルサイズを小さくする処理。解凍は圧縮されたデータを展開する処理である。暗号化は第三者が容易に内容を理解できない形に変換する処理、復号は暗号化されたデータを元の情報に戻す処理である。圧縮は容量、暗号化は機密性の確保が主な目的である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．圧縮</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q16"><h3 class="content-title-orange">問30　大容量ファイルのメール送信</h3><p class="explanation-text">ファイルをZIP等の可逆圧縮で小さくできれば、内容を変えずに通信量や送信時間を抑えられる。画像への変換は容量が小さくなる保証がなく、文字が読みにくくなる場合もある。選択肢3の「元のファイルのまま」は鮮明さを保てても通信量の削減にはつながらない。可逆圧縮なら解凍後に元のデータを復元できるので、不鮮明になることを理由に圧縮を避ける必要はない。HTMLメールは書式を付けられる形式であって、添付容量を減らす仕組みではない。なお、すでに圧縮されたファイルでは圧縮効果が小さい場合がある。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．ファイルを圧縮して送信する</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q17"><h3 class="content-title-orange">問31　アドウェア</h3><p class="explanation-text">アドウェアは広告の表示などによって収益を得るソフトウェアである。意図しない広告表示や情報収集を行う悪質なものにも注意する。OSSはソースコードを公開するソフトウェア、シェアウェアは試用などを経て対価を支払うソフトウェア、ランサムウェアはデータの暗号化等により身代金を要求するマルウェアである。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．アドウェア</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q18"><h3 class="content-title-orange">問32　インシデント</h3><p class="explanation-text">情報セキュリティインシデントとは、情報の漏えいやシステム障害など、安全な運用を妨げる事象をいう。プログラムの欠陥は誤動作、オペレータの経験不足やユーザの不注意は誤操作や誤送信などの原因になり得る。正常に動作しているハードウェア自体は、本問の条件では原因とはいえない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1、2、3</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q19"><h3 class="content-title-orange">問33　ワンタイムパスワード</h3><p class="explanation-text">ワンタイムパスワード（OTP：One-Time Password）は、1回の認証または短時間に限って有効なパスワードである。使い回しを防ぎ、盗まれた情報が後から悪用されるリスクを低減する。アクセス権は資源を利用できる権限、セキュリティパッチは脆弱性などを修正するプログラム、タイムスタンプは日時を示す情報である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．ワンタイムパスワード</b></div>
+</section><section class="sample-subquestion" id="basic-group-2-q20"><h3 class="content-title-orange">問34　文字列の暗号化</h3><p class="explanation-text">例から、左端を1文字目として偶数番目の文字だけを五十音順で次の文字に置き換える規則を読み取る。奇数番目はそのまま残す。</p>
+<p class="explanation-text">元の文字列：お・は・よ・う・ご・ざ・い・ま・す</p>
+<p class="explanation-text">変更する文字：は→ひ、う→え、ざ→じ、ま→み。</p>
+<p class="explanation-text">結合すると「おひよえごじいみす」となる。すべての文字をずらすのではなく、1文字おきに処理する点が重要である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．おひよえごじいみす</b></div>
+</section></section><section class="question-section reveal" id="basic-group-3"><div class="question-main-title"><h2>情報の集計と分析（問35～50）</h2></div><section class="sample-subquestion" id="basic-group-3-q1"><h3 class="content-title-orange">問35　標本誤差</h3><p class="explanation-text">全数調査は母集団のすべてを調べる方法、標本調査は母集団の一部を抽出して全体の傾向を推測する方法である。標本を用いることによって推定値と母集団の真の値との間に生じる差が標本誤差である。外れ値は他の値から大きく離れた値、欠損値は記録されていない値であり、標本誤差とは異なる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2．標本誤差</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q2"><h3 class="content-title-orange">問36　尺度水準</h3><p class="explanation-text">名義尺度は分類（血液型など）、順序尺度は順位（満足度の順序など）、間隔尺度は差に意味がある数値、比例尺度は差と比の両方に意味がある数値である。摂氏温度は20℃と25℃の差が5℃という意味を持つが、0℃は温度が存在しないことを意味せず、20℃が10℃の2倍の温度という解釈はできない。したがって間隔尺度となる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．間隔尺度</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q3"><h3 class="content-title-orange">問37　箱ひげ図</h3><p class="explanation-text">箱ひげ図は中央値（第2四分位数）、第1・第3四分位数、ひげなどを用いて、データの散らばりや偏りを表す。平均値を別の記号で併記する形式もある。ひげは作図方法により最大・最小値または外れ値を除いた範囲などを表す。ヒストグラムは階級ごとの度数を棒で表すグラフ、分散は平均との差の2乗の平均、標準偏差は分散の平方根である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．箱ひげ図</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q4"><h3 class="content-title-orange">問38　度数分布表の分析</h3><p class="explanation-text">各グループ10人の評価を階級別に整理する（公式PDF冊子13ページ）。</p>
+<div aria-label="表（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0"><table class="calc-table">
+<thead>
+<tr>
+<th>階級</th>
+<th style="text-align:right">1～2</th>
+<th style="text-align:right">3～4</th>
+<th style="text-align:right">5～6</th>
+<th style="text-align:right">7～8</th>
+<th style="text-align:right">9～10</th>
+<th style="text-align:right">合計</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高校生</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>大学生</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">10</td>
+</tr>
+</tbody>
+</table></div>
+<p class="explanation-text">大学生の1～4点は4人÷10人＝40％、7～10点は5人÷10人＝50％なので、評価は分かれていると判断できる。選択肢1の9～10点は高校生60％、大学生20％が正しい。選択肢3の9～10点のうち高校生の割合は6÷8＝75％であり、85％ではない。選択肢4についても、階級をまとめても評価の傾向は分析できる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2．Bさん</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q5"><h3 class="content-title-orange">問39　散布図と相関係数</h3><p class="explanation-text">相関係数は−1から1までの値を取り、1に近いほど強い正の直線的相関、−1に近いほど強い負の直線的相関を表す。相関が強いほど点は回帰直線の近くに集まる。正なら右上がり、負なら右下がりの傾向であり、0に近い場合は直線的な相関が弱い。相関があることだけで因果関係があるとは判断できない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q6"><h3 class="content-title-orange">問40　ABC分析</h3><p class="explanation-text">ABC分析では、各商品の売上高を大きい順に並べ、構成比と累積構成比を計算する。本問では累積構成比が70％以下をA、70％超90％以下をB、90％超をCとする。</p>
+<p class="explanation-text">売上高合計＝1,000,000円。鮭30％、エビマヨ24％、梅12％なので、ここまでの累積構成比は66％。次のいくらを加えると75％になる。</p>
+<div aria-label="表（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0"><table class="calc-table">
+<thead>
+<tr>
+<th>分類</th>
+<th>商品</th>
+<th>累積構成比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>鮭、エビマヨ、梅</td>
+<td>30%、54%、66%</td>
+</tr>
+<tr>
+<td>B</td>
+<td>いくら、ツナマヨ、カルビ</td>
+<td>75%、83%、89%</td>
+</tr>
+<tr>
+<td>C</td>
+<td>おかか、明太子、昆布、塩</td>
+<td>94%、97%、99%、100%</td>
+</tr>
+</tbody>
+</table></div>
+<p class="explanation-text">売上高の観点からAグループを重点管理するというBさんの判断が適切である。Cグループでも利益率や品ぞろえへの貢献など、別の指標も踏まえて判断することが望ましい。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2．Bさん</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q7"><h3 class="content-title-orange">問41　グラフの選択（構成比）</h3><p class="explanation-text">円グラフは全体を100％とした場合に各項目が占める割合を表すのに適している。折れ線グラフは時系列の変化、棒グラフは数値の大小比較、レーダーチャートは複数の評価項目のバランスを把握するのに適している。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．円グラフ</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q8"><h3 class="content-title-orange">問42　集合縦棒グラフの読み取り</h3><p class="explanation-text">公式PDF冊子15ページのグラフでは、8月のAキャンプ場は約3,000人、Bキャンプ場は約7,500人である。BはAの約2.5倍であり、2倍以上となる。一方、Bの6月は5月より少なく、Aも5月から6月、7月から8月に減少している。したがって「毎月増加」「すべて増加」は不適切である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q9"><h3 class="content-title-orange">問43　グラフの選択（バランス）</h3><p class="explanation-text">レーダーチャートは複数の評価項目を放射状の軸に配置し、値を結んで図形として表す。各項目の強み・弱みやバランスを一目で比較しやすい。円グラフは構成比、折れ線は推移、棒グラフは大小比較に適している。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．レーダーチャート</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q10"><h3 class="content-title-orange">問44　Zグラフ</h3><p class="explanation-text">Zグラフは、月間合計（その月の実績）、累計（期首からの合計）、移動合計（直近12か月の合計など）を同時に示す。季節変動のあるデータでも移動合計を見ると長期的な傾向を把握しやすい。本問では移動合計が全体として上昇しているため、観光客は増加傾向にあると判断できる。月間合計は上下しており、前年同月の実績そのものや来年度の実績をこの図だけで断定することはできない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q11"><h3 class="content-title-orange">問45　MECE</h3><p class="explanation-text">MECE（Mutually Exclusive and Collectively Exhaustive）は、漏れなく重複なく分類する考え方。PDCAは計画・実行・評価・改善を繰り返す方法、ロジカルシンキングは論理的に考えること、ロジックツリーは問題などを階層的に分解して整理する手法である。ロジックツリーを作る際にもMECEの考え方が役立つ。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2．MECE</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q12"><h3 class="content-title-orange">問46　デシジョンテーブル</h3><p class="explanation-text">デシジョンテーブル（決定表）では、条件部のY（満たす）・N（満たさない）の組み合わせに対応する動作を確認する。会員・クーポン有・サービスデイがすべてYの列では10％割引となる。会員でも他の条件により3％・5％割引となり、クーポンを利用しても必ず5％とは限らない。非会員かつクーポン有の列も存在する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q13"><h3 class="content-title-orange">問47　モンテカルロ法</h3><p class="explanation-text">モンテカルロ法は、確率的なモデルに乱数を用いて多数の試行を行い、結果の分布や平均などを推定するシミュレーション手法である。PPM分析は市場成長率と市場占有率による事業分類、ロジックツリーは課題の階層的な分解、KJ法は意見や情報をカード化してグループ化する方法である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．モンテカルロ法</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q14"><h3 class="content-title-orange">問48　費用のシミュレーション</h3><p class="explanation-text">初期費用に4年間の年間費用を加えて比較する。単位は万円。</p>
+<ul>
+<li>委託なし：250×4＝1,000</li>
+<li>A社：900＋900×5％×4＝1,080</li>
+<li>B社：800＋800×8％×4＝1,056</li>
+<li>C社：700＋700×10％×4＝980</li>
+</ul>
+<p class="explanation-text">C社が最も少なく、委託しない場合より20万円少ない。年間費用だけで比較せず、初期費用も含める必要がある。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．C社に委託する</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q15"><h3 class="content-title-orange">問49　流れ図のトレース</h3><p class="explanation-text">代入処理は矢印の右側の変数に計算結果を記憶する。a＝2、b＝8、c＝6を順に入力して、流れ図の処理を上から追う。</p>
+<p class="explanation-text">x＝a＋b＝2＋8＝10</p>
+<p class="explanation-text">y＝x×3＝10×3＝30</p>
+<p class="explanation-text">z＝y÷c＝30÷6＝5</p>
+<p class="explanation-text">最後に出力されるのは変数zである。</p>
+<div class="answer-red-bold-underline"><b>Ａ．5</b></div>
+</section><section class="sample-subquestion" id="basic-group-3-q16"><h3 class="content-title-orange">問50　最大値を求める流れ図</h3><p class="explanation-text">Maxにはそれまでに入力された最大値を保持する。新たな入力値kがMaxより大きければ、Maxをkに更新する。同じ値の場合は先に入力されたデータを優先するので更新しない。したがって、等号を含む≧ではなく、＞を使用する。−1は入力終了を示す値であり、通常の集計対象に含めない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．k ＞ Max</b></div>
+</section></section><section class="question-section reveal" id="processing"><div class="question-main-title"><h2>情報処理</h2></div><div class="question-subheader-blue">サンプル問題 第２版</div><div class="source-box"><p class="explanation-text">出典：全国商業高等学校協会『情報処理検定試験 新科目 サンプル問題 第２版』（令和8年3月）、冊子20～34ページ。問題文・図表は公式PDFを参照してください。</p>
+</div></section><section class="question-section reveal" id="processing-group-1"><div class="question-main-title"><h2>CBT方式試験（問1～25）</h2></div><section class="sample-subquestion" id="processing-group-1-q1"><h3 class="content-title-orange">問1　著作隣接権</h3><p class="explanation-text">著作隣接権は著作物の伝達に重要な役割を果たす実演家、レコード製作者、放送事業者、有線放送事業者に認められる権利である。産業財産権は特許権・実用新案権・意匠権・商標権の総称。同一性保持権は著作者人格権の一つで、著作者の意に反する改変を受けない権利である。実用新案権は物品の形状・構造・組合せに関する考案を保護する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．著作隣接権</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q2"><h3 class="content-title-orange">問2　文字コード</h3><p class="explanation-text">ASCIIは英数字や記号などを7ビット（128種類）で表す規格である。JISコードやシフトJISコードは主に日本語を含む文字の表現に用いられる。シフトJISでは半角英数字などを1バイト、漢字などを2バイトで表す。Unicodeはさまざまな言語の文字を共通の文字コード体系で扱うための規格である。UTF-8などはUnicodeをバイト列に変換する符号化方式である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．Unicode</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q3"><h3 class="content-title-orange">問3　音声ファイル形式</h3><p class="explanation-text">WAVは音声を記録するファイル形式であり、一般的な非圧縮PCM形式では、デジタル化済みの音声データを圧縮せず保存できる。MP3は一般に非可逆圧縮を用いて容量を削減する。MIDIは主に演奏情報を記録する形式であり、録音波形そのものではない。BMPは画像ファイルの形式である。なお、WAVという容器形式でも圧縮音声を格納できる場合がある。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．wav</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q4"><h3 class="content-title-orange">問4　ワイルドカードによる検索</h3><p class="explanation-text">ワイルドカードの「?」は任意の1文字、「*」は任意の0文字以上を表す。検索対象は <code>zensho.txt</code> である。</p>
+<ol>
+<li><code>zen*</code>：先頭がzenであるため一致する。</li>
+<li><code>*.txt</code>：拡張子がtxtなので一致する。</li>
+<li><code>??????.t*</code>：拡張子より前が6文字、拡張子がtで始まるため一致する。</li>
+<li><code>zen*.??</code>：拡張子を2文字に限定しているがtxtは3文字なので一致しない。</li>
+</ol>
+<div class="answer-red-bold-underline"><b>Ａ．1、2、3</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q5"><h3 class="content-title-orange">問5　パケット</h3><p class="explanation-text">パケットは、通信データを分割し、宛先や送信元などの情報を付加した伝送単位である。サブネットマスクはIPアドレスのネットワーク部とホスト部を区別するもの、セクタは磁気ディスクなどの記憶単位、プロトコルは通信手順やデータ形式などを定めた規約である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．パケット</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q6"><h3 class="content-title-orange">問6　XML</h3><p class="explanation-text">XML（Extensible Markup Language）は、利用目的に応じて独自のタグを定義し、文書やデータの構造を表現する言語である。HTMLはWebページの文書構造を記述するための言語、XHTMLはHTMLをXMLの規則に従って記述する形式、CookieはWebサイトがブラウザに保存させる小さなデータである。「独自のタグを定義」が判断の決め手となる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．XML</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q7"><h3 class="content-title-orange">問7　プロキシサーバ</h3><p class="explanation-text">プロキシ（代理）サーバは内部のコンピュータに代わって外部のサーバへ接続する中継サーバであり、接続制御やキャッシュなどにも利用される。POPサーバは電子メールの受信、SMTPサーバは電子メールの送信・転送、WebサーバはWebページ等の提供に使用される。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．プロキシサーバ</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q8"><h3 class="content-title-orange">問8　サブネットマスクとホスト数</h3><p class="explanation-text">255.255.255.192を2進数で表すと、<code>11111111.11111111.11111111.11000000</code> となる。1が26ビット、0が6ビットなので、ホスト部の組み合わせは2⁶＝64通り。通常のIPv4サブネットでは、ホスト部がすべて0のネットワークアドレスと、すべて1のブロードキャストアドレスはホストに割り当てない。</p>
+<p class="explanation-text">最大ホスト数＝2⁶−2＝62台。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．62</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q9"><h3 class="content-title-orange">問9　可逆圧縮</h3><p class="explanation-text">可逆圧縮は解凍後に圧縮前のデータを完全に復元できる方式で、文書ファイルなどに適している。非可逆圧縮は一部の情報を削減して容量を小さくするため、元のデータを完全には復元できない。シンプレックス・デュプレックスはシステムの構成方法であり、圧縮方式ではない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．可逆圧縮</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q10"><h3 class="content-title-orange">問10　デュプレックスシステム</h3><p class="explanation-text">デュプレックスシステムは主系と予備系を用意し、主系で障害が発生した際に予備系に切り替えて処理を継続する方式である。デュアルシステムは一般に2系統で同じ処理を行い、結果を照合して信頼性を高める。シンプレックスは単一系統、クライアントサーバはサービス提供側と利用側に役割を分担する方式である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．デュプレックスシステム</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q11"><h3 class="content-title-orange">問11　オンデマンド配信</h3><p class="explanation-text">オンデマンド配信は、利用者が視聴したい時にコンテンツを要求して視聴する方式である。テレビの放送時間のように決められた時刻に合わせる必要がない。通信速度やデータ容量はコンテンツによって異なり、録音・録画の可否もサービスの仕様などによる。撮影中の映像をリアルタイムで届ける方式はライブ配信である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q12"><h3 class="content-title-orange">問12　ソーシャルエンジニアリング</h3><p class="explanation-text">ソーシャルエンジニアリングは、人の心理や不注意、行動上の隙を利用して機密情報を不正に取得する手口の総称である。画面ののぞき見などが例となる。DoS攻撃はサービスの停止を狙う攻撃、ガンブラーは改ざんされたWebサイトなどを介した感染拡大の手口、キーロガーはキー入力を記録する仕組みであり、本問の説明とは異なる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．ソーシャルエンジニアリング</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q13"><h3 class="content-title-orange">問13　不正のトライアングル</h3><p class="explanation-text">不正のトライアングルは、動機（不正を行う理由）、機会（不正を実行できる環境）、正当化（自分の行為を正しいと考える理由）の3要素である。内部統制では特に不正の機会を減らす仕組みが重要となる。機密性・完全性・可用性は情報セキュリティの3要素であり、別の概念である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．動機・機会・正当化</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q14"><h3 class="content-title-orange">問14　生体認証の種類</h3><p class="explanation-text">網膜認証は眼球の奥にある網膜の血管パターンを利用する認証方式である。虹彩認証は瞳孔の周囲にある虹彩の模様、静脈パターン認証は主に手のひらや指などの静脈の形、声紋認証は声の特徴を利用する。「目の血管パターン」が網膜認証の判断の決め手となる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．網膜認証</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q15"><h3 class="content-title-orange">問15　他人受入率と本人拒否率</h3><p class="explanation-text">他人受入率（FAR）は本人でない人を誤って認証する割合であり、低いほど安全性が高い。本人拒否率（FRR）は正しい本人を拒否する割合であり、低いほど利用者の利便性が高い。一般に認証を厳しくすると他人受入率は下がる一方で本人拒否率が上がることがあるため、両者のバランスが重要である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2．他人受入率が低いほど安全、本人拒否率が低いほど便利</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q16"><h3 class="content-title-orange">問16　電子透かし</h3><p class="explanation-text">電子透かしは画像・音声などのデータに著作者や識別情報を埋め込む技術で、著作権保護や不正利用の追跡などに利用される。CAは電子証明書を発行する認証局、ディスク暗号化は保存データの機密性を確保する技術、電子署名は送信元の確認や改ざん検知に用いる技術である。電子透かしだけで無断利用を完全に防げるわけではない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．電子透かし</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q17"><h3 class="content-title-orange">問17　アクセスログ</h3><p class="explanation-text">アクセスログはWebサイト等へのアクセス状況を記録するもので、一般にアクセス日時、参照元（リファラ）、要求されたファイルやURL、IPアドレス、応答結果などが記録される。プリンタ情報や通話記録、入室記録などは別の種類のログであり、本問で想定するWebアクセスログの組み合わせではない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．アクセス日時・アクセス元のURL・アクセスしたファイル</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q18"><h3 class="content-title-orange">問18　行の挿入</h3><p class="explanation-text">表計算ソフトで行を選んで挿入すると、通常は選択した行の上に新しい行が挿入される。7行目と8行目の間に1行を挿入するため、8行目だけを選択する。7行目を選択すると7行目の上に挿入され、複数行を選択するとその行数分の空白行が挿入される。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．8行目を選択</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q19"><h3 class="content-title-orange">問19　目的に合った資料作成</h3><p class="explanation-text">目的は4～6月の各支店の売上状況を目標と比較して説明することである。そのため、支店名・月別実績・合計・目標・目標達成率を1行にまとめる選択肢1が比較しやすい。例えば東京支店の合計は168＋441＋250＝859万円、目標達成率は859÷900×100＝95.4％である。選択肢2も数値を含むが支店名が離れており読みづらく、3は4月から6月の増加率のみ、4は売上高と目標が別表になっている。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q20"><h3 class="content-title-orange">問20　相対参照・絶対参照・複合参照</h3><p class="explanation-text">複利計算の式は「初期投資額×(1＋利率)^年数」。B6から右・下へコピーするため、初期投資額のB3は行列とも固定する。利率は5行目の各列から取得するため行だけ固定し、年数はA列の各行から取得するため列だけ固定する。</p>
+<div class="explanation-box-green" style="overflow-wrap:anywhere;"><code>=$B$3*(1+B$5)^$A6</code></div>
+<p class="explanation-text">例えばC7にコピーすると <code>=$B$3*(1+C$5)^$A7</code> となる。選択肢1は参照がすべて移動し、3は固定する行・列が逆、4はすべて固定されるため利率や年数が変化しない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．2</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q21"><h3 class="content-title-orange">問21　SUM関数</h3><p class="explanation-text">B7では4月の各店舗の来店者数であるB3:B6の合計を求める。右側へコピーすると集計対象をC3:C6、D3:D6に移動させる必要があるので相対参照を使用する。B7自体を範囲に含めると循環参照になり、絶対参照では5月・6月も4月の値を集計してしまう。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．<code>=SUM(B3:B6)</code></b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q22"><h3 class="content-title-orange">問22　VLOOKUP関数（近似一致）</h3><p class="explanation-text">評価点を判定表の下限値（0、8、12）と照合し、該当する判定を取り出す。例えば評価8.5は8以上12未満の区分でBとなる。判定表A24:C26の第3列を返し、下限値に基づいて近似一致（TRUE）で検索する。表の範囲はコピーしても移動しないよう絶対参照にする。FALSEでは8.5など下限値と完全一致しないデータを検索できない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．<code>=VLOOKUP(E6,$A$24:$C$26,3,TRUE)</code></b></div>
+<aside aria-label="注意・補足" class="exam-tip">補足：公式問題文には「E20までコピー」とあるが、判定を求める列はF列なので、実際の操作ではF20までの下方向へのコピーと読むのが自然である。</aside>
+</section><section class="sample-subquestion" id="processing-group-1-q23"><h3 class="content-title-orange">問23　円グラフのデータ範囲</h3><p class="explanation-text">グラフのタイトルは6月の店舗別来店者数の割合である。分類名はA列、6月の値はD列にあり、4店舗のデータは3～6行目である。見出しも含めてA2:A6とD2:D6を選択する。7行目の合計値を円グラフの項目に加えると二重計上になる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．3．A2:A6 と D2:D6</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q24"><h3 class="content-title-orange">問24　グラフのタイトル</h3><p class="explanation-text">折れ線グラフの値は4月4,049人、5月4,754人、6月3,721人であり、表の駅前店の値と一致する。対象は駅前店1店舗、横軸は月、縦軸は来店者数である。時系列に沿った変化を示しているので「推移」が適切である。割合や他店舗との比較、売上高を示すグラフではない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．1．駅前店の4月～6月の来店者数の推移</b></div>
+</section><section class="sample-subquestion" id="processing-group-1-q25"><h3 class="content-title-orange">問25　ノンバーバルコミュニケーション</h3><p class="explanation-text">ノンバーバルコミュニケーションは、言葉以外の手段で情報や感情を伝えることをいう。ジェスチャ、視線、表情などが該当する。言語による会話や文章はバーバルコミュニケーションに分類される。</p>
+<div class="answer-red-bold-underline"><b>Ａ．4．言語</b></div>
+</section></section><section class="question-section reveal" id="processing-group-2"><div class="question-main-title"><h2>実技試験　売上報告書（冊子31～34ページ）</h2></div><section aria-label="一般的な解法" class="general-method" id="processing-group-2-q1"><h4>一般的な解法</h4><p class="explanation-text">表の完成条件を確認し、資料から必要な数値を入力した後、関数式を設定してコピーする。並べ替えは集計・計算が終わってから、グラフ作成は並べ替え後のデータを使って行う。数値の表示形式と、実際の値を丸める処理を区別する。</p>
+</section><section class="sample-subquestion" id="processing-group-2-q2"><h3 class="content-title-orange">1．8月の目標設定</h3><p class="explanation-text">2行目のタイトルを「売上報告書」とし、E5の見出しを「7月実績数」とする。完成例に合わせて配置・罫線を設定する。</p>
+<p class="explanation-text">提供データではB列に分類、C～E列に5～7月実績数がある。F列で平均、G列で最大、H列で8月目標数を求める。</p>
+<ul>
+<li>F6：<code>=AVERAGE(C6:E6)</code> （表示形式を整数にする）</li>
+<li>G6：<code>=MAX(C6:E6)</code></li>
+<li>H6：<code>=ROUND(F6*1.2,-2)</code> （100の位に四捨五入）</li>
+</ul>
+<p class="explanation-text">各式を11行目までコピーする。平均は表示上整数であっても内部に小数を保持する。飲料の平均は(17,352＋14,971＋16,528)÷3＝16,283.666…、表示は16,284。目標は16,283.666…×1.2＝19,540.4→19,500となる。問題文の「100円未満」は数量の表なので「100個単位」として処理する。</p>
+<div aria-label="表（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0"><table class="calc-table">
+<thead>
+<tr>
+<th>分類</th>
+<th style="text-align:right">平均（表示）</th>
+<th style="text-align:right">最大</th>
+<th style="text-align:right">8月目標数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>飲料</td>
+<td style="text-align:right">16,284</td>
+<td style="text-align:right">17,352</td>
+<td style="text-align:right">19,500</td>
+</tr>
+<tr>
+<td>菓子</td>
+<td style="text-align:right">4,830</td>
+<td style="text-align:right">5,284</td>
+<td style="text-align:right">5,800</td>
+</tr>
+<tr>
+<td>弁当・パン</td>
+<td style="text-align:right">5,129</td>
+<td style="text-align:right">5,486</td>
+<td style="text-align:right">6,200</td>
+</tr>
+<tr>
+<td>アイス</td>
+<td style="text-align:right">1,903</td>
+<td style="text-align:right">2,509</td>
+<td style="text-align:right">2,300</td>
+</tr>
+<tr>
+<td>お土産</td>
+<td style="text-align:right">2,707</td>
+<td style="text-align:right">3,146</td>
+<td style="text-align:right">3,200</td>
+</tr>
+<tr>
+<td>新幹線グッズ</td>
+<td style="text-align:right">3,075</td>
+<td style="text-align:right">3,521</td>
+<td style="text-align:right">3,700</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="sample-subquestion" id="processing-group-2-q3"><h3 class="content-title-orange">2．8月の分類別売上数量</h3><p class="explanation-text">資料からC19に3,927、C20に3,315を入力する。D15には、分類名から目標数を検索して実績数を割る式を設定する。</p>
+<div class="explanation-box-green" style="overflow-wrap:anywhere;"><code>=C15/VLOOKUP(B15,$B$6:$H$11,7,FALSE)</code></div>
+<p class="explanation-text">分類名を完全一致で検索し、第7列（H列）の8月目標数を取得する。参照表は絶対参照にして、20行目までコピーする。パーセント表示・小数1桁を設定した後、B15:D20全体をD列の降順に並べ替える。分類名と実績数の対応が崩れないように、D列だけを並べ替えない。</p>
+<div aria-label="表（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0"><table class="calc-table">
+<thead>
+<tr>
+<th>分類（並べ替え後）</th>
+<th style="text-align:right">8月実績数</th>
+<th style="text-align:right">目標達成率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>アイス</td>
+<td style="text-align:right">4,192</td>
+<td style="text-align:right">182.3%</td>
+</tr>
+<tr>
+<td>お土産</td>
+<td style="text-align:right">3,927</td>
+<td style="text-align:right">122.7%</td>
+</tr>
+<tr>
+<td>菓子</td>
+<td style="text-align:right">6,816</td>
+<td style="text-align:right">117.5%</td>
+</tr>
+<tr>
+<td>飲料</td>
+<td style="text-align:right">18,924</td>
+<td style="text-align:right">97.0%</td>
+</tr>
+<tr>
+<td>新幹線グッズ</td>
+<td style="text-align:right">3,315</td>
+<td style="text-align:right">89.6%</td>
+</tr>
+<tr>
+<td>弁当・パン</td>
+<td style="text-align:right">5,391</td>
+<td style="text-align:right">87.0%</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="sample-subquestion" id="processing-group-2-q4"><h3 class="content-title-orange">3．グラフの作成</h3><p class="explanation-text">並べ替え後の分類名と8月実績数（B14:C20）を選択して集合縦棒グラフを作成する。目標達成率はグラフの対象ではない。タイトルを「8月の分類別売上数量」、縦軸ラベルを「売上数量」とし、縦軸は最小0、最大20,000、主単位5,000を指定する。軸ラベルの方向は文字を縦に並べる完成例に合わせ、凡例を下側に配置する。実績数のデータラベルを付け、分類の順序が表の並べ替え結果と一致していることを確認する。</p>
+</section><section class="sample-subquestion" id="processing-group-2-q5"><h3 class="content-title-orange">4．飲料の商品別売上高</h3><p class="explanation-text">資料からD44＝700、E44＝773、D45＝97、E45＝110を入力する。C46に <code>=SUM(C41:C45)</code> を設定しF46までコピーする。各月の合計は5月3,079、6月2,664、7月2,940、8月3,275（千円）。</p>
+<p class="explanation-text">G41（構成比）：<code>=ROUND(F41/$F$46,3)</code></p>
+<p class="explanation-text">8月の売上高を8月の総売上高で割り、割合を小数第3位まで丸めてパーセント表示（小数第1位）にする。分母のF46は絶対参照。冊子31ページの丸め指示には表現上の曖昧さがあるため、冊子34ページの審査基準の数値に合わせる。</p>
+<p class="explanation-text">H41（順位）：<code>=RANK.EQ(F41,$F$41:$F$45,0)</code></p>
+<p class="explanation-text">降順のため、第3引数は0。順位の比較範囲を固定する。</p>
+<p class="explanation-text">I41（備考）：<code>=IF(OR(F41&gt;C41,G41&gt;=25%),"○","")</code></p>
+<p class="explanation-text">8月売上高が5月を超えるか、構成比が25％以上かのどちらかを満たせば○を表示するのでOR関数を用いる。両方を要求するANDではない。各式を45行目までコピーする。</p>
+<div aria-label="表（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0"><table class="calc-table">
+<thead>
+<tr>
+<th>商品</th>
+<th style="text-align:right">8月売上高</th>
+<th style="text-align:right">構成比</th>
+<th style="text-align:right">順位</th>
+<th>備考</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>果汁飲料</td>
+<td style="text-align:right">344</td>
+<td style="text-align:right">10.5%</td>
+<td style="text-align:right">4</td>
+<td></td>
+</tr>
+<tr>
+<td>コーヒー</td>
+<td style="text-align:right">1,304</td>
+<td style="text-align:right">39.8%</td>
+<td style="text-align:right">1</td>
+<td>○</td>
+</tr>
+<tr>
+<td>炭酸飲料</td>
+<td style="text-align:right">795</td>
+<td style="text-align:right">24.3%</td>
+<td style="text-align:right">2</td>
+<td>○</td>
+</tr>
+<tr>
+<td>緑茶</td>
+<td style="text-align:right">687</td>
+<td style="text-align:right">21.0%</td>
+<td style="text-align:right">3</td>
+<td></td>
+</tr>
+<tr>
+<td>その他</td>
+<td style="text-align:right">145</td>
+<td style="text-align:right">4.4%</td>
+<td style="text-align:right">5</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p class="explanation-text">コーヒーは8月が5月より少ないが構成比が25％以上なので○、炭酸飲料は構成比25％未満でも8月が5月を上回るので○となる。その他は5月と8月が同額であり、条件が「より大きい」なので○にならない。</p>
+<p class="explanation-text">最後に公式完成例に合わせて罫線、桁区切り、パーセントの表示形式を確認する。関数式は完成値を得る一例である。</p>
+</section></section><section class="question-section reveal" id="software"><div class="question-main-title"><h2>ソフトウェア活用</h2></div><div class="question-subheader-blue">サンプル問題 第２版</div><div class="source-box"><p class="explanation-text">出典：全国商業高等学校協会『情報処理検定試験 新科目 サンプル問題 第２版』（令和8年3月）、冊子35～52ページ。問題文・図表は公式PDFを参照してください。本試験形式の正答は冊子48ページの審査基準と照合しています。問題条件と審査基準が一致しない箇所は、公式正答と問題から導かれる答えを併記します。参考問題は公式解答が掲載されていないため、解答例として示します。</p>
+</div></section><section class="question-section reveal" id="software-group-1"><div class="question-main-title"><h2>PBT方式試験（1回分）</h2></div></section><section class="question-section reveal" id="software-group-2"><div class="question-main-title"><h2>【1】用語選択（冊子35ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><section aria-label="一般的な解法" class="general-method" id="software-group-2-q1"><h4>一般的な解法</h4><p class="explanation-text">説明文の中心となる語句から、ネットワーク、統計、経営、情報セキュリティなどの分野を判断する。同じ分野の用語が複数ある場合には、対象・目的・処理方法の違いに着目する。</p>
+</section><section class="sample-subquestion" id="software-group-2-q2"><h3 class="content-title-orange">1．無線LANの識別名</h3><p class="explanation-text">SSID（Service Set Identifier）は無線LANのネットワークを識別する名称である。端末は接続先のSSIDを指定してアクセスポイント等に接続する。テザリングはスマートフォン等の通信回線を他の機器と共有する方法で、SSIDそのものではない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．カ．SSID</b></div>
+</section><section class="sample-subquestion" id="software-group-2-q3"><h3 class="content-title-orange">2．ファイルのまとめ・展開</h3><p class="explanation-text">アーカイバは複数のファイルやディレクトリをまとめて一つのアーカイブファイルにしたり、展開して元のファイルに戻したりするソフトウェアである。圧縮機能を備えるものも多いが、複数ファイルの集約とデータの圧縮は別の処理である。RAIDは複数の記憶装置を組み合わせて利用する技術である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．エ．アーカイバ</b></div>
+</section><section class="sample-subquestion" id="software-group-2-q4"><h3 class="content-title-orange">3．標本の抽出方法</h3><p class="explanation-text">無作為抽出法は乱数などを用い、調査者の主観が入らないように母集団から標本を抽出する方法である。有意抽出法（問題の表記は「有為抽出法」）は調査者が目的に沿って対象を選ぶ方法であり、選び方によって偏りが生じる可能性がある。</p>
+<div class="answer-red-bold-underline"><b>Ａ．コ．無作為抽出法</b></div>
+</section><section class="sample-subquestion" id="software-group-2-q5"><h3 class="content-title-orange">4．インボイス</h3><p class="explanation-text">インボイス（適格請求書）は取引に係る消費税の適用税率や税額などの所定事項を記載した書類である。売り手と買い手の間で取引に関する税額を正確に把握する役割を持つ。解答群のウ（RAID）は記憶装置の技術であり、この説明とは一致しない。</p>
+<div class="answer-red-bold-underline"><b>問題文に基づく解答：キ．インボイス</b></div>
+<div class="answer-red-bold-underline"><b>公式審査基準（冊子48ページ）：ウ</b></div>
+<aside aria-label="注意・補足" class="exam-tip">注意：審査基準の記号と用語の説明が一致しない。公式の訂正が確認できるまでは、両方を明示して学習すること。</aside>
+</section><section class="sample-subquestion" id="software-group-2-q6"><h3 class="content-title-orange">5．認証サーバ</h3><p class="explanation-text">認証サーバは利用者やコンピュータの識別情報を確認し、正当な利用者であることを認証するサーバである。許可された主体にアクセスを認める仕組みの一部となる。データベースサーバはデータの蓄積・検索・更新などを提供するサーバであり、認証自体が主目的ではない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ケ．認証サーバ</b></div>
+</section></section><section class="question-section reveal" id="software-group-3"><div class="question-main-title"><h2>【2】用語と説明文の対応（冊子35ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><section class="sample-subquestion" id="software-group-3-q1"><h3 class="content-title-orange">1．TCO</h3><p class="explanation-text">TCO（Total Cost of Ownership）は設備・システムの導入、運用・保守、廃棄までに要する総費用。初期費用（イニシャルコスト）だけではなく、消耗品費・修理費・サポート費なども含む。クは運用時に発生するランニングコストのみの説明である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ケ</b></div>
+</section><section class="sample-subquestion" id="software-group-3-q2"><h3 class="content-title-orange">2．シンクライアント</h3><p class="explanation-text">クライアント端末の機能を最小限にし、アプリケーションの実行やデータの管理を主にサーバ側で行う方式である。管理の集中化や端末側の情報漏えいリスクの低減などにつながる。NAS（キ）はネットワークに接続して使用する記憶装置であり、端末構成の考え方とは異なる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．エ</b></div>
+</section><section class="sample-subquestion" id="software-group-3-q3"><h3 class="content-title-orange">3．フールプルーフ</h3><p class="explanation-text">利用者が誤操作することを想定し、誤った操作をできないようにしたり、重大な障害を防いだりする設計思想である。フェールセーフ（コ）は故障時に安全側に動作させる考え方、フェールソフト（カ）は障害時に機能を縮小して稼働を継続する考え方である。「人の誤操作」がフールプルーフの決め手となる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ</b></div>
+</section><section class="sample-subquestion" id="software-group-3-q4"><h3 class="content-title-orange">4．ERP</h3><p class="explanation-text">ERP（Enterprise Resource Planning）は企業の人材・資材・資金・情報などの経営資源を統合的に管理して、企業全体の業務の効率化・最適化を図る考え方またはシステムである。アのリスクマネジメントは損失を防止・低減するための管理であり、ERPとは目的が異なる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ウ</b></div>
+</section><section class="sample-subquestion" id="software-group-3-q5"><h3 class="content-title-orange">5．トレーサビリティ</h3><p class="explanation-text">トレーサビリティは製品の原材料、生産、流通などの履歴を追跡できるようにする仕組みである。食品などで問題が発生した場合に、その原因や対象範囲を特定するために活用できる。「過程の可視化」「追跡可能」が判断の決め手となる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．オ</b></div>
+</section></section><section class="question-section reveal" id="software-group-4"><div class="question-main-title"><h2>【3】計算・用語（冊子36～37ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><section class="sample-subquestion" id="software-group-4-q1"><h3 class="content-title-orange">問1　回帰分析</h3><p class="explanation-text">回帰直線式 y＝7.5x＋5.0 に予測気温 x＝30 を代入する。傾き7.5は気温が1℃上昇したときの販売予測数の変化を表す。切片5.0も忘れずに加える。</p>
+<p class="explanation-text">30×7.5＋5＝225＋5＝230個。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ．230個</b></div>
+</section><section class="sample-subquestion" id="software-group-4-q2"><h3 class="content-title-orange">問2　平均故障間隔（MTBF）</h3><p class="explanation-text">MTBF（Mean Time Between Failures）は稼働時間の合計を故障回数で割って求める。修理中の時間を含めないことに注意する。</p>
+<ul>
+<li>第1区間：36−0＝36時間</li>
+<li>第2区間：60−40＝20時間</li>
+<li>第3区間：100−66＝34時間</li>
+<li>稼働時間合計：36＋20＋34＝90時間</li>
+</ul>
+<p class="explanation-text">100時間の時点で3回目の故障が発生しているため、故障回数は3回。90÷3＝30時間となる。</p>
+<div class="answer-red-bold-underline"><b>問題文に基づく解答：イ．30時間</b></div>
+<div class="answer-red-bold-underline"><b>公式審査基準（冊子48ページ）：ウ．45時間</b></div>
+<aside aria-label="注意・補足" class="exam-tip">注意：45時間は稼働時間90時間を2回で割った値である。図表には100時間時点の故障も明記されているため、通常のMTBFの計算では3回を用いる。公式の訂正が確認できるまでは両者を区別する。</aside>
+</section><section class="sample-subquestion" id="software-group-4-q3"><h3 class="content-title-orange">問3　公開鍵暗号方式</h3><p class="explanation-text">公開鍵暗号方式は暗号化と復号で異なる鍵を使用する。受信者の公開鍵で暗号化したデータは対応する受信者の秘密鍵で復号するため、公開鍵を公開しても公開鍵そのものでは復号できない（適切な暗号方式・鍵管理を前提とする）。イは通信相手の組み合わせごとに共通鍵を用意する方式の考え方である。ウは秘密鍵を送信者に送るとしているが、秘密鍵は受信者が厳重に管理する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア</b></div>
+</section><section class="sample-subquestion" id="software-group-4-q4"><h3 class="content-title-orange">問4　M/M/1待ち行列</h3><p class="explanation-text">平均到着率をλ、平均サービス率をμとすると、M/M/1モデルの平均待ち時間（サービス時間を除く）は λ÷{μ×(μ−λ)} で求める。平均サービス時間の短縮後は2分/人であるため、μ＝1÷2＝0.5人/分となる。</p>
+<p class="explanation-text">利用率ρ＝λ÷μ＝0.1÷0.5＝0.2。</p>
+<p class="explanation-text">平均待ち時間＝ρ÷(μ−λ)＝0.2÷(0.5−0.1)＝0.5分。</p>
+<p class="explanation-text">平均サービス時間を含む平均系内時間は2.5分になるので、問題が「待ち時間」を尋ねている点に注意する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア．0.5分</b></div>
+</section><section class="sample-subquestion" id="software-group-4-q5"><h3 class="content-title-orange">問5　圧縮率</h3><p class="explanation-text">本問の圧縮率40％は「圧縮後の容量÷圧縮前の容量」を意味する。圧縮前の容量をxとすると、x×0.4＝200MBである。</p>
+<p class="explanation-text">x＝200÷0.4＝500MB。</p>
+<p class="explanation-text">圧縮後の容量に40％を掛けるのではなく、圧縮前を逆算するため割る。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ．500MB</b></div>
+</section></section><section class="question-section reveal" id="software-group-5"><div class="question-main-title"><h2>【4】経営分析・ネットワーク（冊子38～40ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><section class="sample-subquestion" id="software-group-5-q1"><h3 class="content-title-orange">問1　全数調査と標本調査</h3><p class="explanation-text">社員1は購入経験者全員を対象とする全数調査を提案している。社員2は購入経験者の一部を対象にする標本調査を提案しており、全数調査より時間や費用を抑えられるが標本誤差が生じる。社員3のように常連客だけを対象にすると、購入頻度の低い顧客の意見が反映されず、偏りが生じ得る。したがってイが最も適切である。</p>
+<aside aria-label="注意・補足" class="exam-tip">補足：標本調査の精度は標本の絶対数や抽出方法などにも依存する。母集団に対する標本数の割合だけで精度が決まるわけではない。</aside>
+<div class="answer-red-bold-underline"><b>Ａ．イ</b></div>
+</section><section class="sample-subquestion" id="software-group-5-q2"><h3 class="content-title-orange">問2　クロス集計表</h3><p class="explanation-text">女性の販売数を各年代から合計する。58＋48＋47＋40＋37＝230枚。全体は500枚なので、女性の購入割合は230÷500×100＝46％。5割以上ではないためウが誤りである。</p>
+<p class="explanation-text">年代別合計は106、103、98、91、102枚であり、大きな偏りはない。C商品の男性は30、30、20、10、10枚と若い年代が多いが、女性は25、20、25、20、20枚で大きな違いはない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ウ</b></div>
+</section><section class="sample-subquestion" id="software-group-5-q3"><h3 class="content-title-orange">問3　アローダイアグラム</h3><p class="explanation-text">全体の最短所要日数は、各経路の所要日数のうち最長となるクリティカルパスで決まる。ダミー線の所要日数は0日として扱う。</p>
+<ul>
+<li>A→D→F→H：5＋6＋3＋2＝16日</li>
+<li>A→C→E→G→H：5＋3＋2＋3＋2＝15日</li>
+<li>A→C→E→ダミー→F→H：5＋3＋2＋0＋3＋2＝15日</li>
+<li>B→E→G→H（またはダミー→F）：6＋2＋3＋2＝13日</li>
+</ul>
+<p class="explanation-text">最長の経路はA→D→F→Hの16日。Eを1日延長してもEを含む最長経路は16日となるだけなので、全体の所要日数は変わらない。Dを1日延長すると17日となる。Hを1日に短縮した場合は16日から15日になり、ウの記述とは異なる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ</b></div>
+</section><section class="sample-subquestion" id="software-group-5-q4"><h3 class="content-title-orange">問4　売上数量・気温・日照時間</h3><p class="explanation-text">まず最高気温と売上数量の大まかな関係を読み取る。高温の日は売上数量が多い傾向がある。次に、最高気温が近い日を比較して日照時間と売上数量の関係を確認する。例えば3日と4日は最高気温がほぼ同じだが、日照時間が長い3日の方が売上数量は多い。したがって「日照時間が長いほど売上数量が少なくなる」というウが不適切である。グラフから傾向は読み取れるが、因果関係までは断定できない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ウ</b></div>
+</section><section class="sample-subquestion" id="software-group-5-q5"><h3 class="content-title-orange">問5　IPv4アドレスの設定</h3><p class="explanation-text">サブネットマスク255.255.255.0では先頭24ビットがネットワーク部、残り8ビットがホスト部となる。192.168.1.0はホスト部がすべて0であり、このネットワーク自体を表すネットワークアドレスなので、通常の端末に割り当てることはできない。</p>
+<p class="explanation-text">各機器は同じ192.168.1.0/24に属している。デフォルトゲートウェイとDNSサーバが別のアドレスでも問題はない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ウ</b></div>
+</section></section><section class="question-section reveal" id="software-group-6"><div class="question-main-title"><h2>【5】関係データベース（冊子41～42ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><section aria-label="一般的な解法" class="general-method" id="software-group-6-q1"><h4>一般的な解法</h4><p class="explanation-text">主キーと外部キーによって表同士の関係を把握し、SQLのFROM・WHERE・GROUP BY・HAVING・SELECTが何を行うかを順に確認する。集計結果の条件はHAVING、集計前の個々の行の条件はWHEREを用いる。</p>
+</section><section class="sample-subquestion" id="software-group-6-q2"><h3 class="content-title-orange">問1　主キーと外部キー</h3><p class="explanation-text">主キーは表のレコードを一意に識別できる項目である。売上コードは各売上レコードで異なり、主キーとなる。上映コードは上映表、種別コードはチケット種別表と対応する外部キーである。上映コードには重複があり、枚数は他表を参照するキーではない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ</b></div>
+</section><section class="sample-subquestion" id="software-group-6-q3"><h3 class="content-title-orange">問2　SQLの結合・抽出</h3><p class="explanation-text">映画表と上映表を映画コードで結合し、上映コードがJ004の行だけを抽出する。上映表のJ004は映画コードE001に対応する。映画表でE001を探すと、タイトルは〇〇〇〇、区分は一般となる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア．〇〇〇〇、一般</b></div>
+</section><section class="sample-subquestion" id="software-group-6-q4"><h3 class="content-title-orange">問3　GROUP BYとHAVING</h3><p class="explanation-text">上映コードを通じて売上表と上映表を結合し、映画コードを通じて映画表を結合する。映画タイトルごとに売上枚数を集計し、合計が10枚以上のタイトルのみ抽出する。</p>
+<div aria-label="表（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0"><table class="calc-table">
+<thead>
+<tr>
+<th>映画コード</th>
+<th>上映コードごとの枚数</th>
+<th style="text-align:right">合計</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E001</td>
+<td>J001：6、J004：2</td>
+<td style="text-align:right">8</td>
+</tr>
+<tr>
+<td>E002</td>
+<td>J002：4、J007：6</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>E003</td>
+<td>J003：4、J008：7</td>
+<td style="text-align:right">11</td>
+</tr>
+<tr>
+<td>E004</td>
+<td>J005：6、J009：4</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>E005</td>
+<td>J006：6</td>
+<td style="text-align:right">6</td>
+</tr>
+</tbody>
+</table></div>
+<p class="explanation-text">HAVING SUM(枚数)&gt;=10 によって、E002・E003・E004の3作品が抽出される。10枚ちょうども含む。ORDER BYが指定されていないため、実際のSQLでは表示順は保証されないが、本問では抽出内容によって判断する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア</b></div>
+</section><section class="sample-subquestion" id="software-group-6-q5"><h3 class="content-title-orange">問4　複数項目のグループ化</h3><p class="explanation-text">GROUP BY A.タイトル,D.種別名 とあるため、映画のタイトルとチケット種別の組み合わせごとに一つのグループを作る。SUM(枚数)により、各グループの売上枚数合計を算出する。上映日はSELECT句に含まれておらず、料金の集計でもない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ</b></div>
+</section><section class="sample-subquestion" id="software-group-6-q6"><h3 class="content-title-orange">問5　NOT IN</h3><p class="explanation-text">副問合せは2026年3月2日の上映表から映画コードを抽出する。該当するコードはE001、E004、E005。この集合に含まれない映画を取り出すため、NOT INを使用する。結果はE002とE003のタイトルである。INは該当する作品を抽出するため逆となる。EXISTSは副問合せの結果の存在を判定する構文で、この位置にそのまま記述することはできない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ウ．NOT IN</b></div>
+</section></section><section class="question-section reveal" id="software-group-7"><div class="question-main-title"><h2>【6】表計算・マクロ（冊子43～44ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><section class="sample-subquestion" id="software-group-7-q1"><h3 class="content-title-orange">問1　DATE・WEEKDAY・AND関数</h3><p class="explanation-text">DATE($A$3,$C$3,A6)で年・月・日から日付を作成する。WEEKDAY(日付,1)は日曜＝1から土曜＝7までを返すため、5は木曜日となる。さらにAND関数でA6&lt;=28を満たす日だけを対象とする。各月の29日以降は第5週にあたるため、木曜日でも定休日としない。2026年7月の場合は2日、9日、16日、23日が定休日となり、30日は営業日となる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ウ．毎週木曜日が定休日だが第5木曜日は休みにしない</b></div>
+</section><section class="sample-subquestion" id="software-group-7-q2"><h3 class="content-title-orange">問2　COUNTIFS関数</h3><p class="explanation-text">3年1組の対戦結果はB5:F5の横方向に記録されている。勝ちを表す〇の個数に3点、引き分けを表す△の個数に1点を掛けて合計する。</p>
+<div class="explanation-box-green" style="overflow-wrap:anywhere;"><code>=COUNTIFS(B5:F5,"〇")*3+COUNTIFS(B5:F5,"△")</code></div>
+<p class="explanation-text">3勝1分なので3×3＋1＝10点となる。アは文字列条件を引用符で囲んでおらず、ウは縦方向に異なるクラスの成績を数えてしまう。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ</b></div>
+</section><section class="sample-subquestion" id="software-group-7-q3"><h3 class="content-title-orange">問3　金種計算（INT・MOD・IFERROR）</h3><p class="explanation-text">金種の大きいものから必要枚数を求める。例えば12,346円では10,000円札1枚を使い、残り2,346円から5,000円札0枚、1,000円札2枚、500円玉0枚、100円玉3枚、50円玉0枚、10円玉4枚、5円玉1枚、1円玉1枚となる。</p>
+<p class="explanation-text">MODは割り算の余り、INTは正の数の小数部分を切り捨てる関数である。先頭のD6では上のB5に金種がないため、MOD($B$4,B5)はエラーとなる。IFERRORで先頭の計算だけを処理するという発想が選択肢イにある。</p>
+<div class="answer-red-bold-underline"><b>公式正答：イ</b></div>
+<aside aria-label="注意・補足" class="exam-tip">注意：公式問題のイは閉じ括弧が1個多く、またエラー時にB6（10,000円）を返す指定では、支払金額が何円でも1万円札が1枚となるため一般的な金種計算には使えない。実際に動作する式の例は次のとおりである。</aside>
+<div class="explanation-box-green" style="overflow-wrap:anywhere;"><code>=INT(IFERROR(MOD($B$4,B5),$B$4)/B6)</code></div>
+<p class="explanation-text">この式をD14までコピーすれば、先頭では支払金額をそのまま用い、以後は一つ上の金種で割った余りを現在の金種で割って枚数を求められる（本問の金種の並びを前提とする）。</p>
+</section><section class="sample-subquestion" id="software-group-7-q4"><h3 class="content-title-orange">問4　CORREL関数</h3><p class="explanation-text">CORREL関数は二つの数値データ間の相関係数を求める。表示された値0.973915は1に非常に近く、強い正の直線的相関があると判断できる。正の値であるため負の相関ではなく、0に近い値でもない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア．強い正の相関</b></div>
+</section><section class="sample-subquestion" id="software-group-7-q5"><h3 class="content-title-orange">問5　VBAによる空欄補完</h3><p class="explanation-text">Cells(n,2)はn行目のB列（氏名）を指す。氏名が空白でない間、A列の順位が空白なら直前の行から順位と得点をコピーする。処理後は次の行へ進む必要があるため、行番号nに1を加える。nを減らすと前の行に戻り、0にすると有効なデータ行を指定できない。</p>
+<p class="explanation-text">例：3行目に順位1、得点80があれば、4行目の空欄を1・80にする。続く5行目も4行目の値から1・80となる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ．<code>n = n + 1</code></b></div>
+</section></section><section class="question-section reveal" id="software-group-8"><div class="question-main-title"><h2>【7】新商品の販売分析（冊子45～46ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><section aria-label="一般的な解法" class="general-method" id="software-group-8-q1"><h4>一般的な解法</h4><p class="explanation-text">入力データの取り込み、商品名・月別の集計、基準月を固定した比率の算出、グラフからの分析の順に処理を整理する。表計算の式は右方向と下方向へのコピーを考え、固定する行・列を決める。</p>
+</section><section class="sample-subquestion" id="software-group-8-q2"><h3 class="content-title-orange">問1　ファンチャート</h3><p class="explanation-text">ファンチャートは基準となる時点の値を100％とし、その後の値を基準に対する比率で表したグラフである。販売数量の規模が異なる商品でも、発売時点に対してどの程度増減したかを比較できる。本問では4月を100％として5～7月の販売傾向を比較する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ファンチャート</b></div>
+</section><section class="sample-subquestion" id="software-group-8-q3"><h3 class="content-title-orange">問2　CSVファイルの取り込み先</h3><p class="explanation-text">VBAのCells(行番号,列番号)は指定したセルを表す。資料では販売データシートの2行目に取り込むとされている。A列の2行目、すなわちA2を取り込み先にするので、<code>Cells(2,1)</code> が適切である。<code>Cells(1,1)</code> はA1、<code>Cells(1,2)</code> はB1となる。</p>
+<div class="answer-red-bold-underline"><b>問題文に基づく解答：イ．<code>Cells(2,1)</code></b></div>
+<div class="answer-red-bold-underline"><b>公式審査基準（冊子48ページ）：ア</b></div>
+<aside aria-label="注意・補足" class="exam-tip">注意：公式問題ではイの選択肢に「Range.(“A2”)？」という編集途中とみられる文字もある。VBAでA2を指定するには <code>a.Cells(2,1)</code> または <code>a.Range("A2")</code> を用いる。公式訂正が確認できるまでは、審査基準と実際の操作を区別する。</aside>
+</section><section class="sample-subquestion" id="software-group-8-q4"><h3 class="content-title-orange">問3　SUMIFS関数</h3><p class="explanation-text">C5では販売データから商品名と月の両方が一致する販売数を合計する。SUMIFSの第1引数が合計対象範囲、第2・第3引数が第1条件の範囲と条件、第4・第5引数が第2条件の範囲と条件となる。</p>
+<div class="explanation-box-green" style="overflow-wrap:anywhere;"><code>=SUMIFS(販売データ!$C$2:$C$900,販売データ!$B$2:$B$900,$B5,販売データ!$A$2:$A$900,C$4)</code></div>
+<p class="explanation-text">$B5は商品名の列Bを固定し、C$4は月の行4を固定する。右にコピーすると月が変わり、下にコピーすると商品名が変わる。COUNTIFSは件数、AVERAGEIFSは平均を求める関数である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ．SUMIFS</b></div>
+</section><section class="sample-subquestion" id="software-group-8-q5"><h3 class="content-title-orange">問4　基準月の固定</h3><p class="explanation-text">各商品の4月販売数を基準とするため、分母は同じ商品のC列を参照する。右方向へコピーしてもC列から動かさず、下方向へコピーすると商品に応じて行番号を変える必要がある。</p>
+<div class="explanation-box-green" style="overflow-wrap:anywhere;"><code>=C5/$C5</code></div>
+<p class="explanation-text">D11へコピーすると <code>=D5/$C5</code>、C12へコピーすると <code>=C6/$C6</code> となる。新感覚どらやきの5月は1,483÷1,707×100＝86.9％（表示値）。基準月が100％になるかも確認する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．<code>$C5</code></b></div>
+</section><section class="sample-subquestion" id="software-group-8-q6"><h3 class="content-title-orange">問5　グラフの分析</h3><p class="explanation-text">和シューは4月を100％とすると5月104.5％、6月96.2％、7月116.8％である。途中で減少した月もあるが、7月には4月を大きく上回っており、販売継続を検討する商品として適切である。一方、生生大福は4月以降すべて100％未満で、7月は85.9％となっている。</p>
+<div class="answer-red-bold-underline"><b>Ａ．和シュー</b></div>
+<hr/>
+</section></section><section class="question-section reveal" id="software-group-9"><div class="question-main-title"><h2>PBT方式試験（参考問題）</h2></div><p class="explanation-text">冊子49～52ページに公式審査基準は掲載されていないため、以下は問題文・図表から導いた解答例である。</p>
+</section><section class="question-section reveal" id="software-group-10"><div class="question-main-title"><h2>【1】用語選択（冊子49ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（参考問題）</div><section class="sample-subquestion" id="software-group-10-q1"><h3 class="content-title-orange">1．イニシャルコスト</h3><p class="explanation-text">設備の購入、工事、設置など、導入から稼働開始までに発生する費用。導入後の維持・運用費はランニングコストである。</p>
+<div class="answer-red-bold-underline"><b>解答例：オ．イニシャルコスト</b></div>
+</section><section class="sample-subquestion" id="software-group-10-q2"><h3 class="content-title-orange">2．テザリング</h3><p class="explanation-text">スマートフォンのモバイル回線を利用して、パソコンやゲーム機などをインターネットへ接続する機能である。Wi-Fiなどで接続する端末と回線を共有する。</p>
+<div class="answer-red-bold-underline"><b>解答例：ア．テザリング</b></div>
+</section><section class="sample-subquestion" id="software-group-10-q3"><h3 class="content-title-orange">3．フォールトアボイダンス</h3><p class="explanation-text">高信頼性部品の採用や十分なテストによって故障の発生自体を避ける設計思想である。フォールトトレラントは故障が発生してもシステム全体の機能を維持する考え方である。</p>
+<div class="answer-red-bold-underline"><b>解答例：キ．フォールトアボイダンス</b></div>
+</section><section class="sample-subquestion" id="software-group-10-q4"><h3 class="content-title-orange">4．オンプレミス</h3><p class="explanation-text">自社が管理する設備にサーバ等を設置し、自ら運用・保守する形態。インターネットなどを通じて外部の事業者のコンピューティング資源を利用するクラウドとは異なる。</p>
+<div class="answer-red-bold-underline"><b>解答例：イ．オンプレミス</b></div>
+</section><section class="sample-subquestion" id="software-group-10-q5"><h3 class="content-title-orange">5．差分バックアップ</h3><p class="explanation-text">最後のフルバックアップからの変更分を毎回保存する方法である。増分バックアップは直前のバックアップ以降の変更分を保存する。復元時には差分方式ならフルバックアップと最新の差分を使う。増分方式ではフルとその後の増分の連鎖が必要となる。</p>
+<div class="answer-red-bold-underline"><b>解答例：ク．差分バックアップ</b></div>
+</section></section><section class="question-section reveal" id="software-group-11"><div class="question-main-title"><h2>【2】用語と説明文（冊子49ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（参考問題）</div><section class="sample-subquestion" id="software-group-11-q1"><h3 class="content-title-orange">1．UPS</h3><p class="explanation-text">UPS（Uninterruptible Power Supply）は無停電電源装置である。停電時に内蔵電池などから一定時間電力を供給し、安全な停止や継続稼働を支援する。</p>
+<div class="answer-red-bold-underline"><b>解答例：ア</b></div>
+</section><section class="sample-subquestion" id="software-group-11-q2"><h3 class="content-title-orange">2．ロールバック</h3><p class="explanation-text">トランザクションの処理を途中で取り消し、更新前の状態へ戻す処理である。ロールフォワード（イ）はバックアップ等からの復旧後、更新履歴を反映して障害直前の状態へ進める処理である。</p>
+<div class="answer-red-bold-underline"><b>解答例：カ</b></div>
+</section><section class="sample-subquestion" id="software-group-11-q3"><h3 class="content-title-orange">3．RAID</h3><p class="explanation-text">複数の記憶装置を組み合わせ、方式に応じて冗長性や処理速度を高める技術。NAS（コ）はネットワーク接続型記憶装置であり、RAIDとは分類の観点が違う。NASにRAIDを利用することもある。</p>
+<div class="answer-red-bold-underline"><b>解答例：オ</b></div>
+</section><section class="sample-subquestion" id="software-group-11-q4"><h3 class="content-title-orange">4．ナッシュ均衡</h3><p class="explanation-text">他の参加者が戦略を変更しないとき、どの参加者も自分だけ戦略を変更して利得を増やせない状態である。エのパレート最適は、誰かの利得を減らさずに他者の利得を増やせない状態であり、社会全体の利得の合計が必ず最大になるという意味ではない。</p>
+<div class="answer-red-bold-underline"><b>解答例：ケ</b></div>
+</section><section class="sample-subquestion" id="software-group-11-q5"><h3 class="content-title-orange">5．情報セキュリティマネジメント</h3><p class="explanation-text">組織の情報資産について機密性・完全性・可用性を確保するための管理の仕組みである。リスクマネジメント（キ）は事業活動全般のリスクへの対応を含む、より広い考え方である。</p>
+<div class="answer-red-bold-underline"><b>解答例：ウ</b></div>
+</section></section><section class="question-section reveal" id="software-group-12"><div class="question-main-title"><h2>【3】在庫管理（冊子50ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（参考問題）</div><section class="sample-subquestion" id="software-group-12-q1"><h3 class="content-title-orange">問1　定量発注方式の発注点</h3><p class="explanation-text">発注点は、注文から納品までの期間に使用する数量に安全在庫を加えた値となる。</p>
+<p class="explanation-text">発注点＝1日当たりの平均使用量×リードタイム＋安全在庫。</p>
+<p class="explanation-text">現在庫が発注点まで減少したら一定量を発注する。定期発注方式の発注量を求める計算とは区別する。</p>
+<div class="answer-red-bold-underline"><b>解答例：ア</b></div>
+</section><section class="sample-subquestion" id="software-group-12-q2"><h3 class="content-title-orange">問2　経済的発注量（EOQ）</h3><p class="explanation-text">年間需要量をD、1回当たりの発注費をS、1個当たりの年間保管費をHとすると、経済的発注量は √(2DS/H) で求める。発注量をQとした年間発注費D/Q×Sと年間保管費Q/2×Hの合計が最小になる数量である。</p>
+<p class="explanation-text">√(2×10,000×625÷50)＝√250,000＝500個。</p>
+<div class="answer-red-bold-underline"><b>解答例：ア．500個</b></div>
+</section></section><section class="question-section reveal" id="software-group-13"><div class="question-main-title"><h2>【4】製造計画（冊子50ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（参考問題）</div><section class="sample-subquestion" id="software-group-13-q1"><h3 class="content-title-orange">問1　線形計画法</h3><p class="explanation-text">ハンバーグx個、オムレツy個とすると、ひき肉の制約は200x＋50y≦4,500、卵の制約は2x＋4y≦80となる。利益は200x＋250y円である。二つの制約式の交点を求めると、4x＋y＝90、x＋2y＝40より、x＝20、y＝10となる。</p>
+<p class="explanation-text">ひき肉：200×20＋50×10＝4,500g。</p>
+<p class="explanation-text">卵：2×20＋4×10＝80個。</p>
+<p class="explanation-text">利益：200×20＋250×10＝6,500円。ハンバーグ40個はひき肉を8,000g必要とし、オムレツ30個は卵を120個必要とするため、いずれも制約を満たさない。連続値での他の頂点の利益も、ハンバーグ22.5個のみで4,500円、オムレツ20個のみで5,000円であるため、交点が最大となる。</p>
+<div class="answer-red-bold-underline"><b>解答例：イ</b></div>
+</section></section><section class="question-section reveal" id="software-group-14"><div class="question-main-title"><h2>【7】カフェチェーンの売上分析（冊子51～52ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（参考問題）</div><section class="sample-subquestion" id="software-group-14-q1"><h3 class="content-title-orange">問1　VLOOKUPと絶対参照</h3><p class="explanation-text">B6の店舗コードを店舗表のA列から検索し、第2列にある店舗名を取り出す。店舗コードは識別子なので完全一致（FALSE）を用いる。HLOOKUPは横方向の検索なので不適切である。</p>
+<div class="answer-red-bold-underline"><b>解答例：ア（意図された選択肢）</b></div>
+<aside aria-label="注意・補足" class="exam-tip">ただし、アの範囲A4:B15は相対参照なので、C17までコピーすると検索範囲も下にずれてしまう。実際には <code>=VLOOKUP(B6,店舗表!$A$4:$B$15,2,FALSE)</code> として固定する必要がある。選択肢のままコピーする条件まで満たす式はない。</aside>
+</section><section class="sample-subquestion" id="software-group-14-q2"><h3 class="content-title-orange">問2　IF・OR</h3><p class="explanation-text">増減率F6が10％以上、または順位G6が5以下なら〇を表示する。二つの条件の少なくとも一方を満たせばよいのでOR関数を用いる。順位の数値は小さいほど上位なのでG6&lt;=5となる。</p>
+<div class="explanation-box-green" style="overflow-wrap:anywhere;"><code>=IF(OR(F6&gt;=10%,G6&lt;=5),"〇","")</code></div>
+<div class="answer-red-bold-underline"><b>解答例：(a) エ．OR、(b) カ．10%、(c) イ．&lt;=</b></div>
+</section><section class="sample-subquestion" id="software-group-14-q3"><h3 class="content-title-orange">問3　SUMIFS関数</h3><p class="explanation-text">地区別購入人数を求めるため、売上表の地区名D列がB21の地区名と一致するレコードの購入人数E列を合計する。提示されている引数の並びはSUMIFS（合計範囲、条件範囲、条件）に一致する。SUMIFでは引数の順序が異なることに注意する。</p>
+<div class="explanation-box-green" style="overflow-wrap:anywhere;"><code>=SUMIFS(売上表!$E$4:$E$87,売上表!$D$4:$D$87,B21)</code></div>
+<div class="answer-red-bold-underline"><b>解答例：SUMIFS</b></div>
+</section><section class="sample-subquestion" id="software-group-14-q4"><h3 class="content-title-orange">問4　ROUNDUP関数</h3><p class="explanation-text">D21は地区の売上額、D25は全地区の売上額である。割合を求めて、小数第3位より下を切り上げる。パーセント表示で小数第1位となるよう、数値として小数第3位まで残す。</p>
+<div class="explanation-box-green" style="overflow-wrap:anywhere;"><code>=ROUNDUP(D21/$D$25,3)</code></div>
+<p class="explanation-text">北地区：7,659,682÷29,102,526＝約0.263196→0.264→26.4％。分母を絶対参照にしてコピーする。</p>
+<div class="answer-red-bold-underline"><b>解答例：(a) ROUNDUP、(b) 3</b></div>
+</section><section class="sample-subquestion" id="software-group-14-q5"><h3 class="content-title-orange">問5　VBAの並べ替え</h3><p class="explanation-text">順位はG列にあるため、SortFields.Add2のKeyで順位データの範囲を指定する。並べ替え対象全体は見出しを含むB5:H17で、Header＝xlYesにより見出しは並べ替えの対象外になる。</p>
+<div class="answer-red-bold-underline"><b>解答例：<code>G6:G17</code></b>（順位のキー範囲）</div>
+<aside aria-label="注意・補足" class="exam-tip">注意：問題文では順位の「降順」とあるが、提示コードの <code>Order:=xlAscending</code> は数値の昇順である。売上額が大きい順（順位1、2、3…）にしたいならxlAscendingが適切だが、順位の数値が大きい順ならxlDescendingを指定する。また、表の名称は「1．店舗別分析表」が対応する。</aside>
+</section></section><section class="question-section reveal" id="programming"><div class="question-main-title"><h2>プログラミング</h2></div><div class="question-subheader-blue">サンプル問題 第２版</div><div class="source-box"><p class="explanation-text">出典：全国商業高等学校協会『情報処理検定試験 新科目 サンプル問題 第２版』（令和8年3月）、冊子53～67ページ。問題文・流れ図は公式PDFを参照してください。本試験形式の公式審査基準は冊子64ページです。第5問のマクロ言語・Python・Javaは同じ処理内容なので、共通の解説に言語別の注意を加えています。問題と正答が一致しない箇所は明示しています。</p>
+</div></section><section class="question-section reveal" id="programming-group-1"><div class="question-main-title"><h2>PBT方式試験（1回分）</h2></div></section><section class="question-section reveal" id="programming-group-2"><div class="question-main-title"><h2>【1】用語選択（冊子53ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><section class="sample-subquestion" id="programming-group-2-q1"><h3 class="content-title-orange">1．コーディング</h3><p class="explanation-text">コーディングは、プログラミング言語の文法に従って命令や処理をソースコードとして記述する作業である。オブジェクト指向はデータと処理をオブジェクトとしてまとめ、組み合わせてシステムを作る考え方であり、コードを書く作業そのものを指すわけではない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ク．コーディング</b></div>
+</section><section class="sample-subquestion" id="programming-group-2-q2"><h3 class="content-title-orange">2．打ち切り誤差</h3><p class="explanation-text">打ち切り誤差は、無限に続く計算などを有限回で終了したことによって発生する誤差である。例えば無限級数を途中まで計算して近似値を求める場合に生じる。丸め誤差は、表現できる桁数に合わせて値を丸めることによって発生する。「途中でとりやめる」が判断の決め手となる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア．打ち切り誤差</b></div>
+</section><section class="sample-subquestion" id="programming-group-2-q3"><h3 class="content-title-orange">3．全加算器</h3><p class="explanation-text">半加算器は2個の1ビット入力の和と桁上がりを求める回路である。全加算器は、それに下位桁からの桁上がりを加えた3個の入力を扱う。複数桁の2進数の加算には下位桁からの桁上がりを考慮する必要があるため、全加算器を用いる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．オ．全加算器</b></div>
+</section><section class="sample-subquestion" id="programming-group-2-q4"><h3 class="content-title-orange">4．命令サイクル</h3><p class="explanation-text">CPUが主記憶装置等から命令を取り出す（フェッチ）、命令の意味を解読する（デコード）、処理を実行する（エグゼキュート）という一連の動作を命令サイクルという。CPUはこの動作を繰り返してプログラムを実行する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．コ．命令サイクル</b></div>
+</section><section class="sample-subquestion" id="programming-group-2-q5"><h3 class="content-title-orange">5．多重プログラミング</h3><p class="explanation-text">複数のプログラムを主記憶装置に置き、入出力待ちなどの状況に応じてCPUで実行するプログラムを切り替える方式を多重プログラミングという。CPUの空き時間を減らし、効率よく処理を進める。タスクは処理の単位であり、ストライピングはデータを複数の記憶装置に分散して記録する技術である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ウ．多重プログラミング</b></div>
+</section></section><section class="question-section reveal" id="programming-group-3"><div class="question-main-title"><h2>【2】用語と説明文の対応（冊子53ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><section class="sample-subquestion" id="programming-group-3-q1"><h3 class="content-title-orange">1．木構造</h3><p class="explanation-text">木構造はノード同士を親子関係によってつなぎ、階層的にデータを表す構造である。フォルダの階層や組織図が例となる。メッセージのやり取りを時系列で示すシーケンス図（ウ）とは異なる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ</b></div>
+</section><section class="sample-subquestion" id="programming-group-3-q2"><h3 class="content-title-orange">2．アジャイルモデル</h3><p class="explanation-text">要求分析・設計・実装・テストなどを短い期間で繰り返し、要求や環境の変化に柔軟に対応する開発手法である。完成品から元の仕組みを分析するリバースエンジニアリング（エ）とは異なる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．キ</b></div>
+</section><section class="sample-subquestion" id="programming-group-3-q3"><h3 class="content-title-orange">3．フェールセーフ</h3><p class="explanation-text">機械やシステムに故障が発生したときに、安全を優先した状態へ移行させる設計思想である。信号機をすべて赤信号にする例は、安全側への移行を表している。フールプルーフ（ケ）は利用者の誤操作を防ぐ考え方である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．カ</b></div>
+</section><section class="sample-subquestion" id="programming-group-3-q4"><h3 class="content-title-orange">4．文法エラー</h3><p class="explanation-text">プログラミング言語の文法や構文規則に違反したときに発生するエラーを文法エラー（シンタックスエラー）という。例えば括弧の閉じ忘れや命令の記述形式の誤りである。文法が正しくても意図と異なる結果を出す論理エラーとは区別する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア</b></div>
+</section><section class="sample-subquestion" id="programming-group-3-q5"><h3 class="content-title-orange">5．間接アドレス指定方式</h3><p class="explanation-text">命令に記述されたアドレスが、データそのものの格納場所ではなく、そのデータのアドレスを記憶している場所を指す方式である。直接アドレス指定方式（オ）は命令がデータの格納場所を直接指す。間接方式では、指定先の内容を参照し、その内容を実効アドレスとしてデータを取り出す。</p>
+<div class="answer-red-bold-underline"><b>Ａ．コ</b></div>
+</section></section><section class="question-section reveal" id="programming-group-4"><div class="question-main-title"><h2>【3】用語・計算（冊子54ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><section class="sample-subquestion" id="programming-group-4-q1"><h3 class="content-title-orange">1．算術シフト</h3><p class="explanation-text">正の整数の2進表現を左へ1ビットシフトすると値は2倍になる。オーバーフローが発生しない条件で左へ3ビット移動すると、2×2×2＝2³＝8倍となる。右シフトとは逆の変化になる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア．8倍</b></div>
+</section><section class="sample-subquestion" id="programming-group-4-q2"><h3 class="content-title-orange">2．論理演算と図形</h3><p class="explanation-text">複数の図形の少なくとも一つに含まれる領域をすべて残す演算は論理和（OR）である。雲のように複数の楕円を結合して全体を残すため、論理和が適切である。論理積（AND）は共通部分のみ、排他的論理和（XOR）は一方のみに属する領域を残すので、重なった領域が消える。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ウ．論理和</b></div>
+</section><section class="sample-subquestion" id="programming-group-4-q3"><h3 class="content-title-orange">3．スタック</h3><p class="explanation-text">スタックは後入れ先出し（LIFO：Last In, First Out）のデータ構造である。最後に格納した要素から先に取り出す。下から上の順にスタックの状態を追う。</p>
+<div aria-label="表（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0"><table class="calc-table">
+<thead>
+<tr>
+<th>操作</th>
+<th>スタック（底→頂上）</th>
+<th style="text-align:right">取り出した値</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Push5</td>
+<td>5</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>Push3</td>
+<td>5、3</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>Pop</td>
+<td>5</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td>Push8</td>
+<td>5、8</td>
+<td style="text-align:right">—</td>
+</tr>
+<tr>
+<td>Pop</td>
+<td>5</td>
+<td style="text-align:right">8</td>
+</tr>
+</tbody>
+</table></div>
+<p class="explanation-text">最後のPopで取り出すのは8である。先入れ先出し（FIFO）のキューと混同しない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ．8</b></div>
+</section><section class="sample-subquestion" id="programming-group-4-q4"><h3 class="content-title-orange">4．デュアルシステムとミラーリング</h3><p class="explanation-text">デュアルシステムは2系統で同じ処理を行い、処理結果を照合するなどして信頼性を高めるシステム構成である。ミラーリングは同一のデータを複数の記憶装置に記録する技術で、例えばRAID1に用いられる。システム処理の冗長化とデータ記録の冗長化を区別する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ</b></div>
+</section><section class="sample-subquestion" id="programming-group-4-q5"><h3 class="content-title-orange">5．稼働率</h3><p class="explanation-text">稼働率は MTBF÷(MTBF＋MTTR) で求める。平均故障間隔（MTBF）の改善は故障間の稼働時間の増加、平均修復時間（MTTR）の改善は修復時間の短縮を意味する。</p>
+<p class="explanation-text">改善後MTBF＝2,000×1.2＝2,400時間。</p>
+<p class="explanation-text">改善後MTTR＝125×0.8＝100時間。</p>
+<p class="explanation-text">稼働率＝2,400÷(2,400＋100)＝0.96＝96％。</p>
+<p class="explanation-text">「ともに20％改善」とあっても、MTTRは短くなることが改善なので1.2倍しない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．96％</b></div>
+</section></section><section class="question-section reveal" id="programming-group-5"><div class="question-main-title"><h2>【4】流れ図のトレース（冊子55ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><section aria-label="一般的な解法" class="general-method" id="programming-group-5-q1"><h4>一般的な解法</h4><p class="explanation-text">初期値はa＝1、b＝1、c＝0。ループの開始時にb&lt;100かを判定し、条件を満たす場合にaへnを加え、さらにbへ更新後のaを加える。bを出力してから、e＝INT(b÷2)、f＝b−e×2を求める。fは2で割った余りなので、f＝0ならbは偶数である。偶数のときだけcに加算する。</p>
+<p class="explanation-text">ループ条件は更新前のbで判定するため、処理中にbが100以上になった回も出力・集計される。</p>
+</section><section class="sample-subquestion" id="programming-group-5-q2"><h3 class="content-title-orange">⑴ n＝9のときの2回目の出力</h3><p class="explanation-text">1回目：a＝1＋9＝10、b＝1＋10＝11。</p>
+<p class="explanation-text">2回目：a＝10＋9＝19、b＝11＋19＝30。</p>
+<div class="answer-red-bold-underline"><b>Ａ．30</b></div>
+</section><section class="sample-subquestion" id="programming-group-5-q3"><h3 class="content-title-orange">⑵ n＝9のときのc</h3><div aria-label="表（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0"><table class="calc-table">
+<thead>
+<tr>
+<th style="text-align:right">回数</th>
+<th style="text-align:right">a</th>
+<th style="text-align:right">b</th>
+<th>偶数か</th>
+<th style="text-align:right">c</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">初期</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1</td>
+<td>—</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">11</td>
+<td>×</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td style="text-align:right">19</td>
+<td style="text-align:right">30</td>
+<td>○</td>
+<td style="text-align:right">30</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td style="text-align:right">28</td>
+<td style="text-align:right">58</td>
+<td>○</td>
+<td style="text-align:right">88</td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td style="text-align:right">37</td>
+<td style="text-align:right">95</td>
+<td>×</td>
+<td style="text-align:right">88</td>
+</tr>
+<tr>
+<td style="text-align:right">5</td>
+<td style="text-align:right">46</td>
+<td style="text-align:right">141</td>
+<td>×</td>
+<td style="text-align:right">88</td>
+</tr>
+</tbody>
+</table></div>
+<p class="explanation-text">b＝141となった後にループを抜ける。偶数の30と58を合計した88が出力される。</p>
+<div class="answer-red-bold-underline"><b>Ａ．88</b></div>
+</section><section class="sample-subquestion" id="programming-group-5-q4"><h3 class="content-title-orange">⑶ n＝4のときの出力回数</h3><p class="explanation-text">n＝4として同じ処理を繰り返す。</p>
+<div aria-label="表（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0"><table class="calc-table">
+<thead>
+<tr>
+<th style="text-align:right">回数</th>
+<th style="text-align:right">a</th>
+<th style="text-align:right">b</th>
+<th style="text-align:right">c</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">初期</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td style="text-align:right">1</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td style="text-align:right">9</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">28</td>
+<td style="text-align:right">34</td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td style="text-align:right">17</td>
+<td style="text-align:right">45</td>
+<td style="text-align:right">34</td>
+</tr>
+<tr>
+<td style="text-align:right">5</td>
+<td style="text-align:right">21</td>
+<td style="text-align:right">66</td>
+<td style="text-align:right">100</td>
+</tr>
+<tr>
+<td style="text-align:right">6</td>
+<td style="text-align:right">25</td>
+<td style="text-align:right">91</td>
+<td style="text-align:right">100</td>
+</tr>
+<tr>
+<td style="text-align:right">7</td>
+<td style="text-align:right">29</td>
+<td style="text-align:right">120</td>
+<td style="text-align:right">220</td>
+</tr>
+</tbody>
+</table></div>
+<p class="explanation-text">7回目の開始時点ではb＝91で100未満なので処理を実行する。b＝120を出力した後、次の条件判定で終了する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．7回</b></div>
+</section><section class="sample-subquestion" id="programming-group-5-q5"><h3 class="content-title-orange">⑷ n＝4のときのc</h3><p class="explanation-text">上の表より、出力された偶数は6、28、66、120である。c＝6＋28＋66＋120＝220。120もループ内で出力・集計される点に注意する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．220</b></div>
+</section><section class="sample-subquestion" id="programming-group-5-q6"><h3 class="content-title-orange">⑸ 流れ図の意味</h3><p class="explanation-text">fはbを2で割った余りである。f＝0のときだけcにbを加算するので、cは（ア）で出力されたbのうち偶数の合計となる。bには奇数も含まれ、奇数の合計を求める処理ではない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア</b></div>
+</section></section><section class="question-section reveal" id="programming-group-6"><div class="question-main-title"><h2>【5】プログラム（冊子56～58ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><p class="explanation-text">マクロ言語・Python・Javaの3種類に共通する考え方を解説する。いずれもファイルからデータを読み込み、変数に集計結果を保持する。</p>
+<h3 class="content-title-orange">問1　合計と平均</h3><section class="sample-subquestion" id="programming-group-6-q1"><h4 class="content-title-orange">⑴ 合計の更新</h4><p class="explanation-text">Ataiには今回読み込んだ数値が格納される。Gokeiはこれまでの合計を記憶しているため、今回のAtaiを加える。</p>
+<div class="explanation-box-green" style="overflow-wrap:anywhere;"><code>Gokei = Gokei + Atai</code></div>
+<p class="explanation-text">例えば10、20、30を順に読むと、Gokeiは0→10→30→60と変化する。平均を求める前に合計を保持するので、KenやHeikinを加えてはいけない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．エ．Atai</b></div>
+</section><section class="sample-subquestion" id="programming-group-6-q2"><h4 class="content-title-orange">⑵ 件数の更新</h4><p class="explanation-text">データを1件読み込むたびにKenに1を加える。先ほどの例ではKenは0→1→2→3となり、最後にHeikin＝60÷3＝20を求められる。数値Ataiの大きさと件数は別である。</p>
+<div class="explanation-box-green" style="overflow-wrap:anywhere;"><code>Ken = Ken + 1</code></div>
+<div class="answer-red-bold-underline"><b>Ａ．ウ．1</b></div>
+<aside aria-label="注意・補足" class="exam-tip">補足：VBAではInputとEOF、Pythonではファイルのforループ、JavaではreadLine()を用いて読み込む。Javaでは <code>(double) Gokei / Ken</code> とすることで整数除算による小数部分の欠落を防ぐ。データが0件の場合は除算エラーを防ぐための条件分岐が必要だが、本問では空欄部分を判断する。</aside>
+</section><h3 class="content-title-orange">問2　最小値とコード</h3><section class="sample-subquestion" id="programming-group-6-q3"><h4 class="content-title-orange">⑴ 最小値の初期設定</h4><p class="explanation-text">最小値を求める処理では、最初に十分大きい値をMinSuに設定する。そうすると、それより小さな値が読み込まれたとき、MinSuを実際のデータで更新できる。解答群にある数値のうち、その意図に適するのは999である。</p>
+<div class="answer-red-bold-underline"><b>問題文・選択肢に基づく解答：カ．999</b></div>
+<div class="answer-red-bold-underline"><b>公式審査基準（冊子64ページ）：オ</b></div>
+<aside aria-label="注意・補足" class="exam-tip">注意：オは <code>Su &gt; MinSu</code> という比較式であり、最小値の初期化に適する数値ではない。3言語の設問すべてで選択肢は同じである。なお、実際のプログラムでは全入力値が999未満であることが保証されていないため、最初のデータで初期化するか、データ型の十分大きい値を使用する方が堅牢である。</aside>
+</section><section class="sample-subquestion" id="programming-group-6-q4"><h4 class="content-title-orange">⑵ 最小値の判定</h4><p class="explanation-text">新しい入力値Suが現在の最小値MinSuより小さければ、より小さい値が見つかったことになる。そのときだけMinSuをSuに更新するため、<code>Su &lt; MinSu</code> が適切である。等しい場合はElseIf／elif／else ifで別処理する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア．<code>Su &lt; MinSu</code></b></div>
+</section><section class="sample-subquestion" id="programming-group-6-q5"><h4 class="content-title-orange">⑶ 最小値のコードの更新</h4><p class="explanation-text">最小値が新しく見つかった場合は、最小値と対応する商品等のコードを同時に更新する。代入の向きに注意し、現在のCodeをMinCodeへ記憶する。</p>
+<div class="explanation-box-green" style="overflow-wrap:anywhere;"><code>MinCode = Code</code></div>
+<p class="explanation-text">例えばA：5、B：2、C：2の順で入力すると、MinSuは5→2→2、MinCodeはA→B→B, Cと変化する。このコードは同値のデータを追加し、先に入力されたコードを先頭に残す。最初のコード1件だけを保持する処理とは異なる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ．<code>MinCode = Code</code></b></div>
+</section></section><section class="question-section reveal" id="programming-group-7"><div class="question-main-title"><h2>【6】流れ図・贈答品売上集計（冊子59～60ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><section aria-label="一般的な解法" class="general-method" id="programming-group-7-q1"><h4>一般的な解法</h4><p class="explanation-text">Skeiの行方向の添字は商品番号、列方向の添字は店舗番号である。Skei(Sban,Tban)に商品・店舗別売上金額を集計する。0行目は店舗別の合計、0列目は商品別の合計、(0,0)は総合計である。商品ごとの並べ替えでは、集計表自体を移動するのではなく、店舗番号を格納する配列Workを並べ替える。</p>
+<p class="explanation-text">選択交換法では、未整列部分から最大の要素の位置を探し、現在の位置mと交換する。Workに記憶されるのは売上金額ではなく店舗番号である点が重要となる。</p>
+</section><section class="sample-subquestion" id="programming-group-7-q2"><h3 class="content-title-orange">⑴ 売上金額を求める</h3><p class="explanation-text">数量Suryoに商品単価を乗じて売上金額Ukinを求める。Tankaの添字は商品番号に対応しているため、店舗番号Tbanではなく商品番号Sbanを使用する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．オ．<code>Suryo × Tanka(Sban) → Ukin</code></b></div>
+</section><section class="sample-subquestion" id="programming-group-7-q3"><h3 class="content-title-orange">⑵ Workの初期化</h3><p class="explanation-text">商品ごとに店舗の順番を新たに決めるため、ループ4ではkを1から14まで変化させ、Work(k)に元の店舗番号kを記憶する。外側のiは商品番号なので、iを代入するとすべてのWorkの要素が同じ番号になってしまう。</p>
+<div class="answer-red-bold-underline"><b>Ａ．コ．<code>k → Work(k)</code></b></div>
+</section><section class="sample-subquestion" id="programming-group-7-q4"><h3 class="content-title-orange">⑶ 最大値の位置を探す</h3><p class="explanation-text">ループ6は未整列部分のp番目と現在の最大位置Maxを比較する。Work(p)とWork(Max)は、それぞれの位置に記憶されている店舗番号である。商品iについて、その2店舗の売上金額を比較する。降順に並べ替えるため、新しい候補の金額が大きいときにMaxをpへ更新する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．エ．<code>Skei(i,Work(p)) ＞ Skei(i,Work(Max))</code></b></div>
+<aside aria-label="注意・補足" class="exam-tip">注意：本問の選択肢ではこの比較が適切だが、選択交換法は一般に安定ソートではない。等しい場合に更新しないだけでは、処理条件にある「同額の場合は店舗番号の昇順」をすべての入力で保証できない。厳密に満たすには、同額かつWork(p)&lt;Work(Max)の場合も最大位置を更新するなど、第2キーとして店舗番号を比較する必要がある。</aside>
+</section><section class="sample-subquestion" id="programming-group-7-q5"><h3 class="content-title-orange">⑷ 3点交換</h3><p class="explanation-text">直前にWork(m)がWork(0)へ退避されている。続いて最大位置Maxにある店舗番号を現在位置mへ移す。その後、Work(0)に退避していた元の店舗番号をWork(Max)へ戻せば、二つの要素を交換できる。代入の向きが逆の選択肢ケでは交換にならない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．キ．<code>Work(Max) → Work(m)</code></b></div>
+</section><section class="sample-subquestion" id="programming-group-7-q6"><h3 class="content-title-orange">⑸ 並べ替え後の表示</h3><p class="explanation-text">ループ7のrは表示順を表している。r番目に表示すべき店舗番号はWork(r)に記憶されているため、店舗名はTmei(Work(r))、その商品の売上金額はSkei(i,Work(r))から取り出す。Tmei(r)やSkei(i,r)では並べ替え結果を反映できない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア．<code>Tmei(Work(r)), Skei(i,Work(r))</code></b></div>
+</section></section><section class="question-section reveal" id="programming-group-8"><div class="question-main-title"><h2>【7】流れ図・売上数下位商品の抽出（冊子61～62ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（1回分）</div><section aria-label="一般的な解法" class="general-method" id="programming-group-8-q1"><h4>一般的な解法</h4><p class="explanation-text">入力された商品コードScodeを配列Scから線形探索し、対応する添字jを使って売上数をDs(j)に集計する。同時に全商品の売上総数をGkeiに加算する。入力が終了したら隣接交換法（バブルソート）で売上数の大きい商品を前方、小さい商品を後方へ移動させる。各パスで末尾に確定した商品の構成比を累積し、下位10％未満に該当する商品を表示する。</p>
+</section><section class="sample-subquestion" id="programming-group-8-q2"><h3 class="content-title-orange">⑴ 分析手法</h3><p class="explanation-text">商品を売上高や売上数などの指標で並べ、構成比や累積構成比に基づいて重要度を分類する手法をABC分析という。本問では売上数の小さい側から累積し、下位10％未満の商品を抽出する。商品別の売上数の少なさだけでなく、全体に占める割合を考える。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ABC分析</b></div>
+</section><section class="sample-subquestion" id="programming-group-8-q3"><h3 class="content-title-orange">⑵ 商品コードの探索</h3><p class="explanation-text">jは最初に1へ初期化される。ループ2ではSc(j)とScodeが一致しない間、次の添字を調べる。したがって、jを1ずつ増加させる。一致した時点でループを終了し、その添字のDs(j)へ売上数を加える。入力データにエラーがないという前提から、対象商品は配列内に存在する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ク．<code>j + 1 → j</code></b></div>
+</section><section class="sample-subquestion" id="programming-group-8-q4"><h3 class="content-title-orange">⑶ 総売上数の集計</h3><p class="explanation-text">Ds(j)には商品別の売上数を加算しているが、後で全体に対する割合を求めるためには、全商品の売上数合計も必要である。Gkeiは0に初期化されているので、各入力データのSsuを加算する。Ds(0)は入替処理で一時退避に用いるため、合計値の保存場所としては適さない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア．<code>Gkei + Ssu → Gkei</code></b></div>
+</section><section class="sample-subquestion" id="programming-group-8-q5"><h3 class="content-title-orange">⑷ 隣接交換法の比較条件</h3><p class="explanation-text">降順に並べ替えるには、左側の値が右側の値より小さい場合に交換する。この処理を左から右へ繰り返すと、未整列部分の最小値が右端m＋1へ移動する。オの「＞」を使用すると昇順になり、右端には大きい値が移動してしまう。カのようにnとmを比較するのではなく、隣り合うnとn＋1を比較する。</p>
+<p class="explanation-text">入替処理では売上数Dsだけでなく、商品コードSc、商品名Smも同時に交換して対応関係を維持する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．エ．<code>Ds(n) ＜ Ds(n+1)</code></b></div>
+</section><section class="sample-subquestion" id="programming-group-8-q6"><h3 class="content-title-orange">⑸ 下位累積構成比の計算</h3><p class="explanation-text">ループ4の終了時点で、未整列部分の最小値がDs(m＋1)に確定する。これを全商品の売上総数Gkeiで割り、100を掛けるとその商品の構成比（％）となる。Ruiにその値を加算する。</p>
+<p class="explanation-text">例えば総売上数が100個で、末尾から1個、2個、3個、5個と確定すると、累積構成比は1％、3％、6％、11％と変化する。Rui&lt;10の条件を満たす最初の3商品を表示し、11％になった商品は表示しない。ちょうど10％の場合も「未満」なので表示しない。Ds(0)は交換用の領域であり、分母には使用しない。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ウ．<code>Ds(m+1) × 100 ÷ Gkei</code></b></div>
+<hr/>
+</section></section><section class="question-section reveal" id="programming-group-9"><div class="question-main-title"><h2>PBT方式試験（参考問題）</h2></div></section><section class="question-section reveal" id="programming-group-10"><div class="question-main-title"><h2>参考❶ 【2】用語と説明文（冊子65ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（参考問題）</div><section class="sample-subquestion" id="programming-group-10-q1"><h3 class="content-title-orange">1．インタプリタ</h3><p class="explanation-text">プログラムを逐次解釈しながら実行する言語処理系をいう。コンパイラは一般にソースコードを実行前にまとめて別の形式に変換する。実際の処理系には中間コードやJITコンパイルを組み合わせるものもある。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア</b></div>
+</section><section class="sample-subquestion" id="programming-group-10-q2"><h3 class="content-title-orange">2．デバッグ</h3><p class="explanation-text">プログラムの不具合（バグ）の原因を調査し、修正して意図した動作をするようにする作業である。テストは不具合の有無を確認する作業、デバッグは発見した問題を調査・修正する作業として区別できる。</p>
+<div class="answer-red-bold-underline"><b>Ａ．イ</b></div>
+</section><section class="sample-subquestion" id="programming-group-10-q3"><h3 class="content-title-orange">3．シーケンスチェック</h3><p class="explanation-text">データが昇順・降順などの定められた順序に従って並んでいるかを確認する検査である。トータルチェック（ク）は合計値を用いて入力・処理の整合性を確認する検査である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ウ</b></div>
+</section><section class="sample-subquestion" id="programming-group-10-q4"><h3 class="content-title-orange">4．情報落ち</h3><p class="explanation-text">浮動小数点数などで絶対値が極端に異なる数値を加減算すると、小さい方の数値が有効桁数の範囲外となり、結果に反映されなくなることがある。これが情報落ちである。近い値同士の減算で有効桁数が減少する桁落ちとは区別する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．エ</b></div>
+</section><section class="sample-subquestion" id="programming-group-10-q5"><h3 class="content-title-orange">5．オブジェクト</h3><p class="explanation-text">オブジェクト指向におけるオブジェクトは、データ（状態）とそのデータに対する処理（振る舞い）をまとめた実体・操作対象である。Javaではクラスをもとに生成したインスタンスなどが該当する。</p>
+<div class="answer-red-bold-underline"><b>Ａ．オ</b></div>
+</section></section><section class="question-section reveal" id="programming-group-11"><div class="question-main-title"><h2>参考❷ 【3】論理演算・計算（冊子66ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（参考問題）</div><section class="sample-subquestion" id="programming-group-11-q1"><h3 class="content-title-orange">1．図形の差集合</h3><p class="explanation-text">右側の円形Bが重なる部分を左側の円形Aから取り除くと、AのうちBに含まれない三日月形が残る。集合の式では A AND NOT B と表現できる。選択肢の中では「否定」が意図された答えである。論理和は両円を結合し、排他的論理和はAだけの部分とBだけの部分を両方残す。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア．否定</b></div>
+<aside aria-label="注意・補足" class="exam-tip">補足：単独のNOT Bでは全領域のうちB以外を表す。図形演算として厳密にはAとNOT Bの論理積（差集合）となる。</aside>
+</section><section class="sample-subquestion" id="programming-group-11-q2"><h3 class="content-title-orange">2．15ビットの表現範囲</h3><p class="explanation-text">符号なし2進数の15ビットでは2¹⁵＝32,768通りの値を表現できる。0を含むため最大値は32,768−1＝32,767となる。65,535は16ビットの符号なし整数の最大値である。</p>
+<div class="answer-red-bold-underline"><b>Ａ．ア．0～32,767</b></div>
+</section><section class="sample-subquestion" id="programming-group-11-q3"><h3 class="content-title-orange">3．CPUの平均命令実行回数</h3><p class="explanation-text">1.2GHzは1秒間に1.2×10⁹回のクロックを刻むことを表す。1命令当たり0.7クロックなので、1秒間当たりの平均命令実行回数は次のように求める。</p>
+<p class="explanation-text">1.2×10⁹÷0.7＝1.714285…×10⁹回/秒（約17.14億回/秒）。メインメモリの容量は本問の計算に用いない。</p>
+<div class="answer-red-bold-underline"><b>問題文に基づく解答：約17.14億回/秒</b></div>
+<div class="answer-red-bold-underline"><b>公式資料末尾の解答：15億回</b></div>
+<aside aria-label="注意・補足" class="exam-tip">注意：提示条件では15億回にならない。問題条件または解答の訂正の有無を確認する必要がある。</aside>
+</section><section class="sample-subquestion" id="programming-group-11-q4"><h3 class="content-title-orange">4．共同作業の所要日数</h3><p class="explanation-text">仕事全体を1とすると、A・B・Cの1日当たりの作業量はそれぞれ1/40、1/30、1/20となる。3人で同時に作業すれば、1日当たりの作業量は次のとおり。</p>
+<p class="explanation-text">1/40＋1/30＋1/20＝3/120＋4/120＋6/120＝13/120。</p>
+<p class="explanation-text">1÷(13/120)＝120/13＝9.2307…日。終了までの日数を整数で答えるので、小数部分を切り上げる。9日では仕事が終了しない。</p>
+<div class="answer-red-bold-underline"><b>問題文に基づく解答：10日間</b></div>
+<div class="answer-red-bold-underline"><b>公式資料末尾の解答：18日間</b></div>
+<aside aria-label="注意・補足" class="exam-tip">注意：3人が同時に作業し、能力が一定という問題の条件では10日となる。18日を導く条件は問題文に示されていない。</aside>
+</section><section class="sample-subquestion" id="programming-group-11-q5"><h3 class="content-title-orange">5．並列システムの稼働率</h3><p class="explanation-text">3台のうち1台以上が稼働すればシステムが稼働する。全台が停止する場合だけシステムが停止する。各装置の稼働・停止が独立しているものとすると、1台の停止確率は1−0.85＝0.15である。</p>
+<p class="explanation-text">システム停止確率＝0.15³＝0.003375。</p>
+<p class="explanation-text">システム稼働率＝1−0.003375＝0.996625。</p>
+<p class="explanation-text">小数第3位までに四捨五入すると0.997となる。</p>
+<div class="answer-red-bold-underline"><b>問題文に基づく解答：0.997（独立を仮定）</b></div>
+<div class="answer-red-bold-underline"><b>公式資料末尾の解答：0.999</b></div>
+<aside aria-label="注意・補足" class="exam-tip">注意：稼働率0.85の装置3台を独立した並列構成にした場合の計算結果は0.997である。公式訂正が確認できるまでは区別する。</aside>
+</section></section><section class="question-section reveal" id="programming-group-12"><div class="question-main-title"><h2>参考❸ 【3】UMLの図（冊子67ページ）</h2></div><div class="question-subheader-blue">PBT方式試験（参考問題）</div><p class="explanation-text">公式解答の記載がないため、図から判断した解答例を示す。</p>
+<section class="sample-subquestion" id="programming-group-12-q1"><h3 class="content-title-orange">1．シーケンス図</h3><p class="explanation-text">乗客、改札機、ICカードシステムなどの間でどのようなメッセージがどの順序でやり取りされるかを表す図である。縦方向に時間の経過、横方向にオブジェクト等を配置する。クラス図はクラスの構造や関係、ベン図は集合の関係を表現する。</p>
+<div class="answer-red-bold-underline"><b>解答例：ア．シーケンス図</b></div>
+</section><section class="sample-subquestion" id="programming-group-12-q2"><h3 class="content-title-orange">2．クラス図</h3><p class="explanation-text">クラス図はシステムを構成するクラスの属性・操作・クラス間の関係を表現する。図では図鑑から本への白抜き三角形の矢印が描かれている。これは一般に汎化（継承）を表し、図鑑が本の一種であるという関係を示している。時系列のやり取りを表すシーケンス図とは異なる。</p>
+<div class="answer-red-bold-underline"><b>解答例：ア．クラス図</b></div>
+</section></section></main>
+<aside aria-label="解説動画とページ内目次" class="exam-learning-aside">
+<section aria-labelledby="exam-video-title" class="exam-video-panel" id="examVideoPanel">
+<h2 class="exam-video-panel__heading" id="exam-video-title">
+<span>解説動画</span>
+<button aria-controls="examVideoContent" aria-expanded="true" class="exam-video-toggle" id="examVideoToggle" type="button">
+<span aria-hidden="true" class="exam-video-toggle__icon">⌃</span>
+<span class="exam-video-toggle__label">動画を隠す</span>
+</button>
+</h2>
+<div class="exam-video-body" id="examVideoContent">
+<!-- 動画完成後、このプレースホルダーを .exam-video-frame の iframe に差し替えます。 -->
+<div aria-label="解説動画は準備中です" class="exam-video-placeholder" role="img">
+<span aria-hidden="true" class="exam-video-placeholder__icon">▶</span>
+<span class="exam-video-placeholder__text">
+<b>解説動画は準備中です</b>
+<span>公開後、この場所で動画を視聴しながら解説を読めます。</span>
+</span>
+</div>
+</div>
+</section>
+<nav aria-labelledby="exam-toc-title" class="exam-desktop-toc">
+<h2 id="exam-toc-title">このページの目次</h2>
+<ul class="exam-toc-overview">
+<li><a href="#usage-title">解答するときの注意</a></li>
+<li><a href="#legend-title">解説の凡例</a></li>
+<li><a href="#question-list">設問一覧</a></li>
+<li><a href="#answers">正答一覧</a></li>
+</ul>
+<p class="exam-toc-label">問題別解説</p>
+<ol class="exam-toc-questions"><li><a href="#basic">情報基礎</a></li><li><a href="#basic-group-1">情報基礎：企業活動と情報処理（問1～14）</a></li><li><a href="#basic-group-2">情報基礎：コンピュータシステムと情報通信ネットワーク（問15～34）</a></li><li><a href="#basic-group-3">情報基礎：情報の集計と分析（問35～50）</a></li><li><a href="#processing">情報処理</a></li><li><a href="#processing-group-1">情報処理：CBT方式試験（問1～25）</a></li><li><a href="#processing-group-2">情報処理：実技試験　売上報告書（冊子31～34ページ）</a></li><li><a href="#software">ソフトウェア活用</a></li><li><a href="#software-group-1">ソフトウェア活用：PBT方式試験（1回分）</a></li><li><a href="#software-group-2">ソフトウェア活用：【1】用語選択（冊子35ページ）</a></li><li><a href="#software-group-3">ソフトウェア活用：【2】用語と説明文の対応（冊子35ページ）</a></li><li><a href="#software-group-4">ソフトウェア活用：【3】計算・用語（冊子36～37ページ）</a></li><li><a href="#software-group-5">ソフトウェア活用：【4】経営分析・ネットワーク（冊子38～40ページ）</a></li><li><a href="#software-group-6">ソフトウェア活用：【5】関係データベース（冊子41～42ページ）</a></li><li><a href="#software-group-7">ソフトウェア活用：【6】表計算・マクロ（冊子43～44ページ）</a></li><li><a href="#software-group-8">ソフトウェア活用：【7】新商品の販売分析（冊子45～46ページ）</a></li><li><a href="#software-group-9">ソフトウェア活用：PBT方式試験（参考問題）</a></li><li><a href="#software-group-10">ソフトウェア活用：【1】用語選択（冊子49ページ）</a></li><li><a href="#software-group-11">ソフトウェア活用：【2】用語と説明文（冊子49ページ）</a></li><li><a href="#software-group-12">ソフトウェア活用：【3】在庫管理（冊子50ページ）</a></li><li><a href="#software-group-13">ソフトウェア活用：【4】製造計画（冊子50ページ）</a></li><li><a href="#software-group-14">ソフトウェア活用：【7】カフェチェーンの売上分析（冊子51～52ページ）</a></li><li><a href="#programming">プログラミング</a></li><li><a href="#programming-group-1">プログラミング：PBT方式試験（1回分）</a></li><li><a href="#programming-group-2">プログラミング：【1】用語選択（冊子53ページ）</a></li><li><a href="#programming-group-3">プログラミング：【2】用語と説明文の対応（冊子53ページ）</a></li><li><a href="#programming-group-4">プログラミング：【3】用語・計算（冊子54ページ）</a></li><li><a href="#programming-group-5">プログラミング：【4】流れ図のトレース（冊子55ページ）</a></li><li><a href="#programming-group-6">プログラミング：【5】プログラム（冊子56～58ページ）</a></li><li><a href="#programming-group-7">プログラミング：【6】流れ図・贈答品売上集計（冊子59～60ページ）</a></li><li><a href="#programming-group-8">プログラミング：【7】流れ図・売上数下位商品の抽出（冊子61～62ページ）</a></li><li><a href="#programming-group-9">プログラミング：PBT方式試験（参考問題）</a></li><li><a href="#programming-group-10">プログラミング：参考❶ 【2】用語と説明文（冊子65ページ）</a></li><li><a href="#programming-group-11">プログラミング：参考❷ 【3】論理演算・計算（冊子66ページ）</a></li><li><a href="#programming-group-12">プログラミング：参考❸ 【3】UMLの図（冊子67ページ）</a></li></ol>
+</nav>
+</aside>
+</section>
+</div>
+</div>
+</div>
+<button aria-label="ページ上部へ戻る" class="page-top-button" id="pageTopButton" title="ページ上部へ戻る" type="button">
+<svg aria-hidden="true" height="24" viewbox="0 0 24 24" width="24">
+<path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+</svg>
+<span>上へ</span>
+</button>
+<footer class="exam-footer site-footer">
+<div class="footer-content">
+<p class="footer-text">本解説は、公式問題・公式解式を参照して独自に作成した学習用コンテンツです。全国商業高等学校協会による公式解説・認定教材ではありません。</p>
+<p class="footer-text">© 2026 全商関係hp. All Rights Reserved.</p>
+</div>
+</footer>
+<script src="../../js/main.js"></script>
+<script>
+    (() => {
+      const topButton = document.getElementById('pageTopButton');
+
+      const updateTopButton = () => {
+        if (topButton) {
+          topButton.classList.toggle('is-visible', window.scrollY > 480);
+        }
+      };
+
+      if (topButton) {
+        topButton.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        window.addEventListener('scroll', updateTopButton, { passive: true });
+        updateTopButton();
+      }
+
+      const tocLinks = Array.from(document.querySelectorAll('.exam-desktop-toc a[href^="#"]'));
+      const tocTargets = tocLinks
+        .map((link) => ({
+          link,
+          target: document.querySelector(link.getAttribute('href'))
+        }))
+        .filter((item) => item.target);
+      let tocUpdatePending = false;
+
+      const updateCurrentTocItem = () => {
+        if (!tocTargets.length) {
+          return;
+        }
+
+        let currentItem = tocTargets[0];
+        const headerOffset = 180;
+
+        tocTargets.forEach((item) => {
+          if (item.target.getBoundingClientRect().top <= headerOffset) {
+            currentItem = item;
+          }
+        });
+
+        tocTargets.forEach((item) => {
+          const isCurrent = item === currentItem;
+          item.link.classList.toggle('is-current', isCurrent);
+          if (isCurrent) {
+            item.link.setAttribute('aria-current', 'location');
+          } else {
+            item.link.removeAttribute('aria-current');
+          }
+        });
+        tocUpdatePending = false;
+      };
+
+      const requestTocUpdate = () => {
+        if (!tocUpdatePending) {
+          tocUpdatePending = true;
+          window.requestAnimationFrame(updateCurrentTocItem);
+        }
+      };
+
+      window.addEventListener('scroll', requestTocUpdate, { passive: true });
+      window.addEventListener('resize', requestTocUpdate);
+      updateCurrentTocItem();
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('active');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+
+        document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
+      } else {
+        document.querySelectorAll('.reveal').forEach((element) => element.classList.add('active'));
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -8,6 +8,9 @@ function burger() {
   const nav = document.querySelector(".heder__nav--list");
   const navList = document.querySelectorAll(".heder__nav--list li");
 
+  if (!burger || !nav || burger.dataset.bound) return;
+  burger.dataset.bound = "true";
+
   if (!burger || !nav || burger.dataset.burgerReady === "true") return;
   burger.dataset.burgerReady = "true";
 

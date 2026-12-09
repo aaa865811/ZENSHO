@@ -1,0 +1,25 @@
+--- business-74.html
++++ information-business-nextstep-sample.html
+@@ -8,6 +8,7 @@
+   <title>第74回 情報処理検定試験 1級 ビジネス情報 解説</title>
+   <link href="../../css/site.css" rel="stylesheet"/>
+   <link href="../../css/header.css" rel="stylesheet"/>
++  <link href="../../css/next-step.css" rel="stylesheet"/>
+ </head>
+ <body class="page-wrapper exam-learning-page" id="top">
+   <header class="header">
+@@ -544,6 +545,7 @@
+ </div>
+                 <aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong><p>問５は利用日数・利用時間の数え方（作成条件４の例）と、乗り捨て料金の判定（県名が同じなら1,500）が失点しやすい箇所です。利用時間20時間を「１日」の列と取り違えないようにしましょう。</p></aside><div class="answer">答え　問１ ウ　問２ ア　問３ MONTH　問４ SUBSTITUTE　問５ 23,620</div>
+               </section>
++              <aside class="zns-next" data-zns-exam="information-business"></aside>
+             </main>
+             <aside aria-label="解説動画とページ内目次" class="exam-learning-aside">
+               <section aria-labelledby="exam-video-title" class="exam-video-panel">
+@@ -674,5 +676,6 @@
+               }
+             })();
+             </script>
++          <script src="../../js/next-step.js" defer></script>
+           </body>
+           </html>

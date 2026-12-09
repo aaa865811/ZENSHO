@@ -1,0 +1,41 @@
+<!-- =======================================================
+  各検定ページに貼り付けるのは、下記の1ブロックだけです。
+  同じページ内で複数ブロックを使う場合もJS/CSSの読み込みは各1回。
+  ※ 以下は「コピペ用サンプル」であり、そのまま一括でページに貼らないこと。
+======================================================= -->
+
+<!-- 1. 全商簿記：ページ末尾に推奨 -->
+<aside class="zns-next" data-zns-exam="bookkeeping"></aside>
+
+<!-- 2. 情報処理 1級 ビジネス情報：ページ末尾に推奨 -->
+<aside class="zns-next" data-zns-exam="information-business"></aside>
+
+<!-- 3. 情報処理 1級 プログラミング：ページ末尾に推奨 -->
+<aside class="zns-next" data-zns-exam="information-programming"></aside>
+
+<!-- 4. ビジネス計算：ページ末尾に推奨 -->
+<aside class="zns-next" data-zns-exam="calculating"></aside>
+
+<!-- 5. 商業経済 -->
+<aside class="zns-next" data-zns-exam="business-economics"></aside>
+
+<!-- 6. 英語 -->
+<aside class="zns-next" data-zns-exam="english"></aside>
+
+<!-- 7. ビジネス文書 -->
+<aside class="zns-next" data-zns-exam="business-documents"></aside>
+
+<!-- 8. 新しい検定など、未登録の種類 -->
+<aside class="zns-next" data-zns-exam="generic"></aside>
+
+<!-- 9. 大問の直後などで小さく表示したい場合（例：SQL） -->
+<aside class="zns-next" data-zns-exam="information-business" data-zns-topic="sql" data-zns-size="compact"></aside>
+
+<!-- 10. 「全商のその先へ」新サイトが公開済みの場合のみ、リンクを追加 -->
+<aside class="zns-next" data-zns-exam="bookkeeping" data-zns-guide-url="../../next-step/index.html"></aside>
+
+<!-- <head> 内：既存の site.css/header.css の後ろで読み込む -->
+<link rel="stylesheet" href="../../css/next-step.css">
+
+<!-- </body> 直前：既存の main.js の後ろで読み込む -->
+<script src="../../js/next-step.js" defer></script>

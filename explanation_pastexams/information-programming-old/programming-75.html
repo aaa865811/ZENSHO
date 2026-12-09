@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="2026年9月27日実施 第75回 情報処理検定試験1級 プログラミング。公式問題PDF最終ページの審査基準に基づき、全35問の正答と根拠、注意点、計算式や処理のトレースを解説します。" name="description"/>
+<title>第75回 情報処理検定試験 1級 プログラミング 解説</title>
+<link href="../../css/site.css" rel="stylesheet"/>
+<link href="../../css/header.css" rel="stylesheet"/>
+</head>
+<body class="page-wrapper exam-learning-page" id="top">
+<header class="header">
+<a class="logo" href="../../index.html">
+<img alt="ロゴ" class="header__logo--img" src="../../img/ZenSho-PAST.png"/>
+</a>
+<nav class="header__nav" id="header__nav">
+<ul>
+<li>
+<a href="../index.html">
+<span class="nav__en">全商検定</span>
+<span class="nav__jp">過去問解説</span>
+</a>
+</li>
+<li>
+<a href="">
+<span class="nav__en">GUIDELINES</span>
+<span class="nav__jp">各検定の指針</span>
+</a>
+</li>
+<li>
+<a href="">
+<span class="nav__en">INFORMATION</span>
+<span class="nav__jp">進路情報</span>
+</a>
+</li>
+<li>
+<a href="">
+<span class="nav__en">COLUMN</span>
+<span class="nav__jp">コラム・その他</span>
+</a>
+</li>
+<li>
+<a href="">
+<span class="nav__en">全商主催</span>
+<span class="nav__jp">各競技大会について</span>
+</a>
+</li>
+</ul>
+</nav>
+</header>
+<header class="header__res">
+<a class="logo" href="../../index.html">
+<img alt="ロゴ" class="header__logo--img" height="auto" src="../../img/index_logo 1.png" width="auto"/>
+</a>
+<nav class="header__nav">
+<ul class="heder__nav--list">
+<li>
+<a href="../index.html">
+<span class="nav__en">全商検定</span>
+<span class="nav__jp">過去問解説</span>
+</a>
+</li>
+<li>
+<a href="works.html">
+<span class="nav__en">GUIDELINES</span>
+<span class="nav__jp">各検定の指針</span>
+</a>
+</li>
+<li>
+<a href="about.html">
+<span class="nav__en">INFORMATION</span>
+<span class="nav__jp">進路情報</span>
+</a>
+</li>
+<li>
+<a href="company.html">
+<span class="nav__en">COLUMN</span>
+<span class="nav__jp">コラム・その他</span>
+</a>
+</li>
+<li>
+<a href="contact.html">
+<span class="nav__en">全商主催</span>
+<span class="nav__jp">各競技大会について</span>
+</a>
+</li>
+</ul>
+</nav>
+<div class="burger">
+<div class="line1"></div>
+<div class="line2"></div>
+<div class="line3"></div>
+</div>
+</header>
+<div id="root">
+<div class="app-container">
+<div class="content-wrapper">
+<header aria-labelledby="page-title" class="exam-hero main-header">
+<div class="hero header-content">
+<p class="eyebrow">全商検定 過去問解説</p>
+<h1 class="header-title" id="page-title">第75回 情報処理検定試験<br/>1級 プログラミング 解説</h1>
+<p class="lead">令和8年度 第75回（2026年9月27日実施）。用語、2の補数と工数計算、VBAの二分探索・交換法、ゴルフ大会・ユニフォーム販売・飛込競技の流れ図を、途中処理まで追跡して解説します。<br/>【1】〜【3】は各2点、【4】〜【6】は各3点、【7】は各5点、計100点。</p>
+</div>
+</header>
+<section class="page exam-learning-layout">
+<main class="exam-main main-content">
+<section aria-labelledby="usage-title" class="instruction-section reveal">
+<h2 id="usage-title">解答するときの注意</h2>
+<p>【1】〜【3】は各2点、【4】〜【6】は各3点、【7】は各5点、計100点。 複数の答えがある問題は、指定された各解答をすべて正答した場合に得点となります。</p>
+<p>第３問の計算では単位を確認してください。第４問はVBAプログラム、第５～７問は流れ図です。実際の図と処理順序はPDFで確認してください。</p>
+</section>
+<section aria-labelledby="legend-title" class="legend-section reveal">
+<h2 id="legend-title">解説の凡例</h2><p class="legend-intro">第74回までと同じように、小問ごとの正答と判断の根拠を示します。</p>
+<div class="legend-grid">
+<div class="legend-card"><strong>問題文</strong><p>第1～3問は要点を記載。図表を含む詳細は公式PDFを確認。</p></div>
+<div class="legend-card"><strong>一般的な解法</strong><p>類題にも使える判断基準。</p></div>
+<div class="legend-card"><strong>判断・計算</strong><p>小問ごとの解説と具体的な根拠。</p></div>
+<div class="legend-card"><strong>注意点</strong><p>他の選択肢と間違えやすい箇所。</p></div>
+<div class="legend-card"><strong>正答</strong><p>審査基準と照合済みの最終解答。</p></div>
+</div>
+</section>
+<div class="source-box">
+<p><strong>出典：</strong>公益財団法人 全国商業高等学校協会主催 令和8年度（第75回）情報処理検定試験 1級 プログラミング（2026年9月27日実施）</p>
+<a class="text-link" href="https://zensho.or.jp/puf/download/exam/pastexam/2026/info_75_1_pro.pdf" rel="noopener noreferrer" target="_blank">問題・解答用紙・審査基準PDF（公式）</a>
+<p class="source-note">本ページは公式問題と審査基準を参照して作成した非公式の学習用解説です。図表・プログラムの原文は公式PDFで確認してください。</p>
+</div>
+<h2 id="question-list">設問一覧</h2>
+<nav aria-label="設問へのリンク" class="question-nav"><a href="#q1">1</a><a href="#q2">2</a><a href="#q3">3</a><a href="#q4">4</a><a href="#q5">5</a><a href="#q6">6</a><a href="#q7">7</a></nav>
+<h2 id="answers">正答一覧</h2>
+<div aria-label="正答一覧（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0">
+<table class="summary-table"><thead><tr><th>番号</th><th>主な論点</th><th>正答（公式審査基準）</th></tr></thead><tbody>
+<tr><td>【1】</td><td>用語選択（HTTPS・ウォータフォールモデル・ターンアラウンドタイム・クラス・キュー）</td><td>1：ケ　2：サ　3：コ　4：オ　5：ウ</td></tr><tr><td>【2】</td><td>用語と説明文の対応（MTBF・電子署名・パケットフィルタリング・ネットワークアドレス・リスクアセスメント）</td><td>1：ア　2：キ　3：エ　4：コ　5：ク</td></tr><tr><td>【3】</td><td>2の補数・障害対策・IMAP・スタブ・工数計算</td><td>1：イ　2：ア　3：ウ　4：ア　5：1</td></tr><tr><td>【4】</td><td>VBAプログラム（二分探索・交換法による降順ソート）</td><td>⑴：オ　⑵：カ　⑶：ア　⑷：エ　⑸：イ</td></tr><tr><td>【5】</td><td>ゴルフ大会成績一覧（スコア集計・挿入法による昇順並べ替え）</td><td>⑴：キ　⑵：オ　⑶：ケ　⑷：ウ　⑸：ア</td></tr><tr><td>【6】</td><td>レプリカユニフォーム売上集計（コントロールブレイク・配列・順位付け）</td><td>⑴：カ　⑵：ケ　⑶：イ　⑷：キ　⑸：エ</td></tr><tr><td>【7】</td><td>飛込競技の流れ図（審判得点の並べ替え・集計・個人別表示）</td><td>⑴：イ　⑵：ク サ　⑶：オ コ　⑷：ス　⑸：タ</td></tr>
+</tbody></table>
+</div>
+<h2 id="explanations">設問別解説</h2>
+<section class="problem question-section reveal" id="q1">
+<div class="problem-head"><span class="number">1</span><h3>【1】用語選択（HTTPS・ウォータフォールモデル・ターンアラウンドタイム・クラス・キュー）</h3></div>
+<section aria-labelledby="q1-official-question-title" class="official-question official-question--placeholder">
+<div class="official-question__header"><h4 id="q1-official-question-title">問題文（要約）</h4></div>
+<blockquote class="official-question__body"><div class="official-question__space"><p>次の説明に最も合う用語を解答群から選びます。</p><p>1．Webサーバとブラウザが、盗聴・改ざんを防ぐため通信を暗号化する仕組み。</p><p>2．各工程を順番に進め、大規模開発で工程管理がしやすいモデル。</p><p>3．処理の要求からすべての実行結果が出力されるまでの時間。</p><p>4．オブジェクト指向言語でデータ構造やメソッドを定義するもの。</p><p>5．先に入ったデータを、後から入ったデータより先に取り出す。</p><p><strong>解答群：</strong>ア．HTTP　イ．スループット　ウ．キュー　エ．スパイラルモデル　オ．クラス　カ．インスタンス　キ．スタック　ク．レスポンスタイム　ケ．HTTPS　コ．ターンアラウンドタイム　サ．ウォータフォールモデル　シ．TCP/IP</p></div></blockquote>
+</section>
+<section aria-label="問題1の一般的な解法" class="general-method">
+<h4>一般的な解法</h4><p class="method-title">用語選択（HTTPS・ウォータフォールモデル・ターンアラウンドタイム・クラス・キュー）</p><ol><li>HTTPとHTTPSの違いは通信の保護の有無。HTTPSはTLSなどにより通信を暗号化して盗聴・改ざんへの対策を行う。</li><li>ターンアラウンドタイムは処理依頼からすべての処理結果の受取りまで。レスポンスタイムは最初の応答まで。</li><li>オブジェクト指向のクラスは設計図、インスタンスはクラスから生成した実体。キューは先入れ先出し、スタックは後入れ先出し。</li></ol>
+</section>
+<div aria-label="設問別の解説"><section class="subsection" id="q1-s1"><div class="question-header">1</div><div class="content-title-row"><strong>Webサーバとブラウザ間の暗号化通信</strong></div><p class="explanation-text"><b>HTTPS</b>はHTTPにTLSなどの暗号化・認証の仕組みを組み合わせ、安全にWebサイトと通信する方法です。通信経路上での盗聴や改ざんを防ぐのがポイントです。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>HTTP単体には暗号化の機能がありません。TCP/IPは通信規約群の総称です。</p><div class="answer-red-bold-underline">A．ケ．HTTPS</div></section><section class="subsection" id="q1-s2"><div class="question-header">2</div><div class="content-title-row"><strong>原則として前工程に戻らず進める開発手法</strong></div><p class="explanation-text"><b>ウォータフォールモデル</b>は、基本設計から詳細設計・開発・テストなどを原則として順番に完了させて進む開発手法です。各工程の成果物と管理区分が明確です。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>スパイラルモデルは反復的に開発し、リスクを確認する点が特徴です。</p><div class="answer-red-bold-underline">A．サ．ウォータフォールモデル</div></section><section class="subsection" id="q1-s3"><div class="question-header">3</div><div class="content-title-row"><strong>指示を出してからすべての結果が返るまでの時間</strong></div><p class="explanation-text"><b>ターンアラウンドタイム</b>は、処理を依頼してから最終的な実行結果をすべて受け取るまでの経過時間です。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>レスポンスタイムは最初の反応まで、スループットは単位時間当たりの処理量です。</p><div class="answer-red-bold-underline">A．コ．ターンアラウンドタイム</div></section><section class="subsection" id="q1-s4"><div class="question-header">4</div><div class="content-title-row"><strong>オブジェクトを生成するための設計図</strong></div><p class="explanation-text"><b>クラス</b>はオブジェクトに必要な属性（データ）とメソッド（処理）を定義した設計図です。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>インスタンスはクラスという設計図から実際に生成したオブジェクトを指します。</p><div class="answer-red-bold-underline">A．オ．クラス</div></section><section class="subsection" id="q1-s5"><div class="question-header">5</div><div class="content-title-row"><strong>先に入れたデータを先に取り出すデータ構造</strong></div><p class="explanation-text"><b>キュー（Queue）</b>はFIFO（First In, First Out：先入れ先出し）の構造です。データを投入した順に取り出します。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>スタック（Stack）はLIFO（後入れ先出し）なので、処理順が逆になります。</p><div class="answer-red-bold-underline">A．ウ．キュー</div></section></div>
+<aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong><p>オブジェクト指向のクラスは設計図、インスタンスはクラスから生成した実体。キューは先入れ先出し、スタックは後入れ先出し。</p></aside>
+<div class="answer">答え　1 ケ．HTTPS　2 サ．ウォータフォールモデル　3 コ．ターンアラウンドタイム　4 オ．クラス　5 ウ．キュー</div>
+</section><section class="problem question-section reveal" id="q2">
+<div class="problem-head"><span class="number">2</span><h3>【2】用語と説明文の対応（MTBF・電子署名・パケットフィルタリング・ネットワークアドレス・リスクアセスメント）</h3></div>
+<section aria-labelledby="q2-official-question-title" class="official-question official-question--placeholder">
+<div class="official-question__header"><h4 id="q2-official-question-title">問題文（要約）</h4></div>
+<blockquote class="official-question__body"><div class="official-question__space"><p>Ａ群の語句に合う説明文をＢ群から選びます。</p><p><strong>Ａ群：</strong>１．MTBF　２．電子署名　３．パケットフィルタリング　４．ネットワークアドレス　５．リスクアセスメント</p><p><strong>Ｂ群（要点）：</strong>ア．MTBF　イ．通信プロトコル　ウ．システムの脅威　エ．パケットフィルタリング　オ．ホストアドレス　カ．DMZ　キ．電子署名　ク．リスクアセスメント　ケ．MTTR　コ．ネットワークアドレス</p><p><strong>※</strong>ここでは説明を要約しています。正式な問題文は公式PDFを確認してください。</p></div></blockquote>
+</section>
+<section aria-label="問題2の一般的な解法" class="general-method">
+<h4>一般的な解法</h4><p class="method-title">用語と説明文の対応（MTBF・電子署名・パケットフィルタリング・ネットワークアドレス・リスクアセスメント）</p><ol><li>MTBF＝故障から復旧した後、次の故障までの平均稼働時間。MTTR＝故障の発生から復旧までの平均時間。</li><li>電子署名＝作成者の真正性やデータの改ざん有無の検証。パケットフィルタリング＝アドレス・ポート番号を使った通信の通過判定。</li><li>ネットワークアドレス＝IPアドレスとサブネットマスクの論理積。リスクアセスメント＝リスクの洗い出し、影響評価、対策の優先度決定。</li></ol>
+</section>
+<div aria-label="設問別の解説"><section class="subsection" id="q2-s1"><div class="question-header">1</div><div class="content-title-row"><strong>A群１．MTBF</strong></div><p class="explanation-text"><b>MTBF（Mean Time Between Failures）</b>は、障害が復旧してから次の障害が起こるまでの平均稼働時間です。値が大きいほど、故障しにくい傾向を示します。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>「ケ」は平均修復時間MTTRの説明です。</p><div class="answer-red-bold-underline">A．ア</div></section><section class="subsection" id="q2-s2"><div class="question-header">2</div><div class="content-title-row"><strong>A群２．電子署名</strong></div><p class="explanation-text"><b>電子署名</b>を検証することで、署名した人物の真正性と署名後のデータ改ざんの有無を確かめられます。B群「キ」が一致します。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>「イ」はプロトコル（通信手順・規約）の説明です。</p><div class="answer-red-bold-underline">A．キ</div></section><section class="subsection" id="q2-s3"><div class="question-header">3</div><div class="content-title-row"><strong>A群３．パケットフィルタリング</strong></div><p class="explanation-text">ルータやファイアウォールがパケットのIPアドレス・ポート番号などを調べ、設定した規則に従って<b>許可・拒否</b>を判断するのがパケットフィルタリングです。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>「カ」の外部・内部の両ネットワークから隔離した領域はDMZの説明です。</p><div class="answer-red-bold-underline">A．エ</div></section><section class="subsection" id="q2-s4"><div class="question-header">4</div><div class="content-title-row"><strong>A群４．ネットワークアドレス</strong></div><p class="explanation-text"><b>ネットワークアドレス</b>は、その端末が属するIPネットワークを識別する番号です。IPv4アドレスとサブネットマスクの<b>ビットごとのAND</b>で求められます。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>「オ」はLAN内の端末個体を識別するホストアドレス部分の説明です。</p><div class="answer-red-bold-underline">A．コ</div></section><section class="subsection" id="q2-s5"><div class="question-header">5</div><div class="content-title-row"><strong>A群５．リスクアセスメント</strong></div><p class="explanation-text"><b>リスクアセスメント</b>は組織に存在するリスクを洗い出し、発生時の影響などを評価して対策の優先順位を判断するプロセスです。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>「ウ」は事故につながる可能性のある出来事など、リスクや脅威に関連する例示です。</p><div class="answer-red-bold-underline">A．ク</div></section></div>
+<aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong><p>ネットワークアドレス＝IPアドレスとサブネットマスクの論理積。リスクアセスメント＝リスクの洗い出し、影響評価、対策の優先度決定。</p></aside>
+<div class="answer">答え　1 ア　2 キ　3 エ　4 コ　5 ク</div>
+</section><section class="problem question-section reveal" id="q3">
+<div class="problem-head"><span class="number">3</span><h3>【3】2の補数・障害対策・IMAP・スタブ・工数計算</h3></div>
+<section aria-labelledby="q3-official-question-title" class="official-question official-question--placeholder">
+<div class="official-question__header"><h4 id="q3-official-question-title">問題文（要約）</h4></div>
+<blockquote class="official-question__body"><div class="official-question__space"><p>１～４は記号で、５は数値で答えます。設問の内容と選択肢は下の小問ごとに要約しています。</p><p>実際の問題文・数値の指定は、公式PDFもあわせて確認してください。</p></div></blockquote>
+</section>
+<section aria-label="問題3の一般的な解法" class="general-method">
+<h4>一般的な解法</h4><p class="method-title">2の補数・障害対策・IMAP・スタブ・工数計算</p><ol><li>2の補数を求めるには、与えられたビット幅で全ビットを反転し、最後に1を加える。16進数2桁は8ビット。</li><li>フェールソフト＝機能や性能を落として処理を継続。フェールセーフ＝安全を優先して停止・切離し。</li><li>工数＝人数×日数。進捗から完了した人日・残り人日を求め、残日数で割って必要人数を出す。</li></ol>
+</section>
+<div aria-label="設問別の解説"><section class="subsection" id="q3-s1"><div class="question-header">1</div><div class="content-title-row"><strong>16進数DFの2の補数を16進2桁で表現</strong></div><div class="question-box"><strong>設問の要点：</strong>ア：20／イ：21／ウ：33</div><p class="explanation-text">16進数DFを8ビットで表すと<b>1101 1111</b>です。すべてのビットを反転して1を加えると<b>0010 0001</b>となり、16進数で21です。</p><div class="formula"><strong>途中計算・式：</strong><p>DF<sub>16</sub> → 11011111<sub>2</sub><br/>ビット反転 → 00100000<sub>2</sub><br/>＋1 → 00100001<sub>2</sub>＝<b>21<sub>16</sub></b></p></div><p class="explanation-text"><strong>他の選択肢・注意：</strong>20はビット反転しただけの値です。2の補数では最後の「＋1」を忘れないこと。</p><div class="answer-red-bold-underline">A．イ．21</div></section><section class="subsection" id="q3-s2"><div class="question-header">2</div><div class="content-title-row"><strong>障害があっても可能な範囲で運転を続ける設計</strong></div><div class="question-box"><strong>設問の要点：</strong>ア：フェールソフト／イ：フェールセーフ／ウ：フォールトアボイダンス</div><p class="explanation-text"><b>フェールソフト</b>は、一部に障害が起きても処理能力・機能を縮小させながら、実行可能な処理を続ける設計思想です。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>フェールセーフは安全を優先して停止する考え方、フォールトアボイダンスは故障の発生自体を防ぐ設計です。</p><div class="answer-red-bold-underline">A．ア．フェールソフト</div></section><section class="subsection" id="q3-s3"><div class="question-header">3</div><div class="content-title-row"><strong>メールをサーバ上で管理し複数端末から操作</strong></div><div class="question-box"><strong>設問の要点：</strong>ア：MIME／イ：DHCP／ウ：IMAP</div><p class="explanation-text"><b>IMAP</b>はメールをサーバ側で管理し、複数の端末から同じメールボックスの閲覧・削除などを行える受信プロトコルです。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>MIMEはメールで画像や添付ファイルなどを扱うための規格、DHCPはIPアドレスの割り当てです。</p><div class="answer-red-bold-underline">A．ウ．IMAP</div></section><section class="subsection" id="q3-s4"><div class="question-header">4</div><div class="content-title-row"><strong>トップダウンテストで未完成の下位モジュールを代用</strong></div><div class="question-box"><strong>設問の要点：</strong>ア：スタブ／イ：ドライバ／ウ：ポインタ</div><p class="explanation-text"><b>スタブ</b>は上位モジュールのテストで、まだ完成していない下位モジュールの代用として使う仮のプログラムです。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>ドライバは下位モジュールをテストするとき上位からの呼出しを代行します。</p><div class="answer-red-bold-underline">A．ア．スタブ</div></section><section class="subsection" id="q3-s5"><div class="question-header">5</div><div class="content-title-row"><strong>150人日の仕事を30日で終えるために追加する人数</strong></div><div class="question-box"><strong>設問の要点：</strong>見積150人日／当初5人×30日／15日終了時進捗40％。</div><p class="explanation-text">当初工数150人日の40％＝60人日が15日までに完了しています。残りは90人日で、残された15日間に必要な人数は90÷15＝6人です。もともと5人なので<b>あと1人</b>追加します。</p><div class="formula"><strong>途中計算・式：</strong><p>完了工数：150×40％＝<b>60人日</b><br/>残工数：150－60＝<b>90人日</b><br/>残日数：30－15＝<b>15日</b><br/>必要人数：90÷15＝6人<br/>追加人数：6－5＝<b>1人</b></p></div><p class="explanation-text"><strong>他の選択肢・注意：</strong>最初の15日間の計画値75人日ではなく、問題文に示された実績40％（60人日）を使います。</p><div class="answer-red-bold-underline">A．1人</div></section></div>
+<aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong><p>工数＝人数×日数。進捗から完了した人日・残り人日を求め、残日数で割って必要人数を出す。</p></aside>
+<div class="answer">答え　1 イ．21　2 ア．フェールソフト　3 ウ．IMAP　4 ア．スタブ　5 1人</div>
+</section><section class="problem question-section reveal" id="q4">
+<div class="problem-head"><span class="number">4</span><h3>【4】VBAプログラム（二分探索・交換法による降順ソート）</h3></div>
+<section aria-labelledby="q4-official-question-title" class="official-question official-question--placeholder">
+<div class="official-question__header"><h4 id="q4-official-question-title">問題文</h4></div>
+<blockquote class="official-question__body"><div class="official-question__space"><p>問題文省略。PDFを参照してください。</p><p>問題の概要：問1は昇順の文字列配列Reptileに対する二分探索、問2は数値配列Kionを降順に並べ替える交換法（バブルソート）です。</p><p><a class="text-link" href="https://zensho.or.jp/puf/download/exam/pastexam/2026/info_75_1_pro.pdf" rel="noopener noreferrer" target="_blank">第75回の問題・図表（公式PDF）を開く</a></p></div></blockquote>
+</section>
+<section aria-label="問題4の一般的な解法" class="general-method">
+<h4>一般的な解法</h4><p class="method-title">VBAプログラム（二分探索・交換法による降順ソート）</p><ol><li>二分探索：探索範囲の下限kと上限jを用い、中央m＝Int((k+j)/2)を調べる。等しければ発見、小さければ右半分、大きければ左半分へ移る。</li><li>交換法の降順：左の要素が右より小さければ2要素を交換する。最後の要素への参照s+1が範囲を越えないようループをr-1までにする。</li><li>二分探索の発見時はExit Doで終了し、未発見ならk&gt;jとなる。発見の判定方法まで追跡してメッセージを選ぶ。</li></ol>
+</section>
+<div aria-label="設問別の解説"><section class="subsection" id="q4-s1"><div class="question-header">問１ ⑴</div><div class="content-title-row"><strong>問１⑴　中央の文字列が目的の文字列と異なる条件</strong></div><div class="question-box"><strong>設問の要点：</strong>If ⑴ Then … Else Exit Do に入る比較式。</div><p class="explanation-text">二分探索では一致した時点で探索を終了します。内側のIfでは未一致のときだけ探索範囲を狭めるため、<b>Reptile(m) &lt;&gt; Moji</b>が条件になります。</p><div class="formula"><strong>途中計算・式：</strong><p>If <b>Reptile(m) &lt;&gt; Moji</b> Then<br/>　If ⑵ Then ...<br/>Else<br/>　Exit Do<br/>End If</p></div><p class="explanation-text"><strong>他の選択肢・注意：</strong>等しいときはElse側のExit Doへ進むため、「=」では分岐が逆になります。</p><div class="answer-red-bold-underline">A．オ．Reptile(m) &lt;&gt; Moji</div></section><section class="subsection" id="q4-s2"><div class="question-header">問１ ⑵</div><div class="content-title-row"><strong>問１⑵　下限kをm＋1にする比較条件</strong></div><div class="question-box"><strong>設問の要点：</strong>If ⑵ Then k=m+1 Else j=m-1</div><p class="explanation-text">Reptileは昇順です。中央の文字列が探す文字列より小さければ、目的値は右側にしかないため<b>k＝m＋1</b>として左半分を捨てます。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>中央値が大きい場合はj＝m−1として右半分を捨てます。</p><div class="answer-red-bold-underline">A．カ．Reptile(m) &lt; Moji</div></section><section class="subsection" id="q4-s3"><div class="question-header">問１ ⑶</div><div class="content-title-row"><strong>問１⑶　見つかった場合に表示する文字列</strong></div><div class="question-box"><strong>設問の要点：</strong>If k &lt;= j Then MsgBox (⑶) Else MsgBox (解答不要)</div><p class="explanation-text">文字列が見つかると前段のElseからExit Doで抜けます。このとき探索範囲はまだ<b>k≦j</b>のままなので、最後のIfで「該当データあり」を表示します。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>見つからないまま範囲が空になるとk&gt;jとなり、Else側に進みます。</p><div class="answer-red-bold-underline">A．ア．"該当データあり"</div></section><section class="subsection" id="q4-s4"><div class="question-header">問２ ⑷</div><div class="content-title-row"><strong>問２⑷　隣接要素を比べるループの範囲</strong></div><div class="question-box"><strong>設問の要点：</strong>rで右端が決まる内側ループ：ア s=0 To r／エ s=0 To r-1</div><p class="explanation-text">交換法では<b>Kion(s)</b>と<b>Kion(s+1)</b>を比較します。現在の範囲の右端rまでを見たいため、sの最大値はr−1にします。</p><div class="formula"><strong>途中計算・式：</strong><p>For r = n - 1 To 1 Step -1<br/>　For <b>s = 0 To r - 1</b><br/>　　If Kion(s) &lt; Kion(s+1) Then ...</p></div><p class="explanation-text"><strong>他の選択肢・注意：</strong>s=rまで回すとs+1が対象範囲を越えてしまいます。</p><div class="answer-red-bold-underline">A．エ．s = 0 To r - 1</div></section><section class="subsection" id="q4-s5"><div class="question-header">問２ ⑸</div><div class="content-title-row"><strong>問２⑸　降順に並べる交換処理</strong></div><div class="question-box"><strong>設問の要点：</strong>If Kion(s) &lt; Kion(s+1) Then wk=Kion(s) → ⑸ → Kion(s+1)=wk</div><p class="explanation-text">Kion(s)＜Kion(s＋1)なら右側の値が大きいので交換します。まず左の値をwkへ退避し、右の値を左へ移し、退避した値を右に入れます。</p><div class="formula"><strong>途中計算・式：</strong><p>wk = Kion(s)<br/><b>Kion(s) = Kion(s + 1)</b><br/>Kion(s + 1) = wk</p></div><p class="explanation-text"><strong>他の選択肢・注意：</strong>⑸をKion(s+1)=Kion(s)にすると退避後の左の値で右を上書きし、大きい値を左へ移せません。</p><div class="answer-red-bold-underline">A．イ．Kion(s) = Kion(s + 1)</div></section></div>
+<aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong><p>二分探索の発見時はExit Doで終了し、未発見ならk&gt;jとなる。発見の判定方法まで追跡してメッセージを選ぶ。</p></aside>
+<div class="answer">答え　⑴ オ．Reptile(m) &lt;&gt; Moji　⑵ カ．Reptile(m) &lt; Moji　⑶ ア．"該当データあり"　⑷ エ．s = 0 To r - 1　⑸ イ．Kion(s) = Kion(s + 1)</div>
+</section><section class="problem question-section reveal" id="q5">
+<div class="problem-head"><span class="number">5</span><h3>【5】ゴルフ大会成績一覧（スコア集計・挿入法による昇順並べ替え）</h3></div>
+<section aria-labelledby="q5-official-question-title" class="official-question official-question--placeholder">
+<div class="official-question__header"><h4 id="q5-official-question-title">問題文</h4></div>
+<blockquote class="official-question__body"><div class="official-question__space"><p>問題文省略。PDFを参照してください。</p><p>問題の概要：選手80名・9コースのデータからスコア（打数−規定打数）と打数計を求め、打数計の昇順で選手を並べる流れ図です。</p><p><a class="text-link" href="https://zensho.or.jp/puf/download/exam/pastexam/2026/info_75_1_pro.pdf" rel="noopener noreferrer" target="_blank">第75回の問題・図表（公式PDF）を開く</a></p></div></blockquote>
+</section>
+<section aria-label="問題5の一般的な解法" class="general-method">
+<h4>一般的な解法</h4><p class="method-title">ゴルフ大会成績一覧（スコア集計・挿入法による昇順並べ替え）</p><ol><li>配列Kirokuの行は選手番号、列1～9はコース番号、0列目は「打数計」です。スコアScoreとは異なり、0列目には打数Suを合計します。</li><li>挿入法（昇順）：g番目のレコードを0番に仮置きし、iをg−1から1へ後退させ、前のレコードの打数計が大きい間、後ろへ一行ずらします。</li><li>Smei（名前）とKiroku（打数・各コーススコア）は常に同じ順序で移動する必要があります。</li></ol>
+</section>
+<div aria-label="設問別の解説"><section class="subsection" id="q5-s1"><div class="question-header">⑴</div><div class="content-title-row"><strong>⑴　選手ごとの打数計を加算</strong></div><div class="question-box"><strong>設問の要点：</strong>Score→Kiroku(Sban,Cban) の後、0列目へ何を加算するか。</div><p class="explanation-text">スコアはSu−Par(Cban)ですが、<b>Kirokuの0列目には「打数計」</b>を格納する指定です。選手Sbanがそのコースで打った数Suを加算します。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>スコアScoreを加算すると規定打数との差の合計となり、「打数計」とは別の値になります。</p><div class="answer-red-bold-underline">A．キ．Kiroku(Sban,0) ＋ Su → Kiroku(Sban,0)</div></section><section class="subsection" id="q5-s2"><div class="question-header">⑵</div><div class="content-title-row"><strong>⑵　挿入法の外側ループの範囲</strong></div><div class="question-box"><strong>設問の要点：</strong>1人目を整列済みとし、2人目以降を順番に挿入する。</div><p class="explanation-text">先頭の選手を「整列済み」とみなし、2人目から順に現在の整列済み部分へ挿入します。よって<b>g=2,3,…,80</b>です。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>g=80から減らす方式では、後述のg−1から手前を探索するループ構造と一致しません。</p><div class="answer-red-bold-underline">A．オ．gは2から80まで1ずつ増やす</div></section><section class="subsection" id="q5-s3"><div class="question-header">⑶</div><div class="content-title-row"><strong>⑶　挿入位置を探して後ろへたどるループ</strong></div><div class="question-box"><strong>設問の要点：</strong>0番に退避したデータを挿入する位置を逆向きに探索する。</div><p class="explanation-text">挿入したいg番目のデータを一時退避し、<b>直前のg−1番目から1番目へ</b>順に比較して挿入位置を探します。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>前から増加して探索すると、退避した行の直前から順にずらす挿入法の動作と合いません。</p><div class="answer-red-bold-underline">A．ケ．iはg－1から1まで1ずつ減らす</div></section><section class="subsection" id="q5-s4"><div class="question-header">⑷</div><div class="content-title-row"><strong>⑷　前の行を後ろへずらす比較条件</strong></div><div class="question-box"><strong>設問の要点：</strong>前の行を後方へ移動するかを打数計で判定。</div><p class="explanation-text">打数計の<b>昇順</b>にしたいので、前の行の打数計Kiroku(i,0)が退避データKiroku(0,0)より<b>大きい</b>とき、前の行を一行後ろにずらします。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>不等号を逆にすると降順方向の並べ替えになります。</p><div class="answer-red-bold-underline">A．ウ．Kiroku(i,0) ＞ Kiroku(0,0)</div></section><section class="subsection" id="q5-s5"><div class="question-header">⑸</div><div class="content-title-row"><strong>⑸　退避したKirokuの各列を挿入位置に戻す</strong></div><div class="question-box"><strong>設問の要点：</strong>選手名Smei(0)をi＋1番目に格納する処理の直後、Kirokuの各列も同じ位置に戻す。</div><p class="explanation-text">退避用の0行目にはKiroku(g,h)の値が入っています。空いた挿入先<b>i＋1行目</b>へ、打数計（h=0）から9コース目（h=9）までのデータを戻します。</p><div class="formula"><strong>途中計算・式：</strong><p>h=0,1,…,9について<br/><b>Kiroku(0,h) → Kiroku(i＋1,h)</b><br/>選手名も Smei(0) → Smei(i＋1)</p></div><p class="explanation-text"><strong>他の選択肢・注意：</strong>g行目の値を再び使うと、シフトによって値が変更されている可能性があります。</p><div class="answer-red-bold-underline">A．ア．Kiroku(0,h) → Kiroku(i＋1,h)</div></section></div>
+<aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong><p>Smei（名前）とKiroku（打数・各コーススコア）は常に同じ順序で移動する必要があります。</p></aside>
+<div class="answer">答え　⑴ キ．Kiroku(Sban,0) ＋ Su → Kiroku(Sban,0)　⑵ オ．gは2から80まで1ずつ増やす　⑶ ケ．iはg－1から1まで1ずつ減らす　⑷ ウ．Kiroku(i,0) ＞ Kiroku(0,0)　⑸ ア．Kiroku(0,h) → Kiroku(i＋1,h)</div>
+</section><section class="problem question-section reveal" id="q6">
+<div class="problem-head"><span class="number">6</span><h3>【6】レプリカユニフォーム売上集計（コントロールブレイク・配列・順位付け）</h3></div>
+<section aria-labelledby="q6-official-question-title" class="official-question official-question--placeholder">
+<div class="official-question__header"><h4 id="q6-official-question-title">問題文</h4></div>
+<blockquote class="official-question__body"><div class="official-question__space"><p>問題文省略。PDFを参照してください。</p><p>問題の概要：販売日と商品コードを読み、年・月でグループ化し、分類×サイズ・選手×サイズの販売枚数を集計します。後半は指定サイズの選手順位を計算します。</p><p><a class="text-link" href="https://zensho.or.jp/puf/download/exam/pastexam/2026/info_75_1_pro.pdf" rel="noopener noreferrer" target="_blank">第75回の問題・図表（公式PDF）を開く</a></p></div></blockquote>
+</section>
+<section aria-label="問題6の一般的な解法" class="general-method">
+<h4>一般的な解法</h4><p class="method-title">レプリカユニフォーム売上集計（コントロールブレイク・配列・順位付け）</p><ol><li>販売日Hbiから年Nenと月Tukiを切り出す。コントロールブレイクでは直前の年Nhoz、月Thozと比較し、同じ年・月のデータをまとめて処理する。</li><li>品番Ibanは「分類1桁＋選手コード4桁＋サイズ番号1桁」。Skei(Bu,Sz)は分類別、Pkei(i,Sz)は選手別の枚数です。0列は合計。</li><li>順位付けでは各選手のJunを1位で初期化し、2人の対象サイズの売上枚数を比較。少ない方の順位を1下げる（+1）。同点では変化させない。</li></ol>
+</section>
+<div aria-label="設問別の解説"><section class="subsection" id="q6-s1"><div class="question-header">⑴</div><div class="content-title-row"><strong>⑴　同じ年の販売データが続くかを判定</strong></div><div class="question-box"><strong>設問の要点：</strong>年ごとにまとめるループ3の継続条件。</div><p class="explanation-text">ループ3は年が同一の販売データを一つのグループとして処理します。<b>Flg=0</b>（まだデータがある）かつ<b>Nen=Nhoz</b>（販売年が保存した年に一致）である間、処理を続けます。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>Hbiは年月日を含むため同じ年でも日付が違えば一致しません。年同士で比較します。</p><div class="answer-red-bold-underline">A．カ．Flg＝0 かつ Nen＝Nhoz</div></section><section class="subsection" id="q6-s2"><div class="question-header">⑵</div><div class="content-title-row"><strong>⑵　分類×サイズの販売枚数を集計</strong></div><div class="question-box"><strong>設問の要点：</strong>Skei(Bu,0)+Msuの前後で、分類別・サイズ別セルへ加算する。</div><p class="explanation-text">分類Buとサイズ番号Szに対応する配列Skei(Bu,Sz)へ、現在の販売枚数Msuを加算します。<b>集計表の行は分類、列はサイズ</b>という対応を守ります。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>Skei(0,Sz)は分類全体の合計用の行で、現在の分類Buとは違います。</p><div class="answer-red-bold-underline">A．ケ．Skei(Bu,Sz) ＋ Msu → Skei(Bu,Sz)</div></section><section class="subsection" id="q6-s3"><div class="question-header">⑶</div><div class="content-title-row"><strong>⑶　選手ごとの全サイズ販売枚数計を更新</strong></div><div class="question-box"><strong>設問の要点：</strong>選手iのサイズ別枚数Pkei(i,Sz)を加算した直後、合計列を更新。</div><p class="explanation-text">Pcodを探索して該当選手の添字iを求め、<b>Pkei(i,Sz)</b>へサイズ別枚数を加算した後、0列目にもMsuを加算します。</p><div class="formula"><strong>途中計算・式：</strong><p>Pkei(i,Sz)+Msu → Pkei(i,Sz)<br/><b>Pkei(i,0)+Msu → Pkei(i,0)</b></p></div><p class="explanation-text"><strong>他の選択肢・注意：</strong>0行目Pkei(0,Sz)ではなく、該当する選手の行i、合計用の0列を指定します。</p><div class="answer-red-bold-underline">A．イ．Pkei(i,0) ＋ Msu</div></section><section class="subsection" id="q6-s4"><div class="question-header">⑷</div><div class="content-title-row"><strong>⑷　選手mの売上枚数が選手nより多い条件</strong></div><div class="question-box"><strong>設問の要点：</strong>選手m,nの対象サイズの販売枚数を比較し、売上の少ない方の順位を下げる。</div><p class="explanation-text">指定サイズBsにおいてmの販売枚数がnより<b>大きい</b>ならnの方が下位なので、<b>Jun(n)+1</b>を実行します。逆にmが少なければJun(m)を1増やします。</p><div class="formula"><strong>途中計算・式：</strong><p>同点でなければ：<br/>If <b>Pkei(m,Bs) ＞ Pkei(n,Bs)</b> Then<br/>　Jun(n)+1 → Jun(n)<br/>Else<br/>　Jun(m)+1 → Jun(m)</p></div><p class="explanation-text"><strong>他の選択肢・注意：</strong>同点の場合は「解答不要」の分岐で順位を動かさないため、比較には等号を含めません。</p><div class="answer-red-bold-underline">A．キ．Pkei(m,Bs) ＞ Pkei(n,Bs)</div></section><section class="subsection" id="q6-s5"><div class="question-header">⑸</div><div class="content-title-row"><strong>⑸　順位・枚数計・選手名の表示</strong></div><div class="question-box"><strong>設問の要点：</strong>上位10名について、該当する選手rの順位と販売枚数と名前を表示する。</div><p class="explanation-text">順位Jun(r)が表示対象の順位pと一致したとき、<b>順位・対象サイズの販売枚数・選手名</b>を順に表示します。添字rは選手を表しています。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>Skei(r,Bs)は「分類」別の集計なので、選手ごとの上位10名を表示する際には使いません。</p><div class="answer-red-bold-underline">A．エ．Jun(r),"位",Pkei(r,Bs),Pmei(r)</div></section></div>
+<aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong><p>順位付けでは各選手のJunを1位で初期化し、2人の対象サイズの売上枚数を比較。少ない方の順位を1下げる（+1）。同点では変化させない。</p></aside>
+<div class="answer">答え　⑴ カ．Flg＝0 かつ Nen＝Nhoz　⑵ ケ．Skei(Bu,Sz) ＋ Msu → Skei(Bu,Sz)　⑶ イ．Pkei(i,0) ＋ Msu　⑷ キ．Pkei(m,Bs) ＞ Pkei(n,Bs)　⑸ エ．Jun(r),"位",Pkei(r,Bs),Pmei(r)</div>
+</section><section class="problem question-section reveal" id="q7">
+<div class="problem-head"><span class="number">7</span><h3>【7】飛込競技の流れ図（審判得点の並べ替え・集計・個人別表示）</h3></div>
+<section aria-labelledby="q7-official-question-title" class="official-question official-question--placeholder">
+<div class="official-question__header"><h4 id="q7-official-question-title">問題文</h4></div>
+<blockquote class="official-question__body"><div class="official-question__space"><p>問題文省略。PDFを参照してください。</p><p>問題の概要：競技者が6回試技する飛込競技で、7名の審判点を降順に並べ、その3～5番目の3点を合計して難易率を掛けます。</p><p><a class="text-link" href="https://zensho.or.jp/puf/download/exam/pastexam/2026/info_75_1_pro.pdf" rel="noopener noreferrer" target="_blank">第75回の問題・図表（公式PDF）を開く</a></p></div></blockquote>
+</section>
+<section aria-label="問題7の一般的な解法" class="general-method">
+<h4>一般的な解法</h4><p class="method-title">飛込競技の流れ図（審判得点の並べ替え・集計・個人別表示）</p><ol><li>各飛込コードfの審判得点Tkei(f,1～7)を0行目に退避し、選択ソートで高い点から並べる。点数合計は並べた後の3・4・5番目。</li><li>飛込コードは「回数×100＋競技者番号」。Soe1（回数）＝飛込コード÷100の整数部分、Soe2（競技者番号）＝飛込コード−Soe1×100。</li><li>競技者ごとの得点Gten(競技者番号,回数)を記録する。詳細を表示する際は試技データが回数別・競技者別に並んでいることから1次元添字を計算する。</li></ol>
+</section>
+<div aria-label="設問別の解説"><section class="subsection" id="q7-s1"><div class="question-header">⑴</div><div class="content-title-row"><strong>⑴　7人の審判点を降順に並べる外側ループ</strong></div><div class="question-box"><strong>設問の要点：</strong>Tkei(0,1～7)を対象とする選択ソートの外側ループ。</div><p class="explanation-text">7要素の選択ソートでは、先頭h番目に置く値を残りh+1～7から選んで順に確定します。最後の7番目は比較しなくても決まるため、外側ループは<b>h=1～6</b>です。</p><p class="explanation-text"><strong>他の選択肢・注意：</strong>h=1～Ninは競技者数を使うため、審判点7個のソートには合いません。</p><div class="answer-red-bold-underline">A．イ．hは1から6まで1ずつ増やす</div></section><section class="subsection" id="q7-s2"><div class="question-header">⑵</div><div class="content-title-row"><strong>⑵　降順ソートの値比較（複数解答）</strong></div><div class="question-box"><strong>設問の要点：</strong>ループ6で最大値の位置jを更新する判定「❶＜❷」。</div><p class="explanation-text">jは現在見つけた最大値の位置、kは比較対象の位置です。<b>Tkei(0,j) ＜ Tkei(0,k)</b>ならk番目の方が大きいので、<b>k→j</b>として最大値の位置を更新します。</p><div class="formula"><strong>途中計算・式：</strong><p>If <b>Tkei(0,j)</b> &lt; <b>Tkei(0,k)</b> Then<br/>　k → j</p></div><p class="explanation-text"><strong>他の選択肢・注意：</strong>❶・❷の順序を逆にすると最大値ではなく小さい方へ更新してしまいます。審査基準では両方そろって正答です。</p><div class="answer-red-bold-underline">A．❶ ク．Tkei(0,j)　❷ サ．Tkei(0,k)</div></section><section class="subsection" id="q7-s3"><div class="question-header">⑶</div><div class="content-title-row"><strong>⑶　飛込コードと点数合計を表示（複数解答）</strong></div><div class="question-box"><strong>設問の要点：</strong>各飛込の「コード・点数合計・審判7名の点数」を表示。</div><p class="explanation-text">飛込コードは<b>Nhyou(f,0)</b>に格納され、点数合計は選択ソート後に<b>Tkei(f,0)</b>へ格納されます。したがってこれらを各審判の点数と一緒に表示します。</p><div class="formula"><strong>途中計算・式：</strong><p>❶ Nhyou(f,0)、❷ Tkei(f,0)、Tkei(0,1)～Tkei(0,7) を表示</p></div><p class="explanation-text"><strong>他の選択肢・注意：</strong>Tkei(0,0)は交換処理の一時退避用で、飛込コードや飛込fの点数合計ではありません。</p><div class="answer-red-bold-underline">A．❶ オ．Nhyou(f,0)　❷ コ．Tkei(f,0)</div></section><section class="subsection" id="q7-s4"><div class="question-header">⑷</div><div class="content-title-row"><strong>⑷　競技者・回数の添字でGtenに得点を記録</strong></div><div class="question-box"><strong>設問の要点：</strong>得点＝点数合計×難易率を競技者別・回数別に記録する。</div><p class="explanation-text">Soe1は回数（1～6）、Soe2は競技者番号（1～20）です。Gtenは<b>行が競技者番号、列が回数</b>なのでGten(Soe2,Soe1)へ得点Ttenを格納します。</p><div class="formula"><strong>途中計算・式：</strong><p>Tten = Tkei(f,0)×Nhyou(f,1)<br/><b>Tten → Gten(Soe2,Soe1)</b></p></div><p class="explanation-text"><strong>他の選択肢・注意：</strong>Gten(Soe1,Soe2)では行と列が逆になり、配列の定義と一致しません。</p><div class="answer-red-bold-underline">A．ス．Tten → Gten(Soe2,Soe1)</div></section><section class="subsection" id="q7-s5"><div class="question-header">⑸</div><div class="content-title-row"><strong>⑸　特定の競技者のu回目の試技データ添字</strong></div><div class="question-box"><strong>設問の要点：</strong>結果詳細：回数u、競技者番号Kbanに対応する行を取得。</div><p class="explanation-text">飛込別のデータは各回に競技者Nin名分ずつ並んでいます。u回目の前には<b>(u−1)×Nin件</b>あるため、目的の競技者Kban番目は<b>(u−1)×Nin＋Kban</b>で求められます。</p><div class="formula"><strong>途中計算・式：</strong><p>例：Nin=20・u=3・Kban=5<br/>(3−1)×20＋5＝<b>45番目</b><br/>45番のTkei(45,1～7)を表示</p></div><p class="explanation-text"><strong>他の選択肢・注意：</strong>u×Nin＋Kbanでは1回目のデータからNin件分後ろへずれてしまいます。</p><div class="answer-red-bold-underline">A．タ．(u－1)×Nin＋Kban → Soe3</div></section></div>
+<aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong><p>競技者ごとの得点Gten(競技者番号,回数)を記録する。詳細を表示する際は試技データが回数別・競技者別に並んでいることから1次元添字を計算する。</p></aside>
+<div class="answer">答え　⑴ イ．hは1から6まで1ずつ増やす　⑵ ❶ ク．Tkei(0,j)　❷ サ．Tkei(0,k)　⑶ ❶ オ．Nhyou(f,0)　❷ コ．Tkei(f,0)　⑷ ス．Tten → Gten(Soe2,Soe1)　⑸ タ．(u－1)×Nin＋Kban → Soe3</div>
+</section>
+</main>
+<aside aria-label="解説動画とページ内目次" class="exam-learning-aside">
+<section aria-labelledby="exam-video-title" class="exam-video-panel">
+<h2 id="exam-video-title">解説動画</h2>
+<!-- 動画完成後、このプレースホルダーを .exam-video-frame の iframe に差し替えます。 -->
+<div aria-label="解説動画は準備中です" class="exam-video-placeholder" role="img">
+<span aria-hidden="true" class="exam-video-placeholder__icon">▶</span>
+<span class="exam-video-placeholder__text">
+<strong>解説動画は準備中です</strong>
+<span>公開後、この場所で動画を視聴しながら解説を読めます。</span>
+</span>
+</div>
+</section>
+<nav aria-labelledby="exam-toc-title" class="exam-desktop-toc">
+<h2 id="exam-toc-title">このページの目次</h2>
+<ul class="exam-toc-overview">
+<li><a href="#usage-title">解答するときの注意</a></li>
+<li><a href="#legend-title">解説の凡例</a></li>
+<li></li>
+<li><a href="#answers">正答一覧</a></li>
+</ul>
+<p class="exam-toc-label">問題別解説</p>
+<ol class="exam-toc-questions">
+<li><a href="#q1">1</a></li>
+<li><a href="#q2">2</a></li>
+<li><a href="#q3">3</a></li>
+<li><a href="#q4">4</a></li>
+<li><a href="#q5">5</a></li>
+<li><a href="#q6">6</a></li>
+<li><a href="#q7">7</a></li>
+</ol>
+</nav>
+</aside>
+</section>
+</div>
+</div>
+</div>
+<button aria-label="ページ上部へ戻る" class="page-top-button" id="pageTopButton" title="ページ上部へ戻る" type="button">
+<svg aria-hidden="true" height="24" viewbox="0 0 24 24" width="24">
+<path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path>
+</svg>
+<span>上へ</span>
+</button>
+<footer class="exam-footer site-footer">
+<div class="footer-content">
+<p class="footer-text">本解説は、公式問題・公式解式を参照して独自に作成した学習用コンテンツです。全国商業高等学校協会による公式解説・認定教材ではありません。</p>
+<p class="footer-text">© 2026 全商関係hp. All Rights Reserved.</p>
+</div>
+</footer>
+<script src="../../js/main.js"></script>
+<script>
+            (() => {
+              const topButton = document.getElementById('pageTopButton');
+
+              const updateTopButton = () => {
+                if (topButton) {
+                  topButton.classList.toggle('is-visible', window.scrollY > 480);
+                }
+              };
+
+              if (topButton) {
+                topButton.addEventListener('click', () => {
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+                window.addEventListener('scroll', updateTopButton, { passive: true });
+                updateTopButton();
+              }
+
+              const tocLinks = Array.from(document.querySelectorAll('.exam-desktop-toc a[href^="#"]'));
+              const tocTargets = tocLinks
+                .map((link) => ({
+                  link,
+                  target: document.querySelector(link.getAttribute('href'))
+                }))
+                .filter((item) => item.target);
+              let tocUpdatePending = false;
+
+              const updateCurrentTocItem = () => {
+                if (!tocTargets.length) {
+                  return;
+                }
+
+                let currentItem = tocTargets[0];
+                const headerOffset = 180;
+
+                tocTargets.forEach((item) => {
+                  if (item.target.getBoundingClientRect().top <= headerOffset) {
+                    currentItem = item;
+                  }
+                });
+
+                tocTargets.forEach((item) => {
+                  const isCurrent = item === currentItem;
+                  item.link.classList.toggle('is-current', isCurrent);
+                  if (isCurrent) {
+                    item.link.setAttribute('aria-current', 'location');
+                  } else {
+                    item.link.removeAttribute('aria-current');
+                  }
+                });
+                tocUpdatePending = false;
+              };
+
+              const requestTocUpdate = () => {
+                if (!tocUpdatePending) {
+                  tocUpdatePending = true;
+                  window.requestAnimationFrame(updateCurrentTocItem);
+                }
+              };
+
+              window.addEventListener('scroll', requestTocUpdate, { passive: true });
+              window.addEventListener('resize', requestTocUpdate);
+              updateCurrentTocItem();
+
+              if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                  entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                      entry.target.classList.add('active');
+                      observer.unobserve(entry.target);
+                    }
+                  });
+                }, { threshold: 0.08 });
+
+                document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
+              } else {
+                document.querySelectorAll('.reveal').forEach((element) => element.classList.add('active'));
+              }
+            })();
+            </script>
+</body>
+</html>

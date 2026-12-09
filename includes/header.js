@@ -12,7 +12,7 @@
     <nav class="header__nav" id="header__nav">
       <ul>
         <li>
-          <a href="${root}/explanation_pastexms/index.html">
+          <a href="${root}explanation_pastexams/index.html">
             <span class="nav__en">全商検定</span>
             <span class="nav__jp">過去問解説</span>
           </a>
@@ -23,12 +23,15 @@
             <span class="nav__jp">スケジュール</span>
           </a>
         </li>
+        
+        <!--
         <li>
           <a href="">
             <span class="nav__en">GUIDELINES</span>
             <span class="nav__jp">各検定の指針</span>
           </a>
         </li>
+
         <li>
           <a href="">
             <span class="nav__en">INFORMATION</span>
@@ -47,6 +50,8 @@
             <span class="nav__jp">各競技大会について</span>
           </a>
         </li>
+        -->
+
       </ul>
     </nav>
   </header>
@@ -57,7 +62,7 @@
     <nav class="header__nav">
       <ul class="heder__nav--list">
         <li>
-          <a href=".${root}/explanation_pastexams/index.html">
+          <a href=".${root}explanation_pastexams/index.html">
             <span class="nav__en">全商検定</span>
             <span class="nav__jp">過去問解説</span>
           </a>
@@ -68,6 +73,8 @@
             <span class="nav__jp">スケジュール</span>
           </a>
         </li>
+        
+        <!--
         <li>
           <a href="${root}works.html">
             <span class="nav__en">GUIDELINES</span>
@@ -92,6 +99,8 @@
             <span class="nav__jp">各競技大会について</span>
           </a>
         </li>
+        -->
+
       </ul>
     </nav>
     <div class="burger">

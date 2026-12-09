@@ -1,0 +1,25 @@
+--- programming-73.html
++++ information-programming-nextstep-sample.html
+@@ -8,6 +8,7 @@
+   <title>第73回 情報処理検定試験 1級 プログラミング 解説</title>
+   <link href="../../css/site.css" rel="stylesheet"/>
+   <link href="../../css/header.css" rel="stylesheet"/>
++  <link href="../../css/next-step.css" rel="stylesheet"/>
+ </head>
+ <body class="page-wrapper exam-learning-page" id="top" data-video-id="XXXXXXXXXXX" data-video-title="第74回 情報処理検定 1級ビジネス情報 動画解説">
+   <script src="../../js/main.js"></script>
+@@ -567,6 +568,7 @@
+ </tbody></table></div>
+                 <aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong><p>⑷は配列 Work に「店舗コードの並び」が入っていることに注目します。並べ替えるのは Work の中身なので、売上金額を参照するときは常に Syukei(Ca, Work(…)) の形にします。</p></aside><div class="answer">答え　⑴ タ　⑵ シ　⑶ ❶ ス ❷ キ　⑷ ❶ ケ ❷ ア　⑸ カ</div>
+               </section>
++              <aside class="zns-next" data-zns-exam="information-programming"></aside>
+             </main>
+             <aside aria-label="解説動画とページ内目次" class="exam-learning-aside">
+               
+@@ -701,5 +703,6 @@
+               }
+             })();
+             </script>
++          <script src="../../js/next-step.js" defer></script>
+           </body>
+           </html>

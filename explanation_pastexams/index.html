@@ -9,98 +9,14 @@
   <link href="https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/index.css" />
   <link rel="stylesheet" href="../css/header.css" />
+  <script defer="" src="../js/main.js"></script>
+  <script defer="" src="../includes/header.js"></script>
+  <script defer="" src="../includes/footer.js"></script>
   <title>過去問解説</title>
 </head>
 
 <body class="page-wrapper">
-  <header class="header">
-    <a href="../index.html" class="logo">
-      <img class="header__logo--img" src="../img/ZenSho-PAST.png" alt="ロゴ" width="240px" height="auto" />
-    </a>
-    <nav class="header__nav" id="header__nav">
-      <ul>
-        <li>
-          <a href="index.html">
-            <span class="nav__en">全商検定</span>
-            <span class="nav__jp">過去問解説</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">GUIDELINES</span>
-            <span class="nav__jp">各検定の指針</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">INFORMATION</span>
-            <span class="nav__jp">進路情報</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">COLUMN</span>
-            <span class="nav__jp">コラム・その他</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">全商主催</span>
-            <span class="nav__jp">各競技大会について</span>
-          </a>
-        </li>
-      </ul>
-    </nav>
-  </header>
-
-  <!--
-  レスポンシブ
-  -->
-  <header class="header__res">
-    <a href="../index.html" class="logo">
-      <img class="header__logo--img" src="../img/ZenSho-PAST.png" alt="ロゴ" width="100%" height="auto" />
-    </a>
-    <nav class="header__nav">
-      <ul class="heder__nav--list">
-        <li>
-          <a href="index.html">
-            <span class="nav__en">全商検定</span>
-            <span class="nav__jp">過去問解説</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">GUIDELINES</span>
-            <span class="nav__jp">各検定の指針</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">INFORMATION</span>
-            <span class="nav__jp">進路情報</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">COLUMN</span>
-            <span class="nav__jp">コラム・その他</span>
-          </a>
-        </li>
-        <li>
-          <a href="">
-            <span class="nav__en">全商主催</span>
-            <span class="nav__jp">各競技大会について</span>
-          </a>
-        </li>
-      </ul>
-    </nav>
-    <div class="burger">
-      <div class="line1"></div>
-      <div class="line2"></div>
-      <div class="line3"></div>
-    </div>
-  </header>
-
+  <div data-include="header"></div>
   <div id="root">
     <div class="page-container">
       <div class="content-wrapper">
@@ -239,15 +155,61 @@
               </summary>
               <details class="sub-items-container">
                 <summary class="sub-exam-card">
-                  <span class="sub-exam-card-text">新試験サンプル問題</span>
+                  <span class="sub-exam-card-text">情報基礎　解説</span>
                   <svg class="icon-chevron-down" viewBox="0 0 24 24">
                     <path d="m6 9 6 6 6-6" />
                   </svg>
                 </summary>
                 <div class="article-button">
-                  <a href="information/information-processing.html">解説ページ</a>
+                  <a href="information-fandamental/information-fandamental-sample2.html">サンプル問題（第２版）</a>
                 </div>
               </details>
+              <details class="sub-items-container">
+                <summary class="sub-exam-card">
+                  <span class="sub-exam-card-text">情報処理　解説</span>
+                  <svg class="icon-chevron-down" viewBox="0 0 24 24">
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div class="article-button">
+                  <a href="information-processing/information-processing-sample2.html">サンプル問題（第２版）</a>
+                </div>
+              </details>
+              <details class="sub-items-container">
+                <summary class="sub-exam-card">
+                  <span class="sub-exam-card-text">ソフトウェア活用　解説</span>
+                  <svg class="icon-chevron-down" viewBox="0 0 24 24">
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div class="article-button">
+                  <a href="information-software/information-software-sample2.html">サンプル問題（第２版）</a>
+                </div>
+              </details>
+              <details class="sub-items-container">
+                <summary class="sub-exam-card">
+                  <span class="sub-exam-card-text">プログラミング　解説（R9年度～）</span>
+                  <svg class="icon-chevron-down" viewBox="0 0 24 24">
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div class="article-button">
+                  <a href="information-programming/information-programming-sample2.html">サンプル問題（第２版）</a>
+                </div>
+              </details>
+              <!-- サンプル問題未掲載 
+              <details class="sub-items-container">
+                <summary class="sub-exam-card">
+                  <span class="sub-exam-card-text">ネットワーク　解説</span>
+                  <svg class="icon-chevron-down" viewBox="0 0 24 24">
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div class="article-button">
+                  <a href=""></a>
+                </div>
+              </details>
+            -->
               <details class="sub-items-container">
                 <summary class="sub-exam-card">
                   <span class="sub-exam-card-text">ビジネス情報部門 1 級 解説</span>
@@ -267,22 +229,22 @@
               </details>
               <details class="sub-items-container">
                 <summary class="sub-exam-card">
-                  <span class="sub-exam-card-text">プログラミング部門 1 級 解説</span>
+                  <span class="sub-exam-card-text">プログラミング部門 1 級 解説（～R9年度）</span>
                   <svg class="icon-chevron-down" viewBox="0 0 24 24">
                     <path d="m6 9 6 6 6-6" />
                   </svg>
                 </summary>
                 <div class="article-button">
-                  <a href="information-programming/programming-75.html">第75回</a>
+                  <a href="information-programming-old/programming-75.html">第75回</a>
                 </div>
                 <div class="article-button">
-                  <a href="information-programming/programming-74.html">第74回</a>
+                  <a href="information-programming-old/programming-74.html">第74回</a>
                 </div>
                 <div class="article-button">
-                  <a href="information-programming/programming-73.html">第73回</a>
+                  <a href="information-programming-old/programming-73.html">第73回</a>
                 </div>
                 <div class="article-button">
-                  <a href="information-programming/programming-72.html">第72回</a>
+                  <a href="information-programming-old/programming-72.html">第72回</a>
                 </div>
               </details>
             </details>
@@ -406,6 +368,7 @@
         </div>
 
         <!-- 大会過去問セクション -->
+        <!--
         <div class="section">
           <div class="section-header">
             <h2 class="section-title">大会過去問</h2>
@@ -471,17 +434,13 @@
 
           </div>
         </div>
+        -->
 
       </div>
     </div>
   </div>
 
-  <footer class="exam-footer site-footer">
-    <div class="footer-content">
-      <p class="footer-text">&copy; 2026 全商関係hp. All Rights Reserved.</p>
-    </div>
-  </footer>
-  <script src="../js/main.js"></script>
+  <div data-include="footer"></div>
 </body>
 
 </html>

@@ -1,0 +1,230 @@
+/*
+ * ZenSho PAST / NEXT STEP reusable component v1.0
+ * Scoped to .zns-next; safe to load after site.css and header.css.
+ * Uses existing --exam-* tokens when present.
+ */
+.zns-next {
+  --zns-ink: var(--exam-ink, #20242a);
+  --zns-muted: var(--exam-muted, #667085);
+  --zns-line: var(--exam-line, #d8dee8);
+  --zns-blue: var(--exam-accent, #235a9f);
+  --zns-blue-dark: var(--exam-accent-dark, #184579);
+  --zns-soft: var(--exam-accent-soft, #eaf2fc);
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 38px 0 30px;
+  color: var(--zns-ink);
+  font-family: inherit;
+  line-height: 1.75;
+}
+
+.zns-next, .zns-next * { box-sizing: border-box; }
+
+.zns-next .zns-next__inner {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(18px, 3vw, 26px);
+  border: 1px solid #bed1e8;
+  border-left: 5px solid var(--zns-blue);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(24, 42, 71, .06);
+}
+
+.zns-next .zns-next__inner::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 180px;
+  height: 125px;
+  background: radial-gradient(circle at top right, rgba(35, 90, 159, .085), transparent 72%);
+  content: '';
+  pointer-events: none;
+}
+
+.zns-next .zns-next__top { position: relative; }
+
+.zns-next .zns-next__kicker {
+  margin: 0 0 6px;
+  color: var(--zns-blue);
+  font-size: .73rem;
+  line-height: 1.5;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+
+.zns-next .zns-next__category {
+  margin: 0 0 5px;
+  color: var(--zns-muted);
+  font-size: .86rem;
+  font-weight: 700;
+}
+
+.zns-next .zns-next__title,
+.exam-main .zns-next .zns-next__title {
+  margin: 0 0 9px;
+  color: var(--zns-ink);
+  font-size: clamp(1.15rem, 2.6vw, 1.4rem);
+  line-height: 1.5;
+  font-weight: 800;
+}
+
+.zns-next .zns-next__intro {
+  margin: 0;
+  max-width: 75ch;
+  font-size: .95rem;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+.zns-next .zns-next__route-box {
+  margin-top: 19px;
+  padding: 15px 17px 16px;
+  border-radius: 9px;
+  background: #f6f9fd;
+}
+
+.zns-next .zns-next__route-label {
+  margin: 0 0 10px;
+  color: var(--zns-blue-dark);
+  font-size: .88rem;
+  font-weight: 800;
+}
+
+.zns-next .zns-next__route {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.zns-next .zns-next__step {
+  display: inline-flex;
+  position: relative;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 11px;
+  border: 1px solid #bdd3ee;
+  border-radius: 7px;
+  background: #fff;
+  color: var(--zns-blue-dark);
+  font-size: .86rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.zns-next .zns-next__step + .zns-next__step {
+  margin-left: 12px;
+}
+
+.zns-next .zns-next__step + .zns-next__step::before {
+  position: absolute;
+  left: -19px;
+  color: var(--zns-blue);
+  content: '→';
+  font-size: 1rem;
+}
+
+.zns-next .zns-next__tip {
+  margin: 9px 0 0;
+  color: var(--zns-muted);
+  font-size: .83rem;
+  line-height: 1.7;
+}
+
+.zns-next .zns-next__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px 16px;
+  margin-top: 19px;
+}
+
+.zns-next .zns-next__button,
+.exam-main .zns-next .zns-next__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 43px;
+  padding: 9px 17px;
+  border: 1px solid var(--zns-blue);
+  border-radius: 7px;
+  background: var(--zns-blue);
+  color: #fff;
+  font-size: .91rem;
+  font-weight: 800;
+  line-height: 1.5;
+  text-decoration: none;
+  text-align: center;
+  transition: background .15s ease, transform .15s ease;
+}
+
+.zns-next .zns-next__button:hover {
+  background: var(--zns-blue-dark);
+  transform: translateY(-1px);
+}
+
+.zns-next .zns-next__secondary-link,
+.exam-main .zns-next .zns-next__secondary-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  color: var(--zns-blue-dark);
+  font-size: .88rem;
+  font-weight: 700;
+  text-underline-offset: 3px;
+  text-decoration: underline;
+}
+
+.zns-next a:focus-visible {
+  outline: 3px solid #8ab6ef;
+  outline-offset: 3px;
+}
+
+.zns-next .zns-next__disclosure {
+  margin: 14px 0 0;
+  color: var(--zns-muted);
+  font-size: .76rem;
+  line-height: 1.65;
+}
+
+/* Compact variant: place after a specific question, if desired. */
+.zns-next.zns-next--compact { margin: 16px 0 20px; }
+.zns-next.zns-next--compact .zns-next__inner { padding: 16px 18px; }
+.zns-next.zns-next--compact .zns-next__title { font-size: 1.08rem; }
+.zns-next.zns-next--compact .zns-next__intro { font-size: .89rem; }
+.zns-next.zns-next--compact .zns-next__actions { margin-top: 12px; }
+.zns-next.zns-next--compact .zns-next__disclosure { margin-top: 10px; }
+
+@media (max-width: 768px) {
+  .zns-next { margin: 24px 0; }
+  .zns-next .zns-next__inner { padding: 17px 15px; border-left-width: 4px; }
+  .zns-next .zns-next__title { font-size: 1.16rem; }
+  .zns-next .zns-next__intro { font-size: .91rem; }
+  .zns-next .zns-next__route-box { padding: 13px 12px; }
+  .zns-next .zns-next__route { flex-direction: column; align-items: stretch; gap: 6px; }
+  .zns-next .zns-next__step { width: 100%; }
+  .zns-next .zns-next__step + .zns-next__step { margin: 15px 0 0; }
+  .zns-next .zns-next__step + .zns-next__step::before { top: -21px; left: 50%; transform: translateX(-50%) rotate(90deg); }
+  .zns-next .zns-next__actions { align-items: stretch; flex-direction: column; gap: 8px; }
+  .zns-next .zns-next__button { width: 100%; }
+  .zns-next .zns-next__secondary-link { justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zns-next .zns-next__button { transition: none; }
+  .zns-next .zns-next__button:hover { transform: none; }
+}
+
+/* NEXT STEP inside the common footer (other placements remain unchanged). */
+.site-footer .zns-next--footer {
+  margin: 0 0 28px;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: normal;
+}

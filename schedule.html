@@ -3,11 +3,134 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="令和９年度（2027年度）の全商検定の施行日・CBT試験期間を検定種目別にご案内します。令和８年度の日程も参考掲載しています。">
+  <meta name="description" content="令和９年度（2027年度）の全商検定の施行日・CBT試験期間を日付順・検定種目別にご案内します。令和８年度の日程も参考掲載しています。">
   <title>検定試験スケジュール | 全商検定 過去問解説</title>
   <link rel="stylesheet" href="css/site.css">
   <link rel="stylesheet" href="css/header.css">
   <link rel="stylesheet" href="css/schedule.css">
+  <!-- Annual calendar: scoped styles; existing site styles are unchanged. -->
+  <style>
+    .schedule-calendar {
+      --cal-ink: #20354d;
+      --cal-muted: #516275;
+      --cal-line: #dbe4ec;
+      --cal-soft: #f2f6fa;
+      --cal-blue: #245781;
+      --cal-green: #17684f;
+      margin: 1.5rem 0 2.5rem;
+      color: var(--cal-ink);
+      scroll-margin-top: 100px;
+    }
+    .schedule-calendar, .schedule-calendar * { box-sizing: border-box; }
+    .schedule-calendar [hidden] { display: none !important; }
+    .schedule-calendar .schedule-cal-heading {
+      display: flex; align-items: baseline; justify-content: space-between;
+      flex-wrap: wrap; gap: .5rem 1rem; margin: 0 0 .65rem;
+    }
+    .schedule-calendar .schedule-cal-heading h3 {
+      margin: 0; padding: 0; color: var(--cal-ink); background: none;
+      border: 0; font-size: clamp(1.25rem, 2vw, 1.55rem); line-height: 1.4;
+      text-align: left; font-weight: 700;
+    }
+    .schedule-calendar .schedule-cal-heading a,
+    .schedule-calendar .schedule-cal-month-nav a {
+      color: var(--cal-blue); font-weight: 700; text-decoration: none;
+    }
+    .schedule-calendar .schedule-cal-intro,
+    .schedule-calendar .schedule-cal-empty,
+    .schedule-calendar .schedule-cal-note {
+      font-size: .9rem; line-height: 1.65; color: var(--cal-muted); margin: .4rem 0 .8rem;
+    }
+    .schedule-calendar .schedule-cal-legend {
+      display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin: .7rem 0 1rem;
+      padding: 0; font-size: .88rem; align-items: center;
+    }
+    .schedule-calendar .schedule-cal-legend > span {
+      display: inline-flex; align-items: center; gap: .4rem; flex-wrap: wrap;
+    }
+    .schedule-calendar .schedule-cal-chip {
+      display: inline-block; font-size: .78rem; line-height: 1.35; font-weight: 700;
+      border-radius: 4px; padding: .23rem .46rem; white-space: nowrap;
+      background: #e8eff7; color: #245781; border: 1px solid #c7d9eb;
+    }
+    .schedule-calendar .schedule-cal-chip--cbt {
+      background: #e6f4ed; color: var(--cal-green); border-color: #badfce;
+    }
+    .schedule-calendar .schedule-cal-chip--mark {
+      background: #f4edf9; color: #654287; border-color: #e0d1ef;
+    }
+    .schedule-calendar .schedule-cal-month-nav {
+      display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 1rem 0 1.2rem;
+    }
+    .schedule-calendar .schedule-cal-month-nav a {
+      display: inline-flex; justify-content: center; align-items: center;
+      min-width: 3.1rem; min-height: 2.35rem; padding: .25rem .6rem;
+      background: #fff; border: 1px solid var(--cal-line); border-radius: 6px;
+      font-size: .9rem; line-height: 1.2;
+    }
+    .schedule-calendar .schedule-cal-month-nav a:hover { background: var(--cal-soft); }
+    .schedule-calendar .schedule-cal-month-nav .schedule-cal-inactive {
+      display: inline-flex; justify-content: center; align-items: center;
+      min-width: 3.1rem; min-height: 2.35rem; padding: .25rem .6rem;
+      background: #f7f8fa; border: 1px solid #e7ebef; border-radius: 6px;
+      font-size: .9rem; color: #677789;
+    }
+    .schedule-calendar .schedule-cal-months {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 410px), 1fr));
+      gap: 1rem; align-items: start;
+    }
+    .schedule-calendar .schedule-cal-month {
+      min-width: 0; margin: 0; padding: 0; border: 1px solid var(--cal-line);
+      border-radius: 10px; background: #fff; overflow: hidden; scroll-margin-top: 110px;
+    }
+    .schedule-calendar .schedule-cal-month-title {
+      display: flex; align-items: baseline; gap: .55rem; margin: 0; padding: .65rem .9rem;
+      background: #edf3f8; border: 0; border-bottom: 1px solid var(--cal-line);
+      color: var(--cal-ink); font-size: 1.35rem; font-weight: 700; line-height: 1.25;
+      text-align: left;
+    }
+    .schedule-calendar .schedule-cal-year { font-size: .84rem; color: var(--cal-muted); font-weight: 500; }
+    .schedule-calendar .schedule-cal-date-group { margin: 0; padding: .8rem .9rem; border-bottom: 1px solid var(--cal-line); }
+    .schedule-calendar .schedule-cal-date-group:last-child { border-bottom: 0; }
+    .schedule-calendar .schedule-cal-date-group--range { background: #f4faf7; }
+    .schedule-calendar .schedule-cal-date-heading {
+      display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem;
+      font-size: 1rem; color: var(--cal-ink); margin: 0 0 .45rem; padding: 0; border: 0;
+      background: none; line-height: 1.5; text-align: left;
+    }
+    .schedule-calendar .schedule-cal-date-group--range .schedule-cal-date-heading { color: var(--cal-green); }
+    .schedule-calendar .schedule-cal-date-heading time { white-space: nowrap; }
+    .schedule-calendar .schedule-cal-continuation { color: var(--cal-green); font-size: .78rem; font-weight: 700; }
+    .schedule-calendar .schedule-cal-events { list-style: none; padding: 0; margin: 0; display: grid; gap: .3rem; }
+    .schedule-calendar .schedule-cal-event {
+      display: flex; align-items: flex-start; gap: .5rem; margin: 0; padding: .33rem 0;
+      border-top: 1px dashed #dbe5e1; line-height: 1.45; font-size: .94rem;
+    }
+    .schedule-calendar .schedule-cal-event:first-child { border-top: 0; }
+    .schedule-calendar .schedule-cal-event a {
+      color: var(--cal-ink); text-decoration: none; flex: 1; min-width: 0;
+      overflow-wrap: anywhere; display: block; font-weight: 700;
+    }
+    .schedule-calendar .schedule-cal-event a:hover,
+    .schedule-calendar .schedule-cal-heading a:hover { text-decoration: underline; }
+    .schedule-calendar .schedule-cal-event a:focus-visible,
+    .schedule-calendar .schedule-cal-heading a:focus-visible,
+    .schedule-calendar .schedule-cal-month-nav a:focus-visible { outline: 2px solid var(--cal-blue); outline-offset: 3px; }
+    .schedule-calendar .schedule-cal-subject {
+      display: block; color: var(--cal-muted); font-size: .86rem; line-height: 1.5; font-weight: 400; margin-top: .15rem;
+    }
+    .schedule-calendar .schedule-cal-event .schedule-cal-chip { flex: 0 0 auto; margin-top: .1rem; }
+    .schedule-calendar .schedule-cal-note { margin-top: 1rem; }
+    .schedule-calendar .schedule-cal-empty { margin: .9rem 0; }
+    .schedule-cal-detail-jump { scroll-margin-top: 100px; }
+    @media (max-width: 600px) {
+      .schedule-calendar .schedule-cal-months { grid-template-columns: minmax(0, 1fr); }
+      .schedule-calendar .schedule-cal-date-group { padding: .7rem .75rem; }
+      .schedule-calendar .schedule-cal-event { font-size: .95rem; gap: .4rem; }
+      .schedule-calendar .schedule-cal-month-nav a,
+      .schedule-calendar .schedule-cal-month-nav .schedule-cal-inactive { min-height: 2.7rem; }
+    }
+  </style>
 </head>
 <body class="page-wrapper exam-learning-page exam-schedule-page" id="top">
   <a class="schedule-skip" href="#schedule-main">本文へ移動</a>
@@ -37,7 +160,7 @@
       <div class="hero">
         <p class="eyebrow">全商検定　SCHEDULE</p>
         <h1 id="page-title">検定試験スケジュール</h1>
-        <p class="lead">令和９年度の検定試験日・CBT試験期間を検定種目別に確認できます。令和８年度の日程も参考掲載しています。</p>
+        <p class="lead">令和９年度の検定試験日・CBT試験期間を年間カレンダー（日付順）と検定種目別に確認できます。令和８年度の日程も参考掲載しています。</p>
       </div>
     </header>
     <main class="exam-main schedule-main" id="schedule-main">
@@ -56,7 +179,26 @@
           </div>
           <a class="schedule-button" href="https://zensho.or.jp/puf/download/dl/R9_schedule.pdf" target="_blank" rel="noopener noreferrer">公式日程PDFを見る <span aria-hidden="true">↗</span></a>
         </div>
-        <nav class="schedule-jump schedule-r9-jump" aria-label="令和９年度の検定別日程">
+        <!-- Date-ordered calendar: automatically generated from the tables below. -->
+        <section id="r9-calendar" class="schedule-calendar" data-schedule-calendar="2027" aria-labelledby="r9-calendar-title">
+          <div class="schedule-cal-heading">
+            <h3 id="r9-calendar-title">年間カレンダー（日付順）</h3>
+            <a href="#r9-by-exam">検定別日程へ ↓</a>
+          </div>
+          <p class="schedule-cal-intro">検定試験を月別・日付順にまとめました。同じ日・期間に実施される検定はまとめて表示しています。</p>
+          <div class="schedule-cal-legend" aria-label="表示の凡例">
+            <span><span class="schedule-cal-chip">施行日</span> 当日実施</span>
+            <span><span class="schedule-cal-chip schedule-cal-chip--cbt">CBT期間</span> 期間内に実施</span>
+            <span><span class="schedule-cal-chip schedule-cal-chip--cbt">CBT・当日のみ</span> 指定日実施</span>
+            
+          </div>
+          <nav class="schedule-cal-month-nav" aria-label="令和９年度の月を選ぶ" hidden></nav>
+          <div class="schedule-cal-months"></div>
+          <noscript><p>カレンダーの表示にはJavaScriptが必要です。<a href="#r9-by-exam">検定別日程</a>をご確認ください。</p></noscript>
+          <p class="schedule-cal-empty" hidden></p>
+          <p class="schedule-cal-note">CBT期間が月をまたぐ場合は、翌月にも「前月から継続」として掲載しています。検定名を選ぶと該当の検定別日程へ移動します。令和９年度は事業計画（途中経過）に基づく予定です。</p>
+        </section>
+        <nav id="r9-by-exam" class="schedule-jump schedule-r9-jump schedule-cal-detail-jump" aria-label="令和９年度の検定別日程">
           <a href="#r9-calculation">ビジネス計算</a>
           <a href="#r9-bookkeeping">簿記</a>
           <a href="#r9-documents">ビジネス文書</a>
@@ -363,7 +505,26 @@
       <section id="r8" class="schedule-year" aria-labelledby="r8-title">
         <div class="schedule-section-heading"><h2 id="r8-title">令和８年度（参考）</h2><span>2026年4月 ～ 2027年3月</span></div>
         <p class="schedule-reference-note">以下は令和８年度の公式Web掲載日程です。令和９年度の日程ではありません。</p>
-        <nav class="schedule-jump" aria-label="令和８年度の検定別日程">
+        <!-- Date-ordered calendar: automatically generated from the tables below. -->
+        <section id="r8-calendar" class="schedule-calendar" data-schedule-calendar="2026" aria-labelledby="r8-calendar-title">
+          <div class="schedule-cal-heading">
+            <h3 id="r8-calendar-title">年間カレンダー（日付順）</h3>
+            <a href="#r8-by-exam">検定別日程へ ↓</a>
+          </div>
+          <p class="schedule-cal-intro">検定試験を月別・日付順にまとめました。同じ日・期間に実施される検定はまとめて表示しています。</p>
+          <div class="schedule-cal-legend" aria-label="表示の凡例">
+            <span><span class="schedule-cal-chip">PBT</span> 当日実施</span>
+            <span><span class="schedule-cal-chip schedule-cal-chip--cbt">CBT期間</span> 期間内に実施</span>
+            <span><span class="schedule-cal-chip schedule-cal-chip--cbt">CBT・当日のみ</span> 指定日実施</span>
+            <span><span class="schedule-cal-chip schedule-cal-chip--mark">マークシート</span> 選択式解答用紙</span>
+          </div>
+          <nav class="schedule-cal-month-nav" aria-label="令和８年度の月を選ぶ" hidden></nav>
+          <div class="schedule-cal-months"></div>
+          <noscript><p>カレンダーの表示にはJavaScriptが必要です。<a href="#r8-by-exam">検定別日程</a>をご確認ください。</p></noscript>
+          <p class="schedule-cal-empty" hidden></p>
+          <p class="schedule-cal-note">CBT期間が月をまたぐ場合は、翌月にも「前月から継続」として掲載しています。検定名を選ぶと該当の検定別日程へ移動します。申込期間は下の検定別日程で確認できます。</p>
+        </section>
+        <nav id="r8-by-exam" class="schedule-jump schedule-cal-detail-jump" aria-label="令和８年度の検定別日程">
           <a href="#r8-calculation">ビジネス計算</a>
           <a href="#r8-bookkeeping">簿記</a>
           <a href="#r8-documents">ビジネス文書</a>
@@ -683,6 +844,136 @@
         menu.setAttribute('aria-label', expanded ? 'メニューを閉じる' : 'メニューを開く');
       });
     });
+  </script>
+  <script>
+    // Build the date-ordered calendar from the original exam tables.
+    // Update the exam-specific table rows only; the calendar follows automatically.
+    (() => {
+      const weekdays = ['日', '月', '火', '水', '木', '金', '土'];
+      const pad = n => String(n).padStart(2, '0');
+      const iso = (y, m, d) => `${y}-${pad(m)}-${pad(d)}`;
+      const shortDate = date => {
+        const [y, m, d] = date.split('-').map(Number);
+        return `${m}月${d}日（${weekdays[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]}）`;
+      };
+      const create = (tag, className, text) => {
+        const element = document.createElement(tag);
+        if (className) element.className = className;
+        if (text !== undefined) element.textContent = text;
+        return element;
+      };
+      const time = date => {
+        const element = create('time', '', shortDate(date));
+        element.dateTime = date;
+        return element;
+      };
+      const chip = (text, mode) => create('span', 'schedule-cal-chip' +
+        (mode === 'CBT' ? ' schedule-cal-chip--cbt' : mode === 'マークシート' ? ' schedule-cal-chip--mark' : ''), text);
+      const build = calendar => {
+        const fiscal = Number(calendar.dataset.scheduleCalendar);
+        const year = calendar.closest('.schedule-year');
+        const nav = calendar.querySelector('.schedule-cal-month-nav');
+        const months = calendar.querySelector('.schedule-cal-months');
+        const empty = calendar.querySelector('.schedule-cal-empty');
+        const records = [];
+        year.querySelectorAll('.schedule-group').forEach(group => {
+          const fullName = group.querySelector('h3').textContent.trim();
+          group.querySelectorAll('tbody tr').forEach((row, index) => {
+            const dates = [...row.querySelectorAll('.schedule-exam-date time')].map(t => t.dateTime);
+            if (!dates.length || !dates.every(d => /^\d{4}-\d{2}-\d{2}$/.test(d))) return;
+            const round = row.cells[0].textContent.trim();
+            let subject = row.cells[1].textContent.trim();
+            const mode = row.querySelector('.schedule-mode').textContent.trim();
+            let name = fullName.replace(/検定試験$/, '');
+            // The R9 accounting table lists each of the three exams separately.
+            if (group.id.endsWith('-accounting') && /検定試験$/.test(subject)) {
+              name = subject.replace(/検定試験$/, '');
+              subject = '';
+            }
+            if (['—', '／', '/', '-'].includes(subject)) subject = '';
+            const period = [...row.querySelectorAll('.schedule-period-label')]
+              .map(el => el.textContent.trim()).find(t => /^第[0-9０-９]+期$/.test(t)) || '';
+            records.push({ start: dates[0], end: dates[dates.length - 1], round, name,
+              subject, mode, period, groupId: group.id, rowId: `${group.id}-${index + 1}` });
+          });
+        });
+        records.sort((a, b) => a.start.localeCompare(b.start) || a.end.localeCompare(b.end));
+        // Group records sharing an identical date or period, without mixing years.
+        const dateGroups = new Map();
+        records.forEach(record => {
+          const key = record.start + '/' + record.end;
+          if (!dateGroups.has(key)) dateGroups.set(key, {start: record.start, end: record.end, items: []});
+          dateGroups.get(key).items.push(record);
+        });
+        const groups = [...dateGroups.values()];
+        const noDates = [];
+        for (let i = 0; i < 12; i++) {
+          const month = ((i + 3) % 12) + 1;
+          const y = fiscal + (month < 4 ? 1 : 0);
+          const monthStart = iso(y, month, 1);
+          const monthEnd = iso(y, month, new Date(Date.UTC(y, month, 0)).getUTCDate());
+          const active = groups.filter(g => g.start <= monthEnd && g.end >= monthStart);
+          const monthId = `${year.id}-cal-${y}-${pad(month)}`;
+          if (!active.length) {
+            const inactive = create('span', 'schedule-cal-inactive', `${month}月`);
+            inactive.title = '日程の掲載なし';
+            inactive.setAttribute('aria-label', `${month}月：日程の掲載なし`);
+            nav.append(inactive);
+            noDates.push(`${month}月`);
+            continue;
+          }
+          const jump = create('a', '', `${month}月`);
+          jump.href = `#${monthId}`;
+          jump.setAttribute('aria-label', `${y}年${month}月の日程`);
+          nav.append(jump);
+          const section = create('section', 'schedule-cal-month');
+          section.id = monthId;
+          section.setAttribute('aria-labelledby', monthId + '-title');
+          const heading = create('h4', 'schedule-cal-month-title');
+          heading.id = monthId + '-title';
+          heading.append(create('span', 'schedule-cal-year', `${y}年`), create('span', '', `${month}月`));
+          section.append(heading);
+          active.forEach(group => {
+            const isRange = group.start !== group.end;
+            const isContinuation = group.start < monthStart;
+            const item = create('div', 'schedule-cal-date-group' + (isRange ? ' schedule-cal-date-group--range' : ''));
+            const dateTitle = create('h5', 'schedule-cal-date-heading');
+            if (isRange) {
+              const period = group.items.find(r => r.period)?.period || '';
+              dateTitle.append(chip((period ? period + ' ' : '') + 'CBT期間', 'CBT'));
+              if (isContinuation) dateTitle.append(create('span', 'schedule-cal-continuation', '前月から継続'));
+              const dateRange = create('span', 'schedule-cal-range');
+              dateRange.append(time(group.start), document.createTextNode(' ～ '), time(group.end));
+              dateTitle.append(dateRange);
+            } else {
+              dateTitle.append(time(group.start));
+            }
+            item.append(dateTitle);
+            const events = create('ul', 'schedule-cal-events');
+            group.items.forEach(record => {
+              const li = create('li', 'schedule-cal-event');
+              li.dataset.sourceRow = record.rowId;
+              const link = create('a', '');
+              link.href = '#' + record.groupId;
+              link.append(create('span', '', `${record.round} ${record.name}`));
+              if (record.subject) link.append(create('span', 'schedule-cal-subject', record.subject));
+              li.append(link);
+              if (!isRange) li.append(chip(record.mode === 'CBT' ? 'CBT・当日のみ' : record.mode, record.mode));
+              events.append(li);
+            });
+            item.append(events);
+            section.append(item);
+          });
+          months.append(section);
+        }
+        nav.hidden = false;
+        if (noDates.length) {
+          empty.textContent = '日程の掲載がない月：' + noDates.join('・');
+          empty.hidden = false;
+        }
+      };
+      document.querySelectorAll('[data-schedule-calendar]').forEach(build);
+    })();
   </script>
 </body>
 </html>

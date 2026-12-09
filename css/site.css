@@ -1636,13 +1636,23 @@ html {
   background: #fff;
 }
 
+.calc-table {
+  height: auto;
+}
+
 .exam-main .summary-table th,
-.exam-main .summary-table td,
-.exam-main .calc-table th,
-.exam-main .calc-table td {
+.exam-main .summary-table td {
   padding: 10px 12px;
   border: 1px solid var(--exam-line);
   vertical-align: middle;
+}
+
+.calc-table th,
+.calc-table td {  
+  padding: 0px 12px;
+  border: 1px solid var(--exam-line);
+  vertical-align: middle;
+  text-align:  center;
 }
 
 .exam-main .summary-table th,
@@ -1651,7 +1661,6 @@ html {
 }
 
 .exam-main .summary-table td:first-child {
-  width: 68px;
   text-align: center;
   font-weight: 700;
 }
@@ -2566,4 +2575,59 @@ table.ledger .ledger-total td:nth-child(3n) {
   .res-sp{
     display: none;
   }
+}
+
+/* 情報処理検定・新制度サンプル問題解説ページ */
+/* exam-sample-page を指定したページに限って適用する。 */
+
+/* 小問の余白・ページ内リンクの停止位置 */
+.exam-sample-page .sample-subquestion {
+  margin-block: 1.2rem;
+  scroll-margin-top: 8rem;
+}
+
+.exam-sample-page .sample-subquestion .content-title-orange {
+  font-size: inherit;
+  font-weight: bold;
+}
+
+/* 正答の配置は既存の共通スタイルを維持し、長い正答のみ折り返す。 */
+.exam-sample-page .question-section .answer-red-bold-underline {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+/* 長い設問名に対応した設問一覧 */
+.exam-sample-page .exam-main .question-nav.bookkeeping-question-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+
+.exam-sample-page .exam-main .question-nav.bookkeeping-question-nav a {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  padding: .5em .8em;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* プログラム・関数式などのはみ出し防止 */
+.exam-sample-page .exam-main pre,
+.exam-sample-page .exam-main .explanation-box-green {
+  max-width: 100%;
+}
+
+.exam-sample-page .exam-main pre {
+  overflow-x: auto;
+}
+
+.exam-sample-page .exam-main code {
+  overflow-wrap: anywhere;
+}
+
+/* 表の最小幅・横スクロールは既存の table-scroll 等の指定を維持する。 */
+.exam-sample-page .exam-main table {
+  max-width: 100%;
 }

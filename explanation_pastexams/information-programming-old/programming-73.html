@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta
+    content="令和7年度 第73回（2025年9月28日実施）全商 情報処理検定試験 1級 プログラミング。問題PDF末尾の審査基準を参照し、用語（POP・情報落ち・システムログ・可用性・カプセル化・フールプルーフ）、計算（2進小数の加算・転送時間）、VBAプログラム（挿入法・再帰による二分探索）、流れ図（就職イベント参加者集計、陸上部の記録一覧、食器販売店の売上分析）の全35問について、正答の根拠と誤答の理由を説明する学習用解説。"
+    name="description" />
+  <title>第73回 情報処理検定試験 1級 プログラミング 解説</title>
+  <link href="../../css/site.css" rel="stylesheet" />
+  <link href="../../css/header.css" rel="stylesheet" />
+</head>
+
+<body class="page-wrapper exam-learning-page" id="top" data-video-id="xxx"
+  data-video-title="第73回 情報処理検定 １級プログラミング 動画解説">
+  <script src="../../js/main.js"></script>
+  <header class="header">
+    <a class="logo" href="../../index.html">
+      <img alt="ロゴ" class="header__logo--img" src="../../img/ZenSho-PAST.png" />
+    </a>
+    <nav class="header__nav" id="header__nav">
+      <ul>
+        <li>
+          <a href="../index.html">
+            <span class="nav__en">全商検定</span>
+            <span class="nav__jp">過去問解説</span>
+          </a>
+        </li>
+        <li>
+          <a href="">
+            <span class="nav__en">GUIDELINES</span>
+            <span class="nav__jp">各検定の指針</span>
+          </a>
+        </li>
+        <li>
+          <a href="">
+            <span class="nav__en">INFORMATION</span>
+            <span class="nav__jp">進路情報</span>
+          </a>
+        </li>
+        <li>
+          <a href="">
+            <span class="nav__en">COLUMN</span>
+            <span class="nav__jp">コラム・その他</span>
+          </a>
+        </li>
+        <li>
+          <a href="">
+            <span class="nav__en">全商主催</span>
+            <span class="nav__jp">各競技大会について</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <header class="header__res">
+    <a class="logo" href="../../index.html">
+      <img alt="ロゴ" class="header__logo--img" height="auto" src="../../img/ZenSho-PAST.png" width="auto" />
+    </a>
+    <nav class="header__nav">
+      <ul class="heder__nav--list">
+        <li>
+          <a href="../index.html">
+            <span class="nav__en">全商検定</span>
+            <span class="nav__jp">過去問解説</span>
+          </a>
+        </li>
+        <li>
+          <a href="works.html">
+            <span class="nav__en">GUIDELINES</span>
+            <span class="nav__jp">各検定の指針</span>
+          </a>
+        </li>
+        <li>
+          <a href="about.html">
+            <span class="nav__en">INFORMATION</span>
+            <span class="nav__jp">進路情報</span>
+          </a>
+        </li>
+        <li>
+          <a href="company.html">
+            <span class="nav__en">COLUMN</span>
+            <span class="nav__jp">コラム・その他</span>
+          </a>
+        </li>
+        <li>
+          <a href="contact.html">
+            <span class="nav__en">全商主催</span>
+            <span class="nav__jp">各競技大会について</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <div class="burger">
+      <div class="line1"></div>
+      <div class="line2"></div>
+      <div class="line3"></div>
+    </div>
+  </header>
+  <div id="root">
+    <div class="app-container">
+      <div class="content-wrapper">
+        <header aria-labelledby="page-title" class="exam-hero main-header">
+          <div class="hero header-content">
+            <p class="eyebrow">全商検定 過去問解説</p>
+            <h1 class="header-title" id="page-title">第73回 情報処理検定試験<br />1級 プログラミング 解説</h1>
+            <p class="lead">令和7年度
+              第73回（2025年9月28日実施）。【1】〜【3】用語・計算（各2点）、【4】〜【6】プログラム・流れ図（各3点）、【7】流れ図（各5点）の合計100点について、正答の根拠と他の選択肢が不適切な理由を説明します。
+            </p>
+          </div>
+        </header>
+        <section class="page exam-learning-layout">
+          <main class="exam-main main-content">
+            <section aria-labelledby="usage-title" class="instruction-section reveal">
+              <h2 id="usage-title">解答するときの注意</h2>
+              <p>記号で答える問題のほか、【3】5は数値を答えます。【7】⑶⑷の複数解答問題は、問ごとにすべて正答して得点になります。</p>
+              <p>流れ図は本ページでは擬似コード（字下げでループの範囲を表現）に書き直して収録しています。実際の図はPDFで確認してください。</p>
+            </section>
+            <section aria-labelledby="legend-title" class="legend-section reveal">
+              <h2 id="legend-title">解説の凡例</h2>
+              <p class="legend-intro">すべての問題で、次の表示を共通して使用します。</p>
+              <div class="legend-grid">
+                <div class="legend-card">
+                  <strong>問題文</strong>
+                  <p>各設問の問題文、プログラム、流れ図（擬似コード）、解答群を示します。</p>
+                </div>
+                <div class="legend-card">
+                  <strong>一般的な解法</strong>
+                  <p>同じ分野の問題に共通して使える判断基準です。</p>
+                </div>
+                <div class="legend-card">
+                  <strong>判断・トレース</strong>
+                  <p>設問ごとに、正答の根拠、処理の追跡、他の選択肢が不適切な理由を示します。</p>
+                </div>
+                <div class="legend-card">
+                  <strong>注意点</strong>
+                  <p>添字の範囲や比較の向きなど失点しやすい箇所です。</p>
+                </div>
+                <div class="legend-card">
+                  <strong>正答</strong>
+                  <p>問題PDF末尾の審査基準に基づく最終的な解答です。</p>
+                </div>
+              </div>
+            </section>
+            <div class="source-box">
+              <p><strong>出典：</strong>公益財団法人 全国商業高等学校協会主催 令和７年度 第73回 情報処理検定試験 プログラミング 第１級（審査基準は問題PDF末尾に収録）</p>
+              <a href="https://zensho.or.jp/puf/download/exam/pastexam/2025/info_73_1_pro.pdf" target="_blank"
+                rel="noopener noreferrer" class="text-link">問題・審査基準PDF　　　</a>
+              <p class="source-note">本記事は全商協会による公式解説ではありません。</p>
+            </div>
+            <h2 id="question-list">設問一覧</h2>
+            <nav aria-label="設問へのリンク" class="question-nav">
+              <a href="#q1">1</a>
+              <a href="#q2">2</a>
+              <a href="#q3">3</a>
+              <a href="#q4-1">4-1</a>
+              <a href="#q4-2">4-2</a>
+              <a href="#q5">5</a>
+              <a href="#q6">6</a>
+              <a href="#q7">7</a>
+            </nav>
+            <h2 id="answers">正答一覧</h2>
+            <div aria-label="表（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0">
+              <table class="summary-table">
+                <thead>
+                  <tr>
+                    <th>番号</th>
+                    <th>主な論点</th>
+                    <th>正答</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>【１】</td>
+                    <td>用語選択</td>
+                    <td>１ カ　２ コ　３ イ　４ シ　５ キ</td>
+                  </tr>
+                  <tr>
+                    <td>【２】</td>
+                    <td>用語と説明文</td>
+                    <td>１ ウ　２ ク　３ ア　４ カ　５ ケ</td>
+                  </tr>
+                  <tr>
+                    <td>【３】</td>
+                    <td>用語・計算</td>
+                    <td>１ イ　２ ウ　３ ウ　４ ア　５ 4秒</td>
+                  </tr>
+                  <tr>
+                    <td>【４】</td>
+                    <td>VBAプログラム</td>
+                    <td>⑴ オ　⑵ イ　⑶ エ　⑷ エ　⑸ ア</td>
+                  </tr>
+                  <tr>
+                    <td>【５】</td>
+                    <td>流れ図（参加者数一覧表）</td>
+                    <td>⑴ ケ　⑵ ア　⑶ オ　⑷ ク　⑸ ウ</td>
+                  </tr>
+                  <tr>
+                    <td>【６】</td>
+                    <td>流れ図（成績一覧表）</td>
+                    <td>⑴ エ　⑵ キ　⑶ カ　⑷ イ　⑸ コ</td>
+                  </tr>
+                  <tr>
+                    <td>【７】</td>
+                    <td>流れ図（売上分析）</td>
+                    <td>⑴ タ　⑵ シ　⑶ ❶ス ❷キ　⑷ ❶ケ ❷ア　⑸ カ</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h2 id="explanations">設問別解説</h2>
+
+            <section class="problem question-section reveal" id="q1">
+              <div class="problem-head">
+                <span class="number">1</span>
+                <h3>【１】用語選択</h3>
+              </div>
+
+              <!-- BEGIN OFFICIAL QUESTION 1 -->
+              <section aria-labelledby="q1-official-question-title"
+                class="official-question official-question--placeholder">
+                <div class="official-question__header">
+                  <h4 id="q1-official-question-title">問題文</h4>
+                </div>
+                <blockquote class="official-question__body">
+                  <!-- 第1問の問題文欄 -->
+                  <div aria-hidden="true" class="official-question__space">
+                    <p>次の説明文に最も適した答えを解答群から選び，記号で答えなさい。</p>
+                    <p>
+                      １．電子メールの受信に用いられるプロトコル。受信したメールはクライアント側の端末にダウンロードされる。<br>
+                      ２．絶対値の差が極端に大きい二つの値を加減算した際，絶対値の小さい値が計算結果に反映されないことによって生じる誤差。<br>
+                      ３．コンピュータの起動や終了，ハードウェアの障害など，コンピュータ内で行った動作や起きた現象を時系列で記録したもの。<br>
+                      ４．コンピュータシステムを評価する指標の一つで，システムが継続して稼働し，安定して処理を実行できることを表したもの。<br>
+                      ５．オブジェクト指向型言語の特性の一つで，データとメソッドを一つのモジュールにまとめ，外部からオブジェクトへの直接的なアクセスを制限すること。
+                    </p>
+                    <p>
+                      <b>解答群</b><br>　ア．HTTP<br>　イ．システムログ<br>　ウ．桁落ち<br>　エ．完全性<br>　オ．SMTP<br>　カ．POP<br>　キ．カプセル化<br>　ク．アクセスログ<br>　ケ．インスタンス<br>　コ．情報落ち<br>　サ．丸め誤差<br>　シ．可用性
+                    </p>
+                  </div>
+                </blockquote>
+              </section>
+              <!-- END OFFICIAL QUESTION 1 -->
+              <section aria-label="問題1の一般的な解法" class="general-method">
+                <h4>一般的な解法</h4>
+                <p class="method-title">用語問題の判断基準</p>
+                <ol>
+                  <li>各説明文がどの分野の話なのかを確認。</li>
+                  <li>その分野に関する用語を解答群から確認し、複数ある場合には違いに着目する。</li>
+                  <li>その違いに着目して説明文を再度読み、正解を導く。</li>
+                </ol>
+              </section>
+              <div aria-label="設問別の判断">
+                <section class="subsection">
+                  <div class="question-header">　１　</div>
+                  <p class="explanation-text">
+                    解答群のうち、通信や電子メールで上げられる用語は HTTP、SMTP、POP の３つ。<br>
+                    <b>HTTP</b>（Hyper Text Transfer Protocol）は、主にwebページの配受信で使用される通信規約。<br>
+                    <b>SMTP</b>（Simple Mail Transfer Protocol）は、主にメールの<b>送信</b>で使用される通信規約。<br>
+                    <b>POP</b>（Post Office Protocol）は、主にメールの<b>受信</b>に使われる通信規約。<br>
+                    問題文では「電子メールの受信」に用いられるプロトコルと示しているので、正答はカ．POP
+                  </p>
+                  <div class="answer-red-bold-underline">A.　カ．POP</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　２　</div>
+                  <p class="explanation-text">
+                    解答群のうち、誤差に関する用語は 桁落ち、情報落ち、丸め誤差 の３つ。<br>
+                    <b>情報落ち</b>は、絶対値の差が極端に大きい２つの値の加減算による誤差のこと。12345 +
+                    0.0000005を計算した際に、0.0000005の情報がデータ容量の関係から抜け落ち、12345として出力されるような誤差のこと。<br>
+                    <b>桁落ち</b>は絶対値の差がほぼない値の加減算により有効数字の桁数が減ることにより発生する誤差。1.23456 - 1.23455 = 0.00001
+                    のような計算。実際には計算対象の値は丸められていたとしても、計算結果にはその結果より下の位の数字は ０ として埋められてしまうため、丸められる前の計算結果について正確に出すことができない。<br>
+                    <b>丸め誤差</b>は四捨五入により生じる誤差のこと。<br>
+                    問題文では「絶対値の差が極端に大きい」とあるので、正答はコ．情報落ち
+                  </p>
+                  <div class="answer-red-bold-underline">A.　コ．情報落ち</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　３　</div>
+                  <p class="explanation-text">
+                    解答群のうち、「記録したもの」→ログに絡むものは システムログ、アクセスログ の２つ。
+                    <b>システムログ</b>は、自社管轄のコンピュータ自体の動き（起動・終了・障害など）を時系列で記録したもの。<br>
+                    <b>アクセスログ</b>は、自社管轄のネットワークに、誰がいつどこでどのようにアクセスがあったかを記録したもの。<br>
+                    問題文では「コンピュータ内で起こった動作など」とあるので、正解はイ．システムログ。
+                  </p>
+                  <div class="answer-red-bold-underline">A.　イ．システムログ</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　４　</div>
+                  <p class="explanation-text">
+                    解答群のうち、システム評価指標（所謂RASIS）に含まれるのは 完全性、可用性 の２つ。<br>
+                    <b>完全性</b>は、データが欠けや漏れなくそろっているかどうかを示す指標。<br>
+                    <b>可用性</b>は、システムを障害なくいつでも使用できるかどうかを示す指標。稼働率を用いて判断される。<br>
+                    問題文では「継続して稼働し、安定して処理」→いつでも使用できることを言っているので、正解はシ．可用性。
+                  </p>
+                  <div class="answer-red-bold-underline">A.　シ．可用性
+                  </div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　５　</div>
+                  <p class="explanation-text">
+                    解答群のうち、オブジェクト指向言語に関する用語は カプセル化、インスタンス の２つ。<br>
+                    <b>カプセル化</b>はデータとメソッドを一つのモジュールにまとめること。<br>
+                    <b>インスタンス</b>は「クラス」から生成された「実体」を指す。<br>
+                    問題文に合致するのはキ．カプセル化
+                  </p>
+                  <div class="answer-red-bold-underline">A.　キ．カプセル化</div>
+                </section>
+              </div>
+              <aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong>
+                <p>２は３種類の誤差の区別が定番です。「絶対値の差が極端に大きい」＝情報落ち、「近い値の減算」＝桁落ち、「四捨五入」＝丸め誤差、と覚えましょう。</p>
+              </aside>
+              <div class="answer">答え　１ カ　２ コ　３ イ　４ シ　５ キ</div>
+            </section>
+
+            <section class="problem question-section reveal" id="q2">
+              <div class="problem-head">
+                <span class="number">2</span>
+                <h3>【２】用語と説明文の対応</h3>
+              </div>
+
+              <!-- BEGIN OFFICIAL QUESTION 2 -->
+              <section aria-labelledby="q2-official-question-title"
+                class="official-question official-question--placeholder">
+                <div class="official-question__header">
+                  <h4 id="q2-official-question-title">問題文</h4>
+                </div>
+                <blockquote class="official-question__body">
+                  <!-- 第2問の問題文欄 -->
+                  <div aria-hidden="true" class="official-question__space">
+                    <p>次のＡ群の語句に最も関係の深い説明文をＢ群から選び，記号で答えなさい。</p>
+                    <p>＜Ａ群＞<br>　１．ブロードキャストアドレス<br>　２．性能テスト<br>　３．フールプルーフ<br>　４．要件定義<br>　５．リスクマネジメント</p>
+                    <p>
+                      ＜Ｂ群＞<br>ア．誤操作は起こるものという前提に立ち，人がミスなどをしても重大な事故につながらないようにシステムを設計するという考え方。<br>イ．システム障害や不正アクセスなど，重大な問題につながる出来事や危機のこと。サービスの中断や停止につながるため，迅速な対応が求められる。<br>ウ．同じネットワーク内のすべての機器にデータを一斉送信する際に使用されるアドレス。IPv4においては，ホスト部がすべて１で表現される。<br>エ．システムテストにおいて，操作画面やデータの入出力形式などがユーザの要望に沿って実現されているかを評価するテスト。<br>オ．システムが障害などを起こさないように，高品質な部品を採用したり，定期的なメンテナンスを行ったりすることで，システムの信頼性を高めようとする考え方。<br>カ．システム開発工程において，ユーザの要求をヒアリングしたり，ニーズを掘り起こしたりして，システムが満たすべき機能や性能などを明確にする工程。<br>キ．ネットワークを識別する際に使用されるアドレス。IPv4においては，ホスト部がすべて0で表現される。<br>ク．システムテストにおいて，処理速度や応答時間などが目標値と比較して必要十分なものであるかを評価するテスト。<br>ケ．企業などの活動において，起こりうる危機やその影響を認識し対応する一連のプロセス。損失を最小限にとどめ，企業価値を高めることを目的として行われる。<br>コ．システム開発工程において，システムを利用する際の操作方法や画面レイアウトなどを設計する工程。
+                    </p>
+                  </div>
+                </blockquote>
+              </section>
+              <!-- END OFFICIAL QUESTION 2 -->
+              <section aria-label="問題2の一般的な解法" class="general-method">
+                <h4>一般的な解法</h4>
+                <p class="method-title">対になる用語の区別</p>
+                <ol>
+                  <li>＜Ｂ群＞にある説明文すべてについて、何の用語の説明なのかを考える。</li>
+                  <li>合致するものがあるか＜Ａ群＞から探し、解答する。</li>
+                </ol>
+              </section>
+              <div aria-label="設問別の判断">
+                <section class="subsection">
+                  <div class="question-header">　Ｂ群の説明の確認　</div>
+                  <p class="explanation-text">
+                    ア．<br>
+                    　つまるところ、ミスをするような人（fool；フール）でも守る（ploof；プルーフ）という設計思想で、「<b>フールプルーフ</b>」の説明。両手でボタンを押さないと作動しない裁断機などが例。<br><br>
+                    イ．<br>
+                    　社会生活上において発生する、重大な問題につながるような出来事のことを「<b>インシデント</b>」という。<br><br>
+                    ウ．<br>
+                    　ホストアドレス部のビットがすべて１で、全機器に一斉送信するのに使用されるアドレスは「<b>ブロードキャストアドレス</b>」という。<br><br>
+                    エ．<br>
+                    　システムテストのうち、プログラムの中身が求められる条件通りに「そろっているか」を確認するものは「<b>機能テスト</b>」という。<br><br>
+                    オ．<br>
+                    　障害（fault；フォールト）を発生させないように回避（avoidance；アボイダンス）できるように策を尽くす設計思想を「<b>フォールトアボイダンス</b>」という。<br><br>
+                    カ．<br>
+                    　システムが満たすべき機能・性能（＝要件）を明確（＝定義）する工程を「<b>要件定義</b>」という。<br><br>
+                    キ．<br>
+                    　ネットワークを識別するために、IPv4においてはホストアドレス部をすべて０にした「<b>ネットワークアドレス</b>」が用いられる。<br><br>
+                    ク．<br>
+                    　システムテストのうち、処理速度など、プログラムの中身が求められた条件で「働くか」をテストするのは「<b>性能テスト</b>」という。<br><br>
+                    ケ．<br>
+                    　起こりうる危機（リスク）を認識して対応・管理（マネジメント）する一連のプロセスを、「<b>リスク・マネジメント</b>」という。<br><br>
+                    コ．<br>
+                    　操作・外面レイアウトなど、内部にあって見えないプログラムではなく、我々ユーザが目にできる「外部」の部分の設計を行うのを「<b>外部設計</b>」という。
+                    </p>
+                </section>
+              </div>
+              <aside aria-label="失点しやすいポイント" class="exam-tip"><strong>注意するポイント</strong>
+                <p>Ｂ群は対になる説明文がペアで用意されています（ウ／キ、ク／エ、ア／オ、カ／コ、ケ／イ）。同じ分野の単語について、どのような違いがあるかを確認しておきましょう。</p>
+              </aside>
+              <div class="answer">答え　１ ウ　２ ク　３ ア　４ カ　５ ケ</div>
+            </section>
+
+            <section class="problem question-section reveal" id="q3">
+              <div class="problem-head">
+                <span class="number">3</span>
+                <h3>【3】用語選択と計算</h3>
+              </div>
+
+              <!-- BEGIN OFFICIAL QUESTION 3 -->
+              <section aria-labelledby="q3-official-question-title"
+                class="official-question official-question--placeholder">
+                <div class="official-question__header">
+                  <h4 id="q3-official-question-title">問題文</h4>
+                </div>
+                <blockquote class="official-question__body">
+                  <!-- 第3問の問題文欄 -->
+                  <div aria-hidden="true" class="official-question__space">
+                    <p>次の説明文に最も適した答えをア，イ，ウの中から選び，記号で答えなさい。なお，５．については数値を答えなさい。</p>
+                  </div>
+                </blockquote>
+              </section>
+              <!-- END OFFICIAL QUESTION 3 -->
+              <section aria-label="問題3の一般的な解法" class="general-method">
+                <h4>一般的な解法</h4>
+                <p class="method-title"></p>
+                <ol>
+                  <li>２進小数の基数変換：<br>一の位から重みが2^0(=1)、2^1(=2)、2^2(=4)となるように、小数も小数第１位から重みが2^-1(=1/2)、2^-2(=1/4)となっていく。<br>小数第1位＝0.5、第2位＝0.25、第3位＝0.125</li>
+                  <li>転送時間＝データ量（bit）÷（回線速度 × 伝送効率）。バイトをビットに直す（×8）。</li>
+                </ol>
+              </section>
+              <div aria-label="設問別の判断">
+                <section class="subsection">
+                  <div class="question-header">　１　</div>
+                  <blockquote class="official-question__body">
+                    <div aria-hidden="true" class="official-question__space">
+                      <p>１．2進数の 1.101 と2進数の 1.111 を加算した結果を10進数で表したもの。<br>
+                        　ア．3.1　イ．3.5　ウ．11.1
+                      </p>
+                    </div>
+                  </blockquote>
+                  <p class="explanation-text">２進数であらわされた小数を、10進数に直していく。</p>
+                  <div class="formula">
+                    <p class="formula-title">１．２進小数の加算</p>
+                    <p>1.101<sub>(2)</sub> ＝ 1 ＋ 0.5 ＋ 0.125 ＝ 1.625　　1.111<sub>(2)</sub> ＝ 1 ＋ 0.5 ＋ 0.25 ＋ 0.125 ＝ 1.875
+                    </p>
+                    <p>1.625 ＋ 1.875 ＝ <strong>3.5</strong>（２進法では 1.101 ＋ 1.111 ＝ 11.100　→　2 ＋ 1 ＋ 0.5）</p>
+                  </div>
+                  <div class="answer-red-bold-underline">A.　イ．3.5</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　２　</div>
+                  <blockquote class="official-question__body">
+                    <div aria-hidden="true" class="official-question__space">
+                      <p>２．暗号化方式の一つであり，暗号化と復号に同じ鍵を使う方式。通信する相手と同じ数だけ鍵が必要になる。<br>
+                        　ア．SSL　イ．公開鍵暗号方式　ウ．共通鍵暗号方式
+                      </p>
+                    </div>
+                  </blockquote>
+                  <p class="explanation-text">暗号化と復号に同じ鍵を使うのは共通鍵暗号方式。ｎ人が参加するネットワークの中で使われる鍵は、ｎ人が自分を除くn-1人との鍵をそれぞれ別個で持つ必要があるため、（重複するものを除いて）合計 n(n-1)/2 個必要となる。<br>公開鍵方式は暗号化と復号に異なる鍵を使うが、特定の１人に対する鍵はネットワーク内で共通なため、合計 2n 個で済む。 <br>SSL（Secure Socket Layer）はセキュアな通信を実現するための方式。（現在はTLSに代わられている）</p>
+                  <div class="answer-red-bold-underline">A.　ウ．共通鍵暗号方式</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　３　</div>
+                  <blockquote class="official-question__body">
+                    <div aria-hidden="true" class="official-question__space">
+                      <p>３．プログラムをメモリ内のどの位置に配置しても実行できる性質。<br>
+                        　ア．リカーシブ　イ．リエントラント　ウ．リロケータブル
+                      </p>
+                    </div>
+                  </blockquote>
+                  <p class="explanation-text">
+                    プログラム呼び出しの４つの特性
+                    <br>１．<b>リカーシブ（再帰可能）</b><br>プログラムを実行中にそのプログラム自身を再度呼び出しても正しく実行できる性質。<br>
+                    <br>２．<b>リロケータブル（再配置可能）</b><br>プログラムのどの位置に配置しても正しく実行できる性質。<br>
+                    <br>３．<b>リエントラント（再入可能）</b><br>様々なプログラムから同時に呼び出されてもそれぞれ正しく実行できる性質。<br>
+                    <br>４．<b>リユーザブル（再使用可能）</b><br>一度使ったプログラムを再度呼び出しても、最初に実行した際の値が残らないなど新しく正しく実行できる性質。
+                  </p>
+                  <div class="answer-red-bold-underline">A．ウ．リロケータブル</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　４　</div>
+                  <blockquote class="official-question__body">
+                    <div aria-hidden="true" class="official-question__space">
+                      <p>４．Webサイトの閲覧履歴やログイン情報など，一時的にクライアント側の端末にテキスト形式で保存されるファイル。<br>
+                        　ア．Cookie　イ．MIME　ウ．VoIP
+                      </p>
+                    </div>
+                  </blockquote>
+                  <p class="explanation-text"><b>Cookie</b>とは、<u>ユーザの端末に保存される</u>閲覧履歴・ログイン情報のファイルのこと。<br><b>MIME</b>（Multipurpose Internet Mail
+                    Extensions）は電子メールで様々なファイルを扱えるようにするための規格。<br><b>VoIP</b>はインターネット回線で音声通話ができるための規格。</p>
+                </section>
+                <div class="answer-red-bold-underline">A．ア．Cookie</div>
+                <section class="subsection">
+                  <div class="question-header">　５　</div>
+                  <blockquote class="official-question__body">
+                    <div aria-hidden="true" class="official-question__space">
+                      <p>５．16Gbpsの通信回線を使用して，6GBのデータを転送するのに必要な時間は何秒か。ただし，1GB＝10<sup>9</sup>Bとする。なお，伝送効率は75%とし，その他の外部要因は考えないものとする。
+                      </p>
+                    </div>
+                  </blockquote>
+                  <p class="explanation-text">ビットに直したデータ容量と、伝送効率を加味した実際の回線速度を計算して、転送時間を求める。</p>
+                  <div class="formula">
+                    <p class="formula-title">５．転送時間</p>
+                    <p>バイト→ビット ＝ 6GB × 8 ＝ 48 Gbit</p>
+                    <p>実際の回線速度 ＝ 16 Gbps × 75％ ＝ 12 Gbps</p>
+                    <p>転送時間 ＝ 48Gb ÷ 12 ＝ <strong>4（秒）</strong></p>
+                    </div>
+                    <div class="answer-red-bold-underline">A．４秒</div>
+                </section>
+              </div>
+              <aside aria-label="失点しやすいポイント" class="exam-tip"><strong>点数を取りこぼさないために</strong>
+                <p>情報処理の用語は英語を日本語に訳すことができれば意味を詳しく知らなくても何となく正答することができるものが多いです。カタカナの用語は英語として理解しましょう。<br>
+                  １の基数変換について、特に２進数と10進数の変換方法と、２進数と４進数、８進数、16進数それぞれ同士の変換についてやり方を覚えておきましょう。<br>
+                  ５は「GB（バイト）→ Gbit（×8）」と「伝送効率75％を回線速度に掛ける」の2つの変換を忘れないことがポイントです。
+                </p>
+              </aside>
+              <div class="answer">答え　１ イ　２ ウ　３ ウ　４ ア　５ ４秒</div>
+            </section>
+
+            <section class="problem question-section reveal" id="q4-1">
+              <div class="problem-head">
+                <span class="number">4-1</span>
+                <h3>【４】問１．VBAプログラム（文字列の挿入法による降順ソート）</h3>
+              </div>
+
+              <!-- BEGIN OFFICIAL QUESTION 4 -->
+              <section aria-labelledby="q4-official-question-title"
+                class="official-question official-question--placeholder">
+                <div class="official-question__header">
+                  <h4 id="q4-official-question-title">問題文</h4>
+                </div>
+                <blockquote class="official-question__body">
+                  <!-- 第4問の問題文欄 -->
+                  <div aria-hidden="true" class="official-question__space">
+                    <p>問題文省略。PDFを参照してください。</p>
+                  </div>
+                </blockquote>
+              </section>
+              <!-- END OFFICIAL QUESTION 4 -->
+              <section aria-label="問題4の一般的な解法" class="general-method">
+                <h4>一般的な解法</h4>
+                <p class="method-title">ソート問題の判断</p>
+                <ol>
+                  <li>ソートの中に３点交換が含まれているか確認。ない→挿入法、ある→最大値・最小値を補完する変数がある→選択法、ない→隣接交換法</li>
+                  <li>挿入法：前（後）から順番に、すでに整列された部分と整列されていない先頭の要素とを比較し、その要素が入るべき場所に挿入されるよう、整列されている部分を１つずつ後（前）にずらしていく。</li>
+                  <img src="../../img/insertion-sort.png">
+                </ol>
+              </section>
+              <div aria-label="設問別の判断">
+                <section class="subsection">
+                  <div class="question-header">　⑴　</div>
+                  <p class="explanation-text">直後に引数として「ｇ」を使っているが、値が定まっていないためここで決定するとわかる。ウ（n－1まで）だと最後の要素が並べ替えられないため、オが答え。
+                  </p>
+                </section>
+                <div class="answer-red-bold-underline">A．オ．g = 2 To n</div>
+                <section class="subsection">
+                  <div class="question-header">　⑵　</div>
+                  <p class="explanation-text">降順なので隣同士の値を比較して、添え字が前の要素が<u>退避値より小さい間</u>、値を後ろの要素に１つずつずらす。<br>
+                    Fish(j + 1) = Fish(j) の部分で、値をずらしているため、その判定のプログラムだとわかる。<br>
+                    比較対象の値はループの頭でFish(0)に入れられているため、この値に比べて、今比較する値（Fish(j)）が<u>大きければ</u>処理を実行するようにする。
+                  </p>
+                  <div class="answer-red-bold-underline">A．イ．Fish(j) < Fish(0)</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　⑶　</div>
+                  <p class="explanation-text">ずらし終えた位置 Fish(j+1) に Fish(0) に退避しておいた値を入れる。<br>
+                    アの Fish(g) はすでに上書きされている可能性があることに注意。</p>
+                    <div class="answer-red-bold-underline">A．エ．Fish(j + 1) = Fish(0)</div>
+                </section>
+              </div>
+              <aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong>
+                <p>⑵は「降順」という条件を比較の向きに翻訳します。</p>
+              </aside>
+              <div class="answer">答え　⑴ オ　⑵ イ　⑶ エ</div>
+            </section>
+            <section class="problem question-section reveal" id="q4-2">
+              <div class="problem-head">
+                <span class="number">4-2</span>
+                <h3>【４】問２．VBAプログラム（再帰関数による二分探索）</h3>
+              </div>
+
+              <!-- BEGIN OFFICIAL QUESTION 4 -->
+              <section aria-labelledby="q4-official-question-title"
+                class="official-question official-question--placeholder">
+                <div class="official-question__header">
+                  <h4 id="q4-official-question-title">問題文</h4>
+                </div>
+                <blockquote class="official-question__body">
+                  <!-- 第4問の問題文欄 -->
+                  <div aria-hidden="true" class="official-question__space">
+                    <p>問題文省略。PDFを参照してください。</p>
+                  </div>
+                </blockquote>
+              </section>
+              <!-- END OFFICIAL QUESTION 4 -->
+              <section aria-label="問題4の一般的な解法" class="general-method">
+                <h4>一般的な解法</h4>
+                <p class="method-title">二分探索のプログラム</p>
+                <ol>
+                  <li>二分探索とは、既にソートされている探索先のリストに対し、探索対象の値をそのリストの中央値と比較して大きいか小さいかを判定する。中央値より大きい側（小さい側）にあると判定されれば、リストのうち判定された側の中での中央値を出し、それに対してまた判定する。中央値と同値になるまでそれを繰り返してリスト内から値を見つけ出す方法。</li>
+                </ol>
+                <img src="../../img/nibuntansaku.png">
+              </section>
+              <div aria-label="設問別の判断">
+                <section class="subsection">
+                  <div class="question-header">　⑷　</div>
+                  <p class="explanation-text">
+                    まず、このプログラムでは値が入力されると二分探索を行う関数 Tansaku が実行され、それの戻り値をもとにメッセージが出るようになっている。（このプログラムではあくまで、リストの中にデータが<u>有るか無いか</u>のみを判定するだけである。）<br>
+                    Tansaku の中身を見ると、頭にif文があるが、この条件 Kagen > Jogen というのは探索範囲の下限値のほうが上限値を上回った→データがリスト内に見つからなかったことを表す。このとき戻り値は －1 となる。<br>（例えば、上記の画像の例では、４回目の判定で上限値と下限値の添字がともに11となることから、探索範囲が１つの要素のみに絞られて決定されるが、その要素に21が格納されていなかった場合は探索を続けようとして、下限値がより大きくなる（上限値がより小さくなる）ため、下限値が上限値を上回ってしまう。）<br>
+                    呼び出し元のプログラムでは、その戻り値が Kekka に代入されていることに注意する。（プロシージャ内のTansakuではない）</p>
+                    <div class="answer-red-bold-underline">A．エ．Kekka =-1</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　⑸　</div>
+                  <p class="explanation-text">目的値が中央値より大きければ上半分（Tyu+1〜Jogen）を再帰的に探索。</p>
+                  <div class="answer-red-bold-underline">A．ア．Cod(Tyu) < Dat</div>
+                </section>
+              </div>
+              <aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong>
+                <p>⑸は ElseIf の直後に Tyu＋1 を下限にした呼び出しがあることから、目的値が中央値より「大きい」場合の条件と判断します。</p>
+              </aside>
+              <div class="answer">答え　⑷ エ　⑸ ア</div>
+            </section>
+
+            <section class="problem question-section reveal" id="q5">
+              <div class="problem-head">
+                <span class="number">5</span>
+                <h3>【5】流れ図（就職活動イベントの参加者数一覧表：コントロールブレイクと区分集計）</h3>
+              </div>
+
+              <!-- BEGIN OFFICIAL QUESTION 5 -->
+              <section aria-labelledby="q5-official-question-title"
+                class="official-question official-question--placeholder">
+                <div class="official-question__header">
+                  <h4 id="q5-official-question-title">問題文</h4>
+                </div>
+                <blockquote class="official-question__body">
+                  <!-- 第5問の問題文欄 -->
+                  <div aria-hidden="true" class="official-question__space">
+                    <p>問題文省略。PDFを参照してください。</p>
+                  </div>
+                </blockquote>
+              </section>
+              <!-- END OFFICIAL QUESTION 5 -->
+              <section aria-label="問題5の一般的な解法" class="general-method">
+                <h4>一般的な解法</h4>
+                <ol>
+                  <li>コントロールブレイク（グループトータル）：<br>
+                    １か月間、日ごとに集計をしたい場合に、データを読み込んで、日程が変わるごとに小計を出せるようなプログラム。データが対象値によってソートされている必要がある。</li>
+                </ol>
+              </section>
+              <div aria-label="設問別の判断">
+                <section class="subsection">
+                  <div class="question-header">　⑴　</div>
+                  <p class="explanation-text">ループ2 の比較に使うため Ihi を Ihoz に保存。</p>
+                  <div class="answer-red-bold-underline">A．ケ．Ihi → Ihoz</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　⑵　</div>
+                  <p class="explanation-text">
+                    処理条件の３の２つ目に「受付時刻をもとに配列 Kubun を探索し、配列 Skei に区分ごとの参加者数を集計する」とある。(3)の処理の下で、Skei(0)を＋１（参加者数を数えている）していることから、(3)では区分ごとに参加者数を集計し、ここでは、その集計に必要なSkeiの添字を探索することがわかる。ループ４の中で、添字が１つずつ増えていることから「線形探索」のプログラムだと分かる。受付時刻が区分の終了時刻より大きい間、次の区分へ進むために必要な条件文を当てはめる。
+                  </p>
+                  <div class="answer-red-bold-underline">A．ア．Uji ＞ Kubun(Soe)</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　⑶　</div>
+                  <p class="explanation-text">
+                    見つかった区分 Soe の参加者数に1を加える。
+                  </p>
+                  <div class="answer-red-bold-underline">A．オ．Skei(Soe) ＋ 1 → Skei(Soe)</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　⑷　</div>
+                  <p class="explanation-text">
+                    実行結果と照らし合わせるとここでは「企業名」を表示する。企業名は配列 Kmei に保存されているため、選択肢イかクのどちらかで表示できるが、(4)の部分はループ３の後ろ→企業番号は次のデータで変わっているので保存した Khoz で企業名を表示。
+                  </p>
+                  <div class="answer-red-bold-underline">A．ク．Kmei(Khoz)</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　⑸　</div>
+                  <p class="explanation-text">
+                    処理条件３の４つ目に「配列 Gkei の１行目には区分ごとの合計を求める」とあるが、このプログラムの中にそれが実行されている箇所はないため、ここで行うと推測する。日計 Gkei(0, f) を合計 Gkei(1, f) に加算する文を選択する。<br>コの Skei(f) はループ5 で 0 に戻されていることに注意。
+                  </p>
+                  <div class="answer-red-bold-underline">A．ウ．Gkei(1, f) ＋ Gkei(0, f) → Gkei(1, f)</div>
+                </section>
+              </div>
+              <aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong>
+                <p>⑷⑸は「その時点で変数に何が入っているか」を追跡します。ループ3 を抜けた後は次のレコードが読み込まれているため Kban は使えず、ループ5 の後は Skei がクリアされているため Skeiも使えません。</p>
+              </aside>
+              <div class="answer">答え　⑴ ケ　⑵ ア　⑶ オ　⑷ ク　⑸ ウ</div>
+            </section>
+
+            <section class="problem question-section reveal" id="q6">
+              <div class="problem-head">
+                <span class="number">6</span>
+                <h3>【6】流れ図（陸上部の100m走成績一覧表：最速記録の抽出・交換法・備考判定）</h3>
+              </div>
+
+              <!-- BEGIN OFFICIAL QUESTION 6 -->
+              <section aria-labelledby="q6-official-question-title"
+                class="official-question official-question--placeholder">
+                <div class="official-question__header">
+                  <h4 id="q6-official-question-title">問題文</h4>
+                </div>
+                <blockquote class="official-question__body">
+                  <!-- 第6問の問題文欄 -->
+                  <div aria-hidden="true" class="official-question__space">
+                    <p>問題文省略。PDFを参照してください。</p>
+                  </div>
+                </blockquote>
+              </section>
+              <!-- END OFFICIAL QUESTION 6 -->
+              <section aria-label="問題6の一般的な解法" class="general-method">
+                <h4>一般的な解法</h4>
+                <p class="method-title">最小値の抽出と交換法</p>
+                <ol>
+                  <li>隣接交換法では、添字が前（後）の要素から隣同士を比較してそこで大小関係がどうなっているかをもとに、昇順（降順）に合致していなければ交換を行う。交換は３点交換。</li>
+                </ol>
+                <img src="../../img/bubble-sort.png">
+              </section>
+              <div aria-label="設問別の判断">
+                <section class="subsection">
+                  <div class="question-header">　⑴　</div>
+                  <p class="explanation-text">ループ３で「 g ≦ su 」の記述があるが、suは現状初期化されただけなので、このsuに何らかのデータを記録しているとわかる。<br>この後のソートのプログラムなどで上限値として使われていることから、部員数のカウンタだと推測できる。<br>部員が変わるごとに集計すればよく、便宜上月曜のデータが読み込まれたタイミングのみカウンタをプラスして、部員数を正確に把握していると考えられる。</p>
+                  <div class="answer-red-bold-underline">A．エ．Su ＋ 1 → Su</div>
+                <section class="subsection">
+                  <div class="question-header">　⑵　</div>
+                  <p class="explanation-text">データ入力が終了したため、資料４の作業に入っていると推測される。<br>ループ４の中の「Rec(h，g) → Rec(0，g)」の処理から、資料４の１項め、０行目に最速記録を集計している最中だとわかる。<br>次のループ４で用いられている添字の開始が２からであり、月曜日が参照されていないことがわかる。<br>そのため、月曜の記録を仮の最速記録（週）にして、大小比較を進めていると推測される。</p>
+                  <div class="answer-red-bold-underline">A．キ．Rec(1, g) → Rec(0, g)</div>
+                <section class="subsection">
+                  <div class="question-header">　⑶　</div>
+                  <p class="explanation-text">同じ人の中での曜日ごとの記録を比較し、より速い（小さい）記録があれば０行目の値を更新する。<br>比較先（各曜日）の値のほうが<b>小さかったら</b>更新するので、大なり小なりの向きに注意。</p>
+                  <div class="answer-red-bold-underline">A．カ．Rec(h, g) ＜ Rec(0, g)</div>
+                <section class="subsection">
+                  <div class="question-header">　⑷　</div>
+                  <p class="explanation-text">下で添字 k が使われているが、初期化されていないためここで設定されると推測する。<br>こういったバブルソートのプログラムでは、外側のループで参照する範囲を狭めていくとともに、内側のループで比較する場所をずらしていく。そのため、内側のループの上限（下限）値は基本的に外側のループの変数をもとに決まる。<br>k+1 が j を超えないよう k は j－1 まで。</p>
+                  <div class="answer-red-bold-underline">A．イ．k は 1 から 1 ずつ増やして k ≦ j－ 1 の間</div>
+                <section class="subsection">
+                  <div class="question-header">　⑸　</div>
+                  <p class="explanation-text">資料４の３項めから、最速記録の値ごとに表示を変えることがわかる。<br>３以上に枝分かれする条件分岐の場合、菱形の中に変数１つを入れることで、フローチャートが成立する。<br>最速記録（週）は Rec の0行目 p 列。行と列を逆にしないよう注意。</p>
+                  <div class="answer-red-bold-underline">A．コ．Rec(0, p)</div>
+                </section>
+              </div>
+              <aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong>
+                <p>⑵は「ループ4 が h＝2 から始まる」ことから、初期値には h＝1（月曜）の値を使う必要があると読み取ります。⑷は交換法の内側ループの上限が「外側の j－1」になる定番の形です。</p>
+              </aside>
+              <div class="answer">答え　⑴ エ　⑵ キ　⑶ カ　⑷ イ　⑸ コ</div>
+            </section>
+
+            <section class="problem question-section reveal" id="q7">
+              <div class="problem-head">
+                <span class="number">7</span>
+                <h3>【7】流れ図（食器販売店チェーンの売上分析：集計・順位付け・選択法による並べ替え）</h3>
+              </div>
+
+              <!-- BEGIN OFFICIAL QUESTION 7 -->
+              <section aria-labelledby="q7-official-question-title"
+                class="official-question official-question--placeholder">
+                <div class="official-question__header">
+                  <h4 id="q7-official-question-title">問題文</h4>
+                </div>
+                <blockquote class="official-question__body">
+                  <!-- 第7問の問題文欄 -->
+                  <div aria-hidden="true" class="official-question__space">
+                    <p>問題文省略。PDFを参照してください。</p>
+                  </div>
+                </blockquote>
+              </section>
+              <!-- END OFFICIAL QUESTION 7 -->
+              <section aria-label="問題7の一般的な解法" class="general-method">
+                <h4>一般的な解法</h4>
+                <p class="method-title">順位付けと選択法の読み方</p>
+                <ol>
+                  <li>順位付け：<br>
+                    まず、順位が保存される配列にすべて１を入れて初期化する。<br>
+                    その後、比較対象の要素同士を比較して、順位が下のものに対応する配列の要素を＋１していく。</li>
+                  <img src="../../img/junniduke.png"><br>
+                  <li>選択交換法（セレクションソート）：配列のうち順番が未決定の部分の中から最大（最小）の要素を探し、未決定の範囲の一番後（前）の要素と交換していくのを繰り返すことで、並び替える手法。</li>
+                  <img src="../../img/selection-sort.png">
+                </ol>
+              </section>
+              <div aria-label="設問別の判断">
+                <section class="subsection">
+                  <div class="question-header">　⑴　</div>
+                  <p class="explanation-text">次の処理で変数 Kin が使用されているが、ここまで出てきていないため、この部分で Kin の値を求めるものと推測する。<br>
+                    資料４の２項めを見ると、売上金額 ＝ 販売数 × 商品単価 － 値引額 とあるので、これをそれぞれ変数に変換している処理を選択する。<br>
+                    単価は Tanka(Cate, Sban)（カテゴリ・商品番号）。</p>
+                  <div class="answer-red-bold-underline">A．タ．Hsu × Tanka(Cate,Sban) － Ngaku → Kin</div>
+                <section class="subsection">
+                  <div class="question-header">　⑵　</div>
+                  <p class="explanation-text">この次から順位付けが行われること、ループ４の ｆ と ｇ の範囲が配列 juni の範囲と合致することから、順位付けに使う配列の初期化を行っていると推測できる。<br>
+                    ループ４ の ｆ が行、ループ５ の ｇ が列なので Juni(f, g) に １。</p>
+                  <div class="answer-red-bold-underline">A．シ．1 → Juni(f, g)</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　⑶　</div>
+                  <p class="explanation-text">次以降のプログラムから、変数ｈとｋを用意する必要があると推測。<br>
+                    h は 1〜9、k は h+1〜10 で全ての組を1回ずつ比較。<br>
+                    仮に①にセを選ぶと、②がキ、サ、いずれでも、ｋが配列の範囲外に出る。また、イでは順位付けが二重に行われてしまう。<br>
+                    ①にスを選んだうえで、②にイが来ると、順位付けが二重に行われてしまう。サにすると、ｋ＝10の時が存在しなく、正しく順位付けができない。</p>
+                  <div class="answer-red-bold-underline">A．① ス．h は 1 から 1 ずつ増やして h ≦ 9 の間　<br>　② キ．k は h ＋ 1 から 1 ずつ増やして k ≦ 10 の間</div>
+                </section>
+                <section class="subsection">
+                  <div class="question-header">　⑷　</div>
+                  <p class="explanation-text">資料５の５項めに配列 work を利用し、並び替えるとある。この場合、要素を直接入れ替えるのではなく、workのようなバッファの配列に添字を格納して、その添字のみを入れ替えることで、元の要素を入れ替えずに並び替えを実現できる。juni のように何行かにわたる配列で用いられることが多い。<br>
+                    Work を通した売上金額を比較：Syukei(Ca, Work(r)) ＞ Syukei(Ca, Work(Max)) （降順なのでより大きい値が見つかった）なら Max を更新。</p>
+                  <div class="answer-red-bold-underline">A．① ケ．Syukei(Ca,Work(r))<br>　② ア．Syukei(Ca, Work(Max))</div>
+                <section class="subsection">
+                  <div class="question-header">⑸</div>
+                  <p class="explanation-text">並べ替え後のため、添字は Work(g) を使って店舗名と売上金額計を表示。</p>
+                  <div class="answer-red-bold-underline">A．カ．Jun, "位", Tmei(Work(g)), Syukei(Ca,Work(g))</div>
+                </section>
+              </div>
+              <aside aria-label="失点しやすいポイント" class="exam-tip"><strong>失点しやすいポイント</strong>
+                <p>⑷は配列 Work に「店舗コードの並び」が入っていることに注目します。並べ替えるのは Work の中身なので、売上金額を参照するときは常に Syukei(Ca, Work(…)) の形にします。
+                </p>
+              </aside>
+              <div class="answer">答え　⑴ タ　⑵ シ　⑶ ❶ ス ❷ キ　⑷ ❶ ケ ❷ ア　⑸ カ</div>
+            </section>
+          </main>
+          <aside aria-label="解説動画とページ内目次" class="exam-learning-aside">
+            <section aria-labelledby="exam-video-title" class="exam-video-panel" id="examVideoPanel">
+              <h2 class="exam-video-panel__heading" id="exam-video-title">
+                <span>解説動画</span>
+                <button aria-controls="examVideoContent" aria-expanded="true" class="exam-video-toggle"
+                  id="examVideoToggle" type="button">
+                  <span aria-hidden="true" class="exam-video-toggle__icon">⌃</span>
+                  <span class="exam-video-toggle__label">動画を隠す</span>
+                </button>
+              </h2>
+              <div class="exam-video-body" id="examVideoContent">
+                <!-- 動画完成後 削除 -->
+                <div aria-label="解説動画は準備中です" class="exam-video-placeholder" role="img">
+                  <span aria-hidden="true" class="exam-video-placeholder__icon">▶</span>
+                  <span class="exam-video-placeholder__text">
+                    <strong>解説動画は準備中です</strong>
+                    <span>公開後、この場所で動画を視聴しながら解説を読めます。</span>
+                  </span>
+                </div>
+                <!--　ここまで　-->
+                <!-- 動画完成後　コメントアウト外す
+                <iframe class="exam-video-frame" src="https://www.youtube.com/embed/動画ID" title="第73回 情報処理検定 1級プログラミング 解説動画"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+                  ここまで-->
+              </div>
+            </section>
+            <nav aria-labelledby="exam-toc-title" class="exam-desktop-toc">
+              <h2 id="exam-toc-title">このページの目次</h2>
+              <ul class="exam-toc-overview">
+                <li><a href="#usage-title">解答するときの注意</a></li>
+                <li><a href="#legend-title">解説の凡例</a></li>
+                <li><a href="#question-list">設問一覧</a></li>
+                <li><a href="#answers">正答一覧</a></li>
+              </ul>
+              <p class="exam-toc-label">問題別解説</p>
+              <ol class="exam-toc-questions">
+                <li><a href="#q1">1</a></li>
+                <li><a href="#q2">2</a></li>
+                <li><a href="#q3">3</a></li>
+                <li><a href="#q4-1">4-1</a></li>
+                <li><a href="#q4-2">4-2</a></li>
+                <li><a href="#q5">5</a></li>
+                <li><a href="#q6">6</a></li>
+                <li><a href="#q7">7</a></li>
+              </ol>
+            </nav>
+          </aside>
+        </section>
+      </div>
+    </div>
+  </div>
+  <button aria-label="ページ上部へ戻る" class="page-top-button" id="pageTopButton" title="ページ上部へ戻る" type="button">
+    <svg aria-hidden="true" height="24" viewbox="0 0 24 24" width="24">
+      <path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="2.4"></path>
+    </svg>
+    <span>上へ</span>
+  </button>
+  <footer class="exam-footer site-footer">
+    <div class="footer-content">
+      <p class="footer-text">本解説は、公式問題・公式解式を参照して独自に作成した学習用コンテンツです。全国商業高等学校協会による公式解説・認定教材ではありません。</p>
+      <p class="footer-text">© 2026 全商関係hp. All Rights Reserved.</p>
+    </div>
+  </footer>
+  <script src="../../js/main.js"></script>
+  <script>
+    (() => {
+      const topButton = document.getElementById('pageTopButton');
+
+      const updateTopButton = () => {
+        if (topButton) {
+          topButton.classList.toggle('is-visible', window.scrollY > 480);
+        }
+      };
+
+      if (topButton) {
+        topButton.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        window.addEventListener('scroll', updateTopButton, { passive: true });
+        updateTopButton();
+      }
+
+      const tocLinks = Array.from(document.querySelectorAll('.exam-desktop-toc a[href^="#"]'));
+      const tocTargets = tocLinks
+        .map((link) => ({
+          link,
+          target: document.querySelector(link.getAttribute('href'))
+        }))
+        .filter((item) => item.target);
+      let tocUpdatePending = false;
+
+      const updateCurrentTocItem = () => {
+        if (!tocTargets.length) {
+          return;
+        }
+
+        let currentItem = tocTargets[0];
+        const headerOffset = 180;
+
+        tocTargets.forEach((item) => {
+          if (item.target.getBoundingClientRect().top <= headerOffset) {
+            currentItem = item;
+          }
+        });
+
+        tocTargets.forEach((item) => {
+          const isCurrent = item === currentItem;
+          item.link.classList.toggle('is-current', isCurrent);
+          if (isCurrent) {
+            item.link.setAttribute('aria-current', 'location');
+          } else {
+            item.link.removeAttribute('aria-current');
+          }
+        });
+        tocUpdatePending = false;
+      };
+
+      const requestTocUpdate = () => {
+        if (!tocUpdatePending) {
+          tocUpdatePending = true;
+          window.requestAnimationFrame(updateCurrentTocItem);
+        }
+      };
+
+      window.addEventListener('scroll', requestTocUpdate, { passive: true });
+      window.addEventListener('resize', requestTocUpdate);
+      updateCurrentTocItem();
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('active');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+
+        document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
+      } else {
+        document.querySelectorAll('.reveal').forEach((element) => element.classList.add('active'));
+      }
+    })();
+  </script>
+</body>
+
+</html>
