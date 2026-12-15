@@ -138,6 +138,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       .schedule-calendar .schedule-cal-month-nav .schedule-cal-inactive { min-height: 2.7rem; }
     }
   </style>
+<script src="includes/header.js" defer></script>
+<script src="includes/footer.js" defer></script>
 </head>
 <body class="page-wrapper exam-learning-page exam-schedule-page" id="top">
 <!-- Google Tag Manager (noscript) -->
@@ -145,27 +147,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
   <a class="schedule-skip" href="#schedule-main">本文へ移動</a>
-  <header class="header">
-<a aria-label="全商検定 過去問解説・サイトトップへ" class="logo" href="">
-<img alt="全商検定 過去問解説" class="header__logo--img" src="img/ZenSho-PAST.png"/>
-</a>
-<nav aria-label="メインメニュー" class="header__nav">
-<ul><li><a href="explanation_pastexams/index.html"><span class="nav__en">PAST EXAMS</span><span class="nav__jp">検定過去問解説</span></a></li><li><a aria-current="page" href="schedule.html"><span class="nav__en">SCHEDULE</span><span class="nav__jp">検定試験日程</span></a></li><li><a href="/"><span class="nav__en">HOME</span><span class="nav__jp">サイトトップ</span></a></li></ul>
-</nav>
-</header>
-  <header class="header__res">
-<a aria-label="全商検定 過去問解説・サイトトップへ" class="logo" href="">
-<img alt="全商検定 過去問解説" class="header__logo--img" src="/img/ZenSho-PAST.png"/>
-</a>
-<nav aria-label="スマートフォン用メニュー" class="header__nav">
-<ul class="heder__nav--list" id="schedule-mobile-nav"><li><a href="/explanation_pastexams/index.html"><span class="nav__en">PAST EXAMS</span><span class="nav__jp">検定過去問解説</span></a></li><li><a aria-current="page" href="schedule.html"><span class="nav__en">SCHEDULE</span><span class="nav__jp">検定試験日程</span></a></li><li><a href=""><span class="nav__en">HOME</span><span class="nav__jp">サイトトップ</span></a></li></ul>
-</nav>
-<button aria-controls="schedule-mobile-nav" aria-expanded="false" aria-label="メニューを開く" class="burger" type="button">
-<div class="line1"></div>
-<div class="line2"></div>
-<div class="line3"></div>
-</button>
-</header>
+  <div data-include="header"></div>
+  
   <div id="root" class="schedule-root">
     <header class="exam-hero schedule-hero" aria-labelledby="page-title">
       <div class="hero">
@@ -837,12 +820,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </section>
     </main>
   </div>
-  <footer class="exam-footer site-footer">
-    <div class="footer-content">
-      <p class="footer-text">本サイトは全国商業高等学校協会の公式サイトではありません。</p>
-      <p class="footer-text">© 2026 全商関係hp. All Rights Reserved.</p>
-    </div>
-  </footer>
+  <div data-include="footer"><template data-footer-notes><p class="footer-text">本サイトは全国商業高等学校協会の公式サイトではありません。</p></template></div>
   <script src="/js/main.js"></script>
   <script>
     // Common menu behavior is provided by main.js; only synchronize ARIA state.

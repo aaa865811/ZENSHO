@@ -19,6 +19,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="stylesheet" href="/css/header.css">
   <!-- 404ページだけに適用される、新規のCSSです。 -->
   <link rel="stylesheet" href="/css/404.css">
+<script src="includes/header.js" defer></script>
+<script src="includes/footer.js" defer></script>
 </head>
 <body class="page-wrapper exam-learning-page error404-page" id="top">
 <!-- Google Tag Manager (noscript) -->
@@ -28,54 +30,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a class="error404-skip" href="#main-content">本文へ移動</a>
 
   <!-- 既存ページと同じヘッダー構造。404では有効な移動先のみ表示します。 -->
-  <header class="header">
-    <a class="logo" href="/index.html" aria-label="全商検定 過去問解説・サイトトップへ">
-      <img class="header__logo--img" src="/img/ZenSho-PAST.png" alt="全商検定 過去問解説">
-    </a>
-    <nav class="header__nav" aria-label="メインメニュー">
-      <ul>
-        <li>
-          <a href="/explanation_pastexams/index.html">
-            <span class="nav__en">PAST EXAMS</span>
-            <span class="nav__jp">検定過去問解説</span>
-          </a>
-        </li>
-        <li>
-          <a href="/index.html">
-            <span class="nav__en">HOME</span>
-            <span class="nav__jp">サイトトップ</span>
-          </a>
-        </li>
-      </ul>
-    </nav>
-  </header>
+  <div data-include="header"></div>
 
-  <header class="header__res">
-    <a class="logo" href="/index.html" aria-label="全商検定 過去問解説・サイトトップへ">
-      <img class="header__logo--img" src="/img/ZenSho-PAST.png" alt="全商検定 過去問解説">
-    </a>
-    <nav class="header__nav" aria-label="スマートフォン用メニュー">
-      <ul class="heder__nav--list" id="error404-mobile-nav">
-        <li>
-          <a href="/explanation_pastexams/index.html">
-            <span class="nav__en">PAST EXAMS</span>
-            <span class="nav__jp">検定過去問解説</span>
-          </a>
-        </li>
-        <li>
-          <a href="/index.html">
-            <span class="nav__en">HOME</span>
-            <span class="nav__jp">サイトトップ</span>
-          </a>
-        </li>
-      </ul>
-    </nav>
-    <button class="burger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="error404-mobile-nav">
-      <div class="line1"></div>
-      <div class="line2"></div>
-      <div class="line3"></div>
-    </button>
-  </header>
+  
 
   <div id="root" class="error404-root">
     <div class="app-container">
@@ -119,11 +76,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 
-  <footer class="exam-footer site-footer">
-    <div class="footer-content">
-      <p class="footer-text">© 2026 全商関係hp. All Rights Reserved.</p>
-    </div>
-  </footer>
+  <div data-include="footer"></div>
 
   <!-- スマートフォンの開閉はサイト既存のJSを使用します。 -->
   <script src="/js/main.js"></script>
