@@ -1,0 +1,653 @@
+@import url('https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&display=swap');
+
+.lp-page {
+    margin: 0;
+    color: #20242a;
+    background: #fff;
+    font-family: 'BIZ UDGothic', 'Yu Gothic', sans-serif;
+    line-height: 1.8;
+    overflow-wrap: anywhere
+}
+
+.lp-page * {
+    box-sizing: border-box
+}
+
+.lp-page img {
+    display: block;
+    max-width: 100%;
+    height: auto
+}
+
+.lp-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #eefff1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px max(20px, calc((100% - 1120px)/2));
+    min-height: 64px;
+    border-bottom: 1px solid #c9e1d0
+}
+
+.lp-logo {
+    width: min(40%, 320px);
+    min-width: 0
+}
+
+.lp-logo img {
+    max-height: 55px;
+    object-fit: contain;
+    object-position: left center
+}
+
+.lp-wrap {
+    width: min(1120px, calc(100% - 40px));
+    margin-inline: auto
+}
+
+.lp-hero {
+    background: #eefff1;
+    padding: clamp(42px, 8vw, 100px) 0
+}
+
+.lp-split {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: clamp(24px, 5vw, 64px);
+    align-items: center
+}
+
+.lp-page h1,
+.lp-page h2,
+.lp-page h3 {
+    line-height: 1.4;
+    color: #004d25
+}
+
+.lp-page h1 {
+    font-size: clamp(30px, 4.7vw, 58px);
+    margin: 12px 0 22px;
+    letter-spacing: -.035em
+}
+
+.lp-page h2 {
+    font-size: clamp(24px, 3.3vw, 36px);
+    margin: 8px 0 24px
+}
+
+.lp-page h3 {
+    font-size: 20px;
+    margin: 8px 0
+}
+
+.lp-kicker {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    color: #235a9f;
+    margin: 0 0 8px
+}
+
+.lp-lead {
+    font-size: clamp(16px, 1.8vw, 20px)
+}
+
+.lp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #004d25;
+    color: white !important;
+    text-decoration: none;
+    border: 2px solid #004d25;
+    border-radius: 6px;
+    padding: 12px 20px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center
+}
+
+.lp-btn:hover {
+    background: #17643b
+}
+
+.lp-outline {
+    background: white;
+    color: #004d25 !important
+}
+
+.lp-outline:hover {
+    background: #e1f2e6
+}
+
+.lp-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 28px
+}
+
+.lp-demo {
+    background: white;
+    border: 1px solid #c9e1d0;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 12px 36px #004d2514
+}
+
+.lp-demo-head {
+    border-bottom: 1px solid #d8dee8;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #004d25
+}
+
+.lp-demo-head span {
+    float: right;
+    font-size: 11px;
+    color: #667085
+}
+
+.lp-demo h2 {
+    font-size: 23px
+}
+
+.lp-entry {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid #d8dee8;
+    border-radius: 5px;
+    font-size: 14px
+}
+
+.lp-entry div {
+    padding: 12px
+}
+
+.lp-entry div+div {
+    border-left: 1px solid #d8dee8
+}
+
+.lp-note {
+    background: #eaf2fc;
+    color: #235a9f;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: bold
+}
+
+.lp-section {
+    padding-block: clamp(40px, 7vw, 84px);
+    scroll-margin-top: 90px
+}
+
+.lp-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px
+}
+
+.lp-grid article {
+    padding: 24px;
+    border: 1px solid #d8dee8;
+    border-top: 3px solid #235a9f;
+    border-radius: 7px;
+    background: white
+}
+
+.lp-num {
+    font-size: 28px;
+    color: #235a9f;
+    font-weight: bold
+}
+
+.lp-band {
+    background: #f4f8f5
+}
+
+.lp-blue {
+    background: #eaf2fc
+}
+
+.lp-exams {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px
+}
+
+.lp-exams span,
+.lp-route span {
+    background: white;
+    border: 1px solid #d8dee8;
+    border-radius: 6px;
+    padding: 16px;
+    text-align: center;
+    font-weight: bold;
+    color: #235a9f
+}
+
+.lp-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    padding-left: 24px
+}
+
+.lp-steps li::marker {
+    color: #235a9f;
+    font-weight: bold
+}
+
+.lp-route {
+    display: grid;
+    gap: 8px;
+    text-align: center;
+    color: #235a9f
+}
+
+.lp-final {
+    background: #004d25;
+    color: white;
+    padding: 52px 0;
+    text-align: center
+}
+
+.lp-final h2 {
+    color: white
+}
+
+.lp-white {
+    background: white;
+    color: #004d25 !important;
+    border-color: white
+}
+
+.lp-white:hover {
+    background: #eefff1
+}
+
+.lp-page .site-footer {
+    margin-top: 0
+}
+
+.lp-page a:focus-visible {
+    outline: 3px solid #235a9f;
+    outline-offset: 3px
+}
+
+@media(max-width:700px) {
+
+    .lp-split,
+    .lp-grid,
+    .lp-steps {
+        grid-template-columns: 1fr
+    }
+
+    .lp-exams {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .lp-header {
+        padding: 8px 12px;
+        gap: 8px
+    }
+
+    .lp-header .lp-btn {
+        font-size: 12px;
+        padding: 8px
+    }
+
+    .lp-actions .lp-btn {
+        width: 100%
+    }
+
+    .lp-demo {
+        padding: 18px
+    }
+
+    .lp-grid article {
+        padding: 18px
+    }
+}
+
+/* Audience-specific LPs. No styles applied outside .lp-page. */
+.lp-skip {
+    position: absolute;
+    left: 12px;
+    top: -100px;
+    background: white;
+    padding: 12px;
+    z-index: 2000
+}
+
+.lp-skip:focus {
+    top: 8px
+}
+
+.lp-other {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding-block: 24px
+}
+
+.lp-other a {
+    color: #235a9f
+}
+
+.lp-page .lp-exams a {
+    display: block;
+    background: white;
+    border: 1px solid #d8dee8;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    color: #235a9f;
+    font-weight: bold;
+    text-decoration: none
+}
+
+.lp-page .lp-exams a:hover {
+    text-decoration: underline
+}
+
+.lp-teacher .lp-header {
+    background: white
+}
+
+.lp-teacher .lp-hero {
+    background: #f3f7f4
+}
+
+.lp-teacher h1 {
+    font-size: clamp(28px, 3.8vw, 46px);
+    letter-spacing: 0
+}
+
+.lp-teacher .lp-demo {
+    box-shadow: none;
+    border-radius: 4px
+}
+
+.lp-teacher .lp-grid article {
+    border-top: 2px solid #004d25;
+    border-radius: 4px
+}
+
+.teacher-summary dl {
+    margin: 0
+}
+
+.teacher-summary dt {
+    font-weight: bold;
+    color: #004d25;
+    padding-top: 14px;
+    border-top: 1px solid #d8dee8
+}
+
+.teacher-summary dd {
+    margin: 4px 0 14px
+}
+
+.lp-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    text-align: left
+}
+
+.lp-table th,
+.lp-table td {
+    padding: 14px;
+    border: 1px solid #d8dee8;
+    vertical-align: top
+}
+
+.lp-table th {
+    color: #004d25
+}
+
+.lp-table thead {
+    background: #e5efe8
+}
+
+.lp-table tbody th {
+    width: 25%;
+    background: #f7faf8
+}
+
+.lp-student .lp-hero {
+    background: radial-gradient(circle at 90% 15%, #fff3ae 0, transparent 27%), linear-gradient(135deg, #e4f9e9, #eaf2fc)
+}
+
+.lp-student h1 {
+    font-size: clamp(38px, 6vw, 76px);
+    line-height: 1.2;
+    letter-spacing: -.055em
+}
+
+.lp-student h1 em {
+    font-style: normal;
+    color: #004d25;
+    background: linear-gradient(transparent 65%, #ffdf68 65%)
+}
+
+.lp-student .lp-btn {
+    border-radius: 30px
+}
+
+.lp-student .lp-grid article {
+    border-radius: 18px;
+    border-top: 0;
+    box-shadow: 0 5px 18px #004d2510
+}
+
+.lp-student .lp-num {
+    display: inline-grid;
+    place-items: center;
+    background: #eaf2fc;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 20px
+}
+
+.lp-student .lp-demo {
+    border-radius: 20px;
+    box-shadow: 0 14px 30px #004d2520
+}
+
+.student-visual {
+    min-width: 0;
+    display: grid;
+    gap: 12px
+}
+
+.video-tile {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #235a9f;
+    color: white;
+    padding: 18px;
+    border-radius: 16px
+}
+
+.video-tile>span {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: white;
+    color: #235a9f;
+    flex: none
+}
+
+.lp-student .lp-exams a {
+    border-radius: 16px;
+    border: 2px solid #d8e8de
+}
+
+.lp-student .lp-exams a:nth-child(3n+2) {
+    background: #eaf2fc
+}
+
+.lp-student .lp-exams a:nth-child(3n) {
+    background: #fff5cf
+}
+
+.lp-page .lp-final .lp-btn {
+    margin-top: 8px
+}
+
+@media(max-width:700px) {
+
+    .lp-table th,
+    .lp-table td {
+        padding: 10px;
+        font-size: 14px
+    }
+
+    .lp-student h1 {
+        font-size: clamp(36px, 10vw, 56px)
+    }
+
+    .lp-other {
+        gap: 12px
+    }
+
+    .lp-header .lp-logo {
+        width: 48%
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .lp-page * {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important
+    }
+}
+
+/* Teacher LP refinements */
+.lp-teacher .lp-hero {
+    padding: 24px 0 clamp(40px, 6vw, 76px)
+}
+
+.teacher-brand {
+    width: min(460px, calc(100% - 40px));
+    margin: 0 auto clamp(30px, 5vw, 60px)
+}
+
+.teacher-brand img {
+    width: 100%;
+    height: auto;
+    object-fit: contain
+}
+
+.lp-teacher .lp-split {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    align-items: center
+}
+
+.lp-teacher .lp-demo {
+    padding: clamp(16px, 2.5vw, 28px);
+    min-width: 0
+}
+
+.lp-teacher .lp-table {
+    table-layout: fixed;
+    font-size: 16px;
+    line-height: 1.7;
+    border: 1px solid #c9d8ce
+}
+
+.lp-teacher .lp-table th,
+.lp-teacher .lp-table td {
+    padding: 16px 20px;
+    overflow-wrap: anywhere;
+    word-break: normal
+}
+
+.lp-teacher .lp-table thead th {
+    background: #004d25;
+    color: #fff;
+    text-align: left
+}
+
+.lp-teacher .lp-table th:first-child {
+    width: 27%
+}
+
+.lp-teacher .teacher-functions th:first-child {
+    width: 32%
+}
+
+.lp-teacher .lp-table tbody tr:nth-child(even) td {
+    background: #f7faf8
+}
+
+.lp-teacher .lp-grid article {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 24px
+}
+
+.lp-teacher .lp-grid article p {
+    margin: 0
+}
+
+.lp-teacher .lp-other {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 760px;
+    gap: 16px;
+    padding-block: 32px
+}
+
+.lp-teacher .lp-other .lp-btn {
+    min-height: 52px
+}
+
+.lp-teacher .lp-blue p:not(.lp-kicker),
+.lp-teacher .lp-section:last-of-type p {
+    max-width: 850px
+}
+
+@media(max-width:800px) {
+
+    .lp-teacher .lp-split,
+    .lp-teacher .lp-grid {
+        grid-template-columns: 1fr
+    }
+
+    .teacher-brand {
+        max-width: 340px
+    }
+
+    .lp-teacher .lp-table th,
+    .lp-teacher .lp-table td {
+        padding: 12px 10px;
+        font-size: 15px
+    }
+
+    .lp-teacher .lp-table th:first-child {
+        width: 32%
+    }
+
+    .lp-teacher .lp-other {
+        grid-template-columns: 1fr
+    }
+
+    .lp-teacher .lp-other .lp-btn {
+        width: 100%
+    }
+}

@@ -1,0 +1,451 @@
+.lp-student {
+    --sv-green: #004d25;
+    --sv-blue: #235a9f;
+    --sv-yellow: #ffe16a;
+    --sv-ink: #20242a;
+    color: var(--sv-ink);
+    font-size: 17px;
+    line-height: 1.8;
+    padding: 0;
+    display: block
+}
+
+.lp-student .sv-wrap {
+    width: min(1120px, calc(100% - 48px));
+    margin-inline: auto
+}
+
+.lp-student .sv-hero {
+    background: linear-gradient(125deg, #e6f8eb 0%, #f8fff9 62%, #dcebf9 100%);
+    padding: clamp(42px, 7vw, 100px) 0
+}
+
+.lp-student .sv-split {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: clamp(24px, 5vw, 70px);
+    align-items: center
+}
+
+.lp-student .sv-tag {
+    display: inline-block;
+    background: #fff;
+    border: 1px solid #b5d6be;
+    border-radius: 40px;
+    padding: 6px 15px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--sv-green)
+}
+
+.lp-student .sv-hero h1 {
+    font-size: clamp(40px, 6vw, 76px);
+    line-height: 1.22;
+    letter-spacing: -.045em;
+    margin: 18px 0 24px
+}
+
+.lp-student .sv-hero h1 span {
+    background: linear-gradient(transparent 65%, var(--sv-yellow) 65%)
+}
+
+.lp-student .sv-lead {
+    font-size: clamp(17px, 2vw, 21px);
+    font-weight: 700
+}
+
+.lp-student .sv-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background: var(--sv-green);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 15px 26px;
+    font-weight: 700;
+    font-size: 18px;
+    min-height: 54px;
+    max-width: 100%;
+    text-align: center;
+    box-shadow: 0 4px 0 #003719
+}
+
+.lp-student .sv-btn:hover {
+    background: #17643b
+}
+
+.lp-student .sv-small {
+    font-size: 14px;
+    color: #49584e
+}
+
+.lp-student .sv-window {
+    border: 2px solid #c4d9cb;
+    border-radius: 18px;
+    background: white;
+    overflow: hidden;
+    box-shadow: 0 16px 40px #004d2520
+}
+
+.lp-student .sv-windowbar {
+    background: #004d25;
+    color: white;
+    padding: 12px 18px;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px
+}
+
+.lp-student .sv-paper {
+    padding: clamp(16px, 3vw, 30px)
+}
+
+.lp-student .sv-entry {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid #cbd5df;
+    border-radius: 6px
+}
+
+.lp-student .sv-entry div {
+    padding: 12px;
+    min-width: 0
+}
+
+.lp-student .sv-entry div+div {
+    border-left: 1px solid #cbd5df
+}
+
+.lp-student .sv-note {
+    background: #eaf2fc;
+    color: #184579;
+    padding: 12px;
+    font-weight: bold
+}
+
+.lp-student .sv-video {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: #235a9f;
+    color: white;
+    padding: 18px;
+    border-radius: 14px;
+    margin: 16px 0 0 10%;
+    font-size: 15px
+}
+
+.lp-student .sv-video>span {
+    font-size: 32px
+}
+
+.lp-student .sv-section {
+    padding: clamp(44px, 7vw, 88px) 0;
+    scroll-margin-top: 90px
+}
+
+.lp-student .sv-center {
+    text-align: center
+}
+
+.lp-student .sv-label {
+    color: #235a9f;
+    font-size: 14px;
+    letter-spacing: .14em;
+    font-weight: bold;
+    margin: 0 0 8px
+}
+
+.lp-student .sv-section h2 {
+    font-size: clamp(28px, 4vw, 44px);
+    line-height: 1.35;
+    margin: 8px 0 24px
+}
+
+.lp-student .sv-section h3 {
+    font-size: clamp(22px, 2.8vw, 30px);
+    margin: 8px 0
+}
+
+.lp-student .sv-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 28px 0
+}
+
+.lp-student .sv-quote {
+    background: #f4f7f5;
+    border: 1px solid #d4e2d8;
+    border-radius: 18px;
+    padding: 24px 14px;
+    font-size: 18px
+}
+
+.lp-student .sv-down {
+    font-size: 40px;
+    color: #004d25;
+    margin: 24px 0
+}
+
+.lp-student .sv-pale {
+    background: #eff7f1
+}
+
+.lp-student .sv-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    align-items: center;
+    gap: 32px;
+    background: white;
+    padding: 24px;
+    border-radius: 16px;
+    margin: 20px 0
+}
+
+.lp-student .sv-art {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 180px;
+    background: #dff2e4;
+    border-radius: 12px;
+    color: #004d25
+}
+
+.lp-student .sv-art span {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    font-size: 26px;
+    font-weight: bold
+}
+
+.lp-student .sv-art svg {
+    width: 130px;
+    height: 100px
+}
+
+.lp-student .sv-blue {
+    background: #eaf2fc;
+    color: #235a9f
+}
+
+.lp-student .sv-subjects article {
+    border: 1px solid #d5e1d8;
+    border-top: 5px solid #235a9f;
+    padding: 20px;
+    border-radius: 10px;
+    background: #fff
+}
+
+.lp-student .sv-subjects b {
+    font-size: 21px;
+    color: #004d25
+}
+
+.lp-student .sv-subjects p {
+    margin: 6px 0
+}
+
+.lp-student .sv-dark {
+    background: #004d25;
+    color: white
+}
+
+.lp-student .sv-dark h2,
+.lp-student .sv-dark .sv-label {
+    color: white
+}
+
+.lp-student .sv-steps article {
+    background: white;
+    color: #20242a;
+    border-radius: 12px;
+    padding: 22px
+}
+
+.lp-student .sv-steps span {
+    font-weight: bold;
+    color: #235a9f
+}
+
+.lp-student .sv-yellow {
+    background: #fff5cf
+}
+
+.lp-student .sv-light {
+    background: white;
+    color: #004d25;
+    box-shadow: none
+}
+
+.lp-student .sv-light:hover {
+    background: #e6f8eb
+}
+
+.lp-student details {
+    border-bottom: 1px solid #cbd5df;
+    padding: 18px 0
+}
+
+.lp-student summary {
+    font-weight: bold;
+    cursor: pointer;
+    color: #004d25
+}
+
+.lp-student details p {
+    margin: 12px 0 0
+}
+
+.lp-student .sv-green {
+    color: #004d25
+}
+
+.lp-student a:focus-visible,
+.lp-student summary:focus-visible {
+    outline: 3px solid #235a9f;
+    outline-offset: 4px
+}
+
+@media(max-width:760px) {
+    .lp-student .sv-wrap {
+        width: calc(100% - 32px)
+    }
+
+    .lp-student .sv-split,
+    .lp-student .sv-grid,
+    .lp-student .sv-feature {
+        grid-template-columns: 1fr
+    }
+
+    .lp-student .sv-feature {
+        gap: 14px;
+        padding: 16px
+    }
+
+    .lp-student .sv-art {
+        min-height: 140px
+    }
+
+    .lp-student .sv-btn {
+        width: 100%;
+        font-size: 17px;
+        padding: 14px 12px
+    }
+
+    .lp-student .sv-video {
+        margin-left: 0
+    }
+
+    .lp-student .sv-hero h1 {
+        font-size: clamp(34px, 10vw, 52px)
+    }
+
+    .lp-student .sv-quote {
+        padding: 18px
+    }
+
+    .lp-student .sv-subjects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px
+    }
+
+    .lp-student .sv-subjects article {
+        padding: 12px
+    }
+
+    .lp-student .sv-subjects b {
+        font-size: 17px
+    }
+
+    .lp-student .sv-subjects p {
+        font-size: 15px
+    }
+}
+
+/* Student LP: standalone logo and bottom navigation */
+.lp-student .sv-hero {
+    padding-top: clamp(20px, 3vw, 36px)
+}
+
+.lp-student .sv-brand {
+    display: flex;
+    justify-content: center;
+    margin-bottom: clamp(28px, 5vw, 60px)
+}
+
+.lp-student .sv-brand a {
+    display: block;
+    width: min(460px, 100%)
+}
+
+.lp-student .sv-brand img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.lp-student .sv-related {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-block: 32px
+}
+
+.lp-student .sv-related-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    min-height: 54px;
+    min-width: 240px;
+    max-width: 100%;
+    padding: 12px 24px;
+    border: 2px solid #004d25;
+    border-radius: 10px;
+    background: #004d25;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    text-align: center
+}
+
+.lp-student .sv-related-btn:hover {
+    background: #17643b;
+    color: #fff
+}
+
+.lp-student .sv-related-outline {
+    background: #fff;
+    color: #004d25
+}
+
+.lp-student .sv-related-outline:hover {
+    background: #e6f8eb;
+    color: #004d25
+}
+
+@media(max-width:760px) {
+    .lp-student .sv-brand a {
+        width: min(340px, 100%)
+    }
+
+    .lp-student .sv-related {
+        flex-direction: column;
+        gap: 12px;
+        padding-block: 24px
+    }
+
+    .lp-student .sv-related-btn {
+        width: 100%;
+        min-width: 0
+    }
+}

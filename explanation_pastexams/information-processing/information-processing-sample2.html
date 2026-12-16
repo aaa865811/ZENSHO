@@ -3,17 +3,21 @@
 <html lang="ja">
 
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5X68PJ98');</script>
-<!-- End Google Tag Manager -->
+  <!-- Google Tag Manager -->
+  <script>(function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-5X68PJ98');</script>
+  <!-- End Google Tag Manager -->
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <meta content="情報処理 サンプル問題 第２版の筆記試験（CBT方式・全25問）と実技試験（売上報告書）の解説。令和８年３月公表のサンプル問題に基づく学習用解説。" name="description">
   <title>情報処理 サンプル問題 第２版（筆記・実技）解説</title>
+  <link rel="icon" href="../../img/favicon.png">
   <link href="../../css/site.css" rel="stylesheet">
   <link href="../../css/header.css" rel="stylesheet">
   <link href="../../css/next-step.css" rel="stylesheet">
@@ -24,10 +28,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </head>
 
 <body class="page-wrapper exam-learning-page bookkeeping-learning-page exam-sample-page" id="top">
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5X68PJ98"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5X68PJ98" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
   <div data-include="header"></div>
   <div id="root">
     <div class="app-container">
@@ -48,6 +52,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   target="_blank">公式PDF</a>を参照してください。以下の番号は第２版の設問番号です。正答は公式資料の表記を基本とし、説明上の注意を補足しています。</p>
               <p class="source-note">本記事は全商協会による公式解説ではありません。</p>
             </div>
+
+            <section aria-labelledby="legend-title" class="legend-section reveal">
+              <h2 id="legend-title">PDF版のダウンロードは<a class="text-link" href="./information-processing-sample2.pdf"
+                  rel="noopener noreferrer" target="_blank">こちら</a></h2>
+              <p class="legend-intro">学校の授業で使用するなど、紙媒体での解説が必要な方は、こちらをお使いください。</p>
+            </section>
+
+            <aside class="zns-next" data-zns-exam="information-business"></aside>
+
             <h2 id="question-list">設問一覧</h2>
             <nav aria-label="設問へのリンク" class="question-nav bookkeeping-question-nav"><a
                 href="#processing-group-1">【１】筆記試験（CBT方式・問１～25）</a><a
@@ -168,8 +181,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </table>
               </div>
             </details>
-            <p class="explanation-text">実技試験の関数式・完成値は、<a class="text-link" href="#processing-group-2">【２】実技試験の設問別解説</a>に掲載しています。</p>
-            
+            <p class="explanation-text">実技試験の関数式・完成値は、<a class="text-link"
+                href="#processing-group-2">【２】実技試験の設問別解説</a>に掲載しています。</p>
+
             <h2 id="explanations">設問別解説</h2>
             <section class="question-section reveal" id="processing-group-1">
 
@@ -270,7 +284,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <p>例　255.255.255.192</p>
                 <p>　１．30　　２．32　　３．62　　４．64</p>
               </blockquote>
-              <p class="explanation-text">255.255.255.192を２進数で表すと、11111111.11111111.11111111.11000000 となる。１が26ビット、０が６ビットなので、ホスト部の組み合わせは２⁶＝64通り。通常のIPv4サブネットでは、ホスト部がすべて０のネットワークアドレスと、すべて１のブロードキャストアドレスはホストに割り当てない。
+              <p class="explanation-text">255.255.255.192を２進数で表すと、11111111.11111111.11111111.11000000
+                となる。１が26ビット、０が６ビットなので、ホスト部の組み合わせは２⁶＝64通り。通常のIPv4サブネットでは、ホスト部がすべて０のネットワークアドレスと、すべて１のブロードキャストアドレスはホストに割り当てない。
               </p>
               <p class="explanation-text">１．30台はホスト部が５ビットの場合の割当可能数（２^5−２）であり、本問のホスト部は６ビットである。<br>
                 ２．32通りは５ビットの組み合わせ数（２^5）であり、本問の組み合わせ数ではない。<br>
@@ -848,7 +863,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=29"
                     rel="noopener noreferrer" target="_blank">公式PDF・冊子27ページの図表を確認する</a></p>
                 <p>
-                  　１．=B3*(1+B5)^A6  <br>
+                  　１．=B3*(1+B5)^A6 <br>
                   　２．=$B$3*(1+B$5)^$A6<br>
                   　３．=$B$3*(1+$B5)^A$6<br>
                   　４．=$B$3*(1+$B$5)^$A$6
@@ -860,7 +875,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 ４．すべての参照が固定されるため、コピーしても利率や年数が変化しない。</p>
               <p class="explanation-text">
                 複利計算の式は「初期投資額×(１＋利率)<sup>年数</sup>」。B6から右・下へコピーするため、初期投資額は絶対参照、利率と年数は複合参照を使用する。したがって、選択肢２が適切である。例えばC7にコピーすると
-                <code>=$B$3*(1+C$5)^$A7</code> となる。</p>
+                <code>=$B$3*(1+C$5)^$A7</code> となる。
+              </p>
               <div class="answer-red-bold-underline">Ａ．２</div>
               <div class="content-title-orange">問21</div>
               <blockquote class="official-question__body">
@@ -1473,7 +1489,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <div class="content-title-orange">２．８月の分類別売上数量</div>
               <p class="explanation-text">資料からC19に3,927、C20に3,315を入力する。D15には、分類名から目標数を検索して実績数を割る式を設定する。</p>
               <div class="explanation-box-green" style="overflow-wrap:anywhere;">
-                <code>=C15/VLOOKUP(B15,$B$6:$H$11,7,FALSE)</code></div>
+                <code>=C15/VLOOKUP(B15,$B$6:$H$11,7,FALSE)</code>
+              </div>
               <p class="explanation-text">
                 分類名を完全一致で検索し、第７列（H列）の８月目標数を取得する。参照表は絶対参照にして、20行目までコピーする。パーセント表示・小数１桁を設定した後、B15:D20全体をD列の降順に並べ替える。分類名と実績数の対応が崩れないように、D列だけを並べ替えない。
               </p>
@@ -1636,7 +1653,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </svg>
     <span>上へ</span>
   </button>
-  <div data-include="footer" data-zns-exam="information-business"></div>
+  <div data-include="footer" data-footer-variant="exam"></div>
   <script>
     (() => {
       const topButton = document.getElementById('pageTopButton');

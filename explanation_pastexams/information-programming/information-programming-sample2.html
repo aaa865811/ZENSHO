@@ -3,17 +3,21 @@
 <html lang="ja">
 
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5X68PJ98');</script>
-<!-- End Google Tag Manager -->
+  <!-- Google Tag Manager -->
+  <script>(function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-5X68PJ98');</script>
+  <!-- End Google Tag Manager -->
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <meta content="プログラミング サンプル問題 第２版の解説（PBT方式・本試験形式35問、参考問題12問）。令和８年３月公表。" name="description">
   <title>プログラミング サンプル問題 第２版 解説</title>
+  <link rel="icon" href="../../img/favicon.png">
   <link href="../../css/site.css" rel="stylesheet">
   <link href="../../css/header.css" rel="stylesheet">
   <link href="../../css/next-step.css" rel="stylesheet">
@@ -24,10 +28,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </head>
 
 <body class="page-wrapper exam-learning-page bookkeeping-learning-page exam-sample-page" id="top">
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5X68PJ98"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5X68PJ98" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
   <div data-include="header"></div>
   <div id="root">
     <div class="app-container">
@@ -42,9 +46,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <section class="page exam-learning-layout">
           <main class="exam-main main-content">
             <div class="source-box">
-              <p class="explanation-text">出典：全国商業高等学校協会『情報処理検定試験 新科目 サンプル問題 第２版』（令和８年３月）、冊子53～67ページ。原本および図表は<a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=55" rel="noopener noreferrer" target="_blank">公式PDF</a>を参照してください。本試験形式の公式審査基準は冊子64ページです。第５問のマクロ言語・Python・Javaは同じ処理内容なので、共通の解説に言語別の注意を加えています。問題と正答が一致しない箇所は明示しています。</p>
+              <p class="explanation-text">出典：全国商業高等学校協会『情報処理検定試験 新科目 サンプル問題 第２版』（令和８年３月）、冊子53～67ページ。原本および図表は<a
+                  class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=55"
+                  rel="noopener noreferrer"
+                  target="_blank">公式PDF</a>を参照してください。本試験形式の公式審査基準は冊子64ページです。第５問のマクロ言語・Python・Javaは同じ処理内容なので、共通の解説に言語別の注意を加えています。問題と正答が一致しない箇所は明示しています。
+              </p>
               <p class="source-note">本記事は全商協会による公式解説ではありません。</p>
             </div>
+
+            <section aria-labelledby="legend-title" class="legend-section reveal">
+              <h2 id="legend-title">PDF版のダウンロードは<a class="text-link" href="./information-programming-sample2.pdf"
+                  rel="noopener noreferrer" target="_blank">こちら</a></h2>
+              <p class="legend-intro">学校の授業で使用するなど、紙媒体での解説が必要な方は、こちらをお使いください。</p>
+            </section>
+
+            <div class="zns-next" data-zns-exam="information-business"></div>
+
             <h2 id="question-list">設問一覧</h2>
             <nav aria-label="設問へのリンク" class="question-nav bookkeeping-question-nav">
               <a href="#programming-group-2">【１】用語選択（冊子53ページ）</a>
@@ -319,34 +336,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <p>次の説明文に最も適した答えを解答群から選び、記号で答えなさい。</p>
                 <p>解答群</p>
                 <p>ア．打ち切り誤差<br>
-イ．オブジェクト指向<br>
-ウ．多重プログラミング<br>
-エ．タスク<br>
-オ．全加算器<br>
-カ．ストライピング<br>
-キ．半加算器<br>
-ク．コーディング<br>
-ケ．丸め誤差<br>
-コ．命令サイクル</p>
+                  イ．オブジェクト指向<br>
+                  ウ．多重プログラミング<br>
+                  エ．タスク<br>
+                  オ．全加算器<br>
+                  カ．ストライピング<br>
+                  キ．半加算器<br>
+                  ク．コーディング<br>
+                  ケ．丸め誤差<br>
+                  コ．命令サイクル</p>
               </blockquote>
               <p class="explanation-text">解答群の各用語<br>
-ア．打ち切り誤差：計算を途中で終了したことによる誤差。<br>
-イ．オブジェクト指向：データと処理をまとめたオブジェクトを組み合わせる考え方。<br>
-ウ．多重プログラミング：複数のプログラムを切り替えて実行する方式。<br>
-エ．タスク：処理の単位。<br>
-オ．全加算器：下位桁からの繰り上がりを含めた３入力の加算回路。<br>
-カ．ストライピング：データを複数の記憶装置に分散して記録する技術。<br>
-キ．半加算器：２個の１ビット入力の和と桁上がりを求める回路。<br>
-ク．コーディング：プログラムをソースコードとして記述する作業。<br>
-ケ．丸め誤差：表現できる桁数に合わせて丸めることで生じる誤差。<br>
-コ．命令サイクル：命令の取り出し・解読・実行の一連の動作。</p>
+                ア．打ち切り誤差：計算を途中で終了したことによる誤差。<br>
+                イ．オブジェクト指向：データと処理をまとめたオブジェクトを組み合わせる考え方。<br>
+                ウ．多重プログラミング：複数のプログラムを切り替えて実行する方式。<br>
+                エ．タスク：処理の単位。<br>
+                オ．全加算器：下位桁からの繰り上がりを含めた３入力の加算回路。<br>
+                カ．ストライピング：データを複数の記憶装置に分散して記録する技術。<br>
+                キ．半加算器：２個の１ビット入力の和と桁上がりを求める回路。<br>
+                ク．コーディング：プログラムをソースコードとして記述する作業。<br>
+                ケ．丸め誤差：表現できる桁数に合わせて丸めることで生じる誤差。<br>
+                コ．命令サイクル：命令の取り出し・解読・実行の一連の動作。</p>
               <div class="content-title-orange">１．</div>
               <blockquote class="official-question__body">
                 <p>プログラミング言語を使って、コンピュータに実行させたい命令や処理を文法などにしたがって記述すること。</p>
               </blockquote>
               <p class="explanation-text">
                 コーディングは、プログラミング言語の文法に従って命令や処理をソースコードとして記述する作業である。オブジェクト指向はデータと処理をオブジェクトとしてまとめ、組み合わせてシステムを作る考え方であり、コードを書く作業そのものを指すわけではない。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．ク．コーディング</div>
               <div class="content-title-orange">２．</div>
               <blockquote class="official-question__body">
@@ -354,7 +371,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </blockquote>
               <p class="explanation-text">
                 打ち切り誤差は、無限に続く計算などを有限回で終了したことによって発生する誤差である。例えば無限級数を途中まで計算して近似値を求める場合に生じる。丸め誤差は、表現できる桁数に合わせて値を丸めることによって発生する。「途中でとりやめる」が判断の決め手となる。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．ア．打ち切り誤差</div>
               <div class="content-title-orange">３．</div>
               <blockquote class="official-question__body">
@@ -362,7 +379,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </blockquote>
               <p class="explanation-text">
                 半加算器は２個の１ビット入力の和と桁上がりを求める回路である。全加算器は、それに下位桁からの桁上がりを加えた３個の入力を扱う。複数桁の２進数の加算には下位桁からの桁上がりを考慮する必要があるため、全加算器を用いる。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．オ．全加算器</div>
               <div class="content-title-orange">４．</div>
               <blockquote class="official-question__body">
@@ -370,7 +387,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </blockquote>
               <p class="explanation-text">
                 CPUが主記憶装置等から命令を取り出す（フェッチ）、命令の意味を解読する（デコード）、処理を実行する（エグゼキュート）という一連の動作を命令サイクルという。CPUはこの動作を繰り返してプログラムを実行する。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．コ．命令サイクル</div>
               <div class="content-title-orange">５．</div>
               <blockquote class="official-question__body">
@@ -378,7 +395,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </blockquote>
               <p class="explanation-text">
                 複数のプログラムを主記憶装置に置き、入出力待ちなどの状況に応じてCPUで実行するプログラムを切り替える方式を多重プログラミングという。CPUの空き時間を減らし、効率よく処理を進める。タスクは処理の単位であり、ストライピングはデータを複数の記憶装置に分散して記録する技術である。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．ウ．多重プログラミング</div>
             </section>
             <section class="question-section reveal" id="programming-group-3">
@@ -389,33 +406,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <p>次のＡ群の語句に最も関係の深い説明文をＢ群から選び、記号で答えなさい。</p>
                 <p>＜Ａ群＞</p>
                 <p>１．木構造<br>
-２．アジャイルモデル<br>
-３．フェールセーフ<br>
-４．文法エラー<br>
-５．間接アドレス指定方式</p>
+                  ２．アジャイルモデル<br>
+                  ３．フェールセーフ<br>
+                  ４．文法エラー<br>
+                  ５．間接アドレス指定方式</p>
                 <p>＜Ｂ群＞</p>
                 <p>ア．構文規則や記述規則などに反して、プログラムを記述したときに発生するエラー。<br>
-イ．データの集合を、木の枝分かれのように、階層的な関係で表現したデータ構造。例えば、パソコンのフォルダ構成や、組織図などがある。<br>
-ウ．システムの処理の流れを時系列で分かりやすく可視化するため、複数のオブジェクトが、どのような順番でメッセージをやり取りするかを、時間軸に沿って表した図。（シーケンス図）<br>
-エ．悪意のあるプログラムの解析や、他社製品の技術調査などの目的とし、完成した製品やプログラムを分解して、元の設計やしくみを分析・解明すること。（リバースエンジニアリング）<br>
-オ．コンピュータがメモリからデータを取り出す際の方法の一つで、命令にデータの入っている場所を直接書き込む方式のこと。（直接アドレス指定方式）<br>
-カ．信号機システムにおいて、障害が発生した際、信号機をすべて赤信号に変えるというように、機械やシステムの故障や誤作動を想定し、障害発生時における安全を第一優先に考えた設計思想。<br>
-キ．ソフトウェア開発の方法論の一つで、開発の全工程を短期間で何度も繰り返すことで、変化に素早く対応しながらソフトウェアを作り上げていく手法。<br>
-ク．複数のデータ項目を処理した後に、その合計値を使って、データの入力や計算に間違いがないかを確認すること。（トータルチェック）<br>
-ケ．人間が操作する以上、操作ミスは必ずあることと想定し、誤った操作をできないようにするなど対策をして、システム全体に致命的な障害が起こらないようにする設計思想。（フールプルーフ）<br>
-コ．コンピュータがメモリからデータを取り出す際の方法の一つで、命令に書かれたアドレスが、データが格納されている場所そのものではなく、データのアドレスが書かれた場所を示す方式。</p>
+                  イ．データの集合を、木の枝分かれのように、階層的な関係で表現したデータ構造。例えば、パソコンのフォルダ構成や、組織図などがある。<br>
+                  ウ．システムの処理の流れを時系列で分かりやすく可視化するため、複数のオブジェクトが、どのような順番でメッセージをやり取りするかを、時間軸に沿って表した図。<br>
+                  エ．悪意のあるプログラムの解析や、他社製品の技術調査などの目的とし、完成した製品やプログラムを分解して、元の設計やしくみを分析・解明すること。<br>
+                  オ．コンピュータがメモリからデータを取り出す際の方法の一つで、命令にデータの入っている場所を直接書き込む方式のこと。<br>
+                  カ．信号機システムにおいて、障害が発生した際、信号機をすべて赤信号に変えるというように、機械やシステムの故障や誤作動を想定し、障害発生時における安全を第一優先に考えた設計思想。<br>
+                  キ．ソフトウェア開発の方法論の一つで、開発の全工程を短期間で何度も繰り返すことで、変化に素早く対応しながらソフトウェアを作り上げていく手法。<br>
+                  ク．複数のデータ項目を処理した後に、その合計値を使って、データの入力や計算に間違いがないかを確認すること。<br>
+                  ケ．人間が操作する以上、操作ミスは必ずあることと想定し、誤った操作をできないようにするなど対策をして、システム全体に致命的な障害が起こらないようにする設計思想。<br>
+                  コ．コンピュータがメモリからデータを取り出す際の方法の一つで、命令に書かれたアドレスが、データが格納されている場所そのものではなく、データのアドレスが書かれた場所を示す方式。</p>
               </blockquote>
               <p class="explanation-text">Ｂ群の各説明に対応する用語<br>
-ア．文法エラー（構文規則違反）<br>
-イ．木構造（階層的なデータ構造）<br>
-ウ．シーケンス図（時系列のやり取り）<br>
-エ．リバースエンジニアリング（完成品の分析）<br>
-オ．直接アドレス指定方式（データの場所を直接指定）<br>
-カ．フェールセーフ（障害時に安全側へ移行）<br>
-キ．アジャイルモデル（短期間で開発を反復）<br>
-ク．トータルチェック（合計値による検査）<br>
-ケ．フールプルーフ（誤操作の防止）<br>
-コ．間接アドレス指定方式（アドレスを記憶する場所を指定）</p>
+                ア．文法エラー（構文規則違反）<br>
+                イ．木構造（階層的なデータ構造）<br>
+                ウ．シーケンス図（時系列のやり取り）<br>
+                エ．リバースエンジニアリング（完成品の分析）<br>
+                オ．直接アドレス指定方式（データの場所を直接指定）<br>
+                カ．フェールセーフ（障害時に安全側へ移行）<br>
+                キ．アジャイルモデル（短期間で開発を反復）<br>
+                ク．トータルチェック（合計値による検査）<br>
+                ケ．フールプルーフ（誤操作の防止）<br>
+                コ．間接アドレス指定方式（アドレスを記憶する場所を指定）</p>
               <div class="content-title-orange">１．</div>
               <blockquote class="official-question__body">
                 <p>木構造</p>
@@ -443,7 +460,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </blockquote>
               <p class="explanation-text">
                 プログラミング言語の文法や構文規則に違反したときに発生するエラーを文法エラー（シンタックスエラー）という。例えば括弧の閉じ忘れや命令の記述形式の誤りである。文法が正しくても意図と異なる結果を出す論理エラーとは区別する。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．ア</div>
               <div class="content-title-orange">５．</div>
               <blockquote class="official-question__body">
@@ -451,7 +468,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </blockquote>
               <p class="explanation-text">
                 命令に記述されたアドレスが、データそのものの格納場所ではなく、そのデータのアドレスを記憶している場所を指す方式である。直接アドレス指定方式（オ）は命令がデータの格納場所を直接指す。間接方式では、指定先の内容を参照し、その内容を実効アドレスとしてデータを取り出す。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．コ</div>
             </section>
             <section class="question-section reveal" id="programming-group-4">
@@ -465,19 +482,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <blockquote class="official-question__body">
                 <p>ある正の整数を２進数でレジスタに格納する。この２進数を左に３ビット算術シフトすると、元の数値の何倍になるか。ただし、オーバーフローはおこらないものとする。</p>
                 <p>ア．８倍<br>
-イ．10倍<br>
-ウ．16倍</p>
+                  イ．10倍<br>
+                  ウ．16倍</p>
               </blockquote>
               <p class="explanation-text">ア．８倍は２の３乗であり、３ビット左シフトに対応する。<br>
-イ．10倍は２の整数乗ではない。<br>
-ウ．16倍は２の４乗であり、４ビット左シフトに対応する。</p>
+                イ．10倍は２の整数乗ではない。<br>
+                ウ．16倍は２の４乗であり、４ビット左シフトに対応する。</p>
               <p class="explanation-text">
                 正の整数の２進表現を左へ１ビットシフトすると値は２倍になる。オーバーフローが発生しない条件で左へ３ビット移動すると、２×２×２＝２³＝８倍となる。右シフトとは逆の変化になる。</p>
               <div class="answer-red-bold-underline">Ａ．ア．８倍</div>
               <div class="content-title-orange">２．</div>
               <blockquote class="official-question__body">
                 <p>次の図のように複数の楕円形から雲のような図形を作成する際の論理演算は何か。</p>
-                <svg aria-label="複数の楕円から図形を作る例（模式図）" font-family="inherit" font-size="14" height="165" role="img" style="max-width:100%;height:auto" viewBox="0 0 440 165" width="440" xmlns="http://www.w3.org/2000/svg">
+                <svg aria-label="複数の楕円から図形を作る例（模式図）" font-family="inherit" font-size="14" height="165" role="img"
+                  style="max-width:100%;height:auto" viewBox="0 0 440 165" width="440"
+                  xmlns="http://www.w3.org/2000/svg">
                   <title>複数の楕円から図形を作る例（模式図）</title>
                   <g fill="none" stroke="currentColor" stroke-width="1.5">
                     <ellipse cx="65" cy="77" rx="54" ry="32"></ellipse>
@@ -490,32 +509,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <ellipse cx="105" cy="60" rx="40" ry="42"></ellipse>
                     <ellipse cx="144" cy="79" rx="50" ry="30"></ellipse>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="105" y="140">複数の楕円</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="345" y="140">作成された図形</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="105"
+                    y="140">複数の楕円</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="345"
+                    y="140">作成された図形</text>
                 </svg>
-                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=56" rel="noopener noreferrer" target="_blank">公式PDFの図表を確認する（冊子54ページ）</a></p>
+                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=56"
+                    rel="noopener noreferrer" target="_blank">公式PDFの図表を確認する（冊子54ページ）</a></p>
                 <p>ア．論理積<br>
-イ．排他的論理和<br>
-ウ．論理和</p>
+                  イ．排他的論理和<br>
+                  ウ．論理和</p>
               </blockquote>
               <p class="explanation-text">ア．論理積（AND）は重なり合う共通部分を残す。<br>
-イ．排他的論理和（XOR）は一方のみに属する部分を残し、重なる部分は残さない。<br>
-ウ．論理和（OR）は少なくとも一つの図形に含まれる部分をすべて残す。</p>
+                イ．排他的論理和（XOR）は一方のみに属する部分を残し、重なる部分は残さない。<br>
+                ウ．論理和（OR）は少なくとも一つの図形に含まれる部分をすべて残す。</p>
               <p class="explanation-text">
                 複数の図形の少なくとも一つに含まれる領域をすべて残す演算は論理和（OR）である。雲のように複数の楕円を結合して全体を残すため、論理和が適切である。論理積（AND）は共通部分のみ、排他的論理和（XOR）は一方のみに属する領域を残すので、重なった領域が消える。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．ウ．論理和</div>
               <div class="content-title-orange">３．</div>
               <blockquote class="official-question__body">
-                <p>コンピュータのデータ構造にスタックがある。「Push」はスタックにデータを入れ、「Pop」はスタックからデータを取り出す操作とする。次の操作をしたとき、最後に取り出されるデータは何か。なお、Push5は数値５をスタックに入れる操作のことである。</p>
+                <p>
+                  コンピュータのデータ構造にスタックがある。「Push」はスタックにデータを入れ、「Pop」はスタックからデータを取り出す操作とする。次の操作をしたとき、最後に取り出されるデータは何か。なお、Push5は数値５をスタックに入れる操作のことである。
+                </p>
                 <p>操作：Push5 → Push3 → Pop → Push8 → Pop</p>
                 <p>ア．３<br>
-イ．８<br>
-ウ．16</p>
+                  イ．８<br>
+                  ウ．16</p>
               </blockquote>
               <p class="explanation-text">ア．３は最初のPopで取り出す値である。<br>
-イ．８は２回目のPopで取り出す値である。<br>
-ウ．16は格納されるデータに含まれていない。</p>
+                イ．８は２回目のPopで取り出す値である。<br>
+                ウ．16は格納されるデータに含まれていない。</p>
               <p class="explanation-text">スタックは後入れ先出し（LIFO：Last In, First
                 Out）のデータ構造である。最後に格納した要素から先に取り出す。下から上の順にスタックの状態を追う。</p>
               <div aria-label="表（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0">
@@ -562,19 +586,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <blockquote class="official-question__body">
                 <p>デュアルシステムとミラーリングの違いとして正しいものはどれか。</p>
                 <p>ア．デュアルシステムとミラーリングは同じ意味である<br>
-イ．デュアルシステムは信頼化設計におけるシステム構成のことで、ミラーリングは、データの安全性を高める技術のことである。<br>
-ウ．デュアルシステムはデータの安全性を高める技術のことで、ミラーリングは信頼化設計におけるシステム構成のことである。</p>
+                  イ．デュアルシステムは信頼化設計におけるシステム構成のことで、ミラーリングは、データの安全性を高める技術のことである。<br>
+                  ウ．デュアルシステムはデータの安全性を高める技術のことで、ミラーリングは信頼化設計におけるシステム構成のことである。</p>
               </blockquote>
               <p class="explanation-text">ア．システム構成とデータ記録の技術は異なる。<br>
-イ．デュアルシステムはシステム構成、ミラーリングはデータ記録の冗長化技術である。<br>
-ウ．両者の説明が逆である。</p>
+                イ．デュアルシステムはシステム構成、ミラーリングはデータ記録の冗長化技術である。<br>
+                ウ．両者の説明が逆である。</p>
               <p class="explanation-text">
                 デュアルシステムは２系統で同じ処理を行い、処理結果を照合するなどして信頼性を高めるシステム構成である。ミラーリングは同一のデータを複数の記憶装置に記録する技術で、例えばRAID1に用いられる。システム処理の冗長化とデータ記録の冗長化を区別する。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．イ</div>
               <div class="content-title-orange">５．</div>
               <blockquote class="official-question__body">
-                <p>あるコンピュータシステムの平均故障間隔は2,000時間で平均修復時間は125時間であった。このコンピュータシステムの平均故障間隔、平均修復時間がともに20%改善したとすると、稼働率は何%となるか。</p>
+                <p>あるコンピュータシステムの平均故障間隔は2,000時間で平均修復時間は125時間であった。このコンピュータシステムの平均故障間隔、平均修復時間がともに20%改善したとすると、稼働率は何%となるか。
+                </p>
               </blockquote>
               <p class="explanation-text">稼働率は MTBF÷(MTBF＋MTTR)
                 で求める。平均故障間隔（MTBF）の改善は故障間の稼働時間の増加、平均修復時間（MTTR）の改善は修復時間の短縮を意味する。</p>
@@ -590,94 +615,115 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </div>
               <blockquote class="official-question__body">
                 <p>流れ図にしたがって処理するとき、⑴～⑸を答えなさい。なお、入力する n の値は２以上の整数とする。</p>
-                <svg aria-label="第４問の流れ図（原本をもとに再現）" font-family="inherit" font-size="14" height="875" role="img" style="max-width:100%;height:auto" viewBox="0 0 440 875" width="440" xmlns="http://www.w3.org/2000/svg">
+                <svg aria-label="第４問の流れ図（原本をもとに再現）" font-family="inherit" font-size="14" height="875" role="img"
+                  style="max-width:100%;height:auto" viewBox="0 0 440 875" width="440"
+                  xmlns="http://www.w3.org/2000/svg">
                   <title>第４問の流れ図（原本をもとに再現）</title>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" rx="21" width="300" x="50.0" y="12"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="33.0">はじめ</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="33.0">はじめ</text>
                   <path d="M200 54 V69" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="69"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="90.0">１ → a</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="90.0">１ → a</text>
                   <path d="M200 111 V126" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="126"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="147.0">１ → b</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="147.0">１ → b</text>
                   <path d="M200 168 V183" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="183"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="204.0">０ → c</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="204.0">０ → c</text>
                   <path d="M200 225 V240" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M64.0 240 H336.0 L350.0 254 V282 H50.0 V254 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="252.5">ループ</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="269.5">b ＜ 100 の間</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="252.5">ループ</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="269.5">b ＜ 100 の間</text>
                   <path d="M200 282 V297" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="297"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="318.0">a ＋ n → a</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="318.0">a ＋ n → a</text>
                   <path d="M200 339 V354" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="354"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="375.0">b ＋ a → b</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="375.0">b ＋ a → b</text>
                   <path d="M200 396 V411" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="66.0,411 350.0,411 334.0,453 50.0,453"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="432.0">b を出力する（ア）</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="432.0">b を出力する（ア）</text>
                   <path d="M200 453 V468" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="468"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="489.0">b ÷ 2 → e（小数点以下切り捨て）</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="489.0">b ÷ 2 → e（小数点以下切り捨て）</text>
                   <path d="M200 510 V525" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="525"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="546.0">b − e × 2 → f</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="546.0">b − e × 2 → f</text>
                   <path d="M200 567 V582" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="200,582 350.0,603.0 200,624 50.0,603.0"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="603.0">f ＝ 0</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="603.0">f ＝ 0</text>
                   <path d="M200 624 V639" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="639"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="660.0">c ＋ b → c</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="660.0">c ＋ b → c</text>
                   <path d="M200 681 V696" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M50.0 696 H350.0 V724 L336.0 738 H64.0 L50.0 724 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="717.0">ループ</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="717.0">ループ</text>
                   <path d="M200 738 V753" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="66.0,753 350.0,753 334.0,795 50.0,795"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="774.0">c を出力する（イ）</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="774.0">c を出力する（イ）</text>
                   <path d="M200 795 V810" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" rx="21" width="300" x="50.0" y="810"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="831.0">おわり</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="831.0">おわり</text>
                   <path d="M350.0 603.0 H400 V688 H200" fill="none" stroke="currentColor" stroke-width="1.2"></path>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="368.0" y="595.0">NO</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="220" y="631">YES</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="368.0"
+                    y="595.0">NO</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="220"
+                    y="631">YES</text>
                 </svg>
-                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=57" rel="noopener noreferrer" target="_blank">公式PDFの流れ図を確認する（冊子55ページ）</a></p>
+                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=57"
+                    rel="noopener noreferrer" target="_blank">公式PDFの流れ図を確認する（冊子55ページ）</a></p>
               </blockquote>
               <section aria-label="一般的な解法" class="general-method">
                 <h4>一般的な解法</h4>
                 <p class="explanation-text">
                   初期値はa＝１、b＝１、c＝０。ループの開始時にb&lt;100かを判定し、条件を満たす場合にaへnを加え、さらにbへ更新後のaを加える。bを出力してから、e＝INT(b÷２)、f＝b−e×２を求める。fは２で割った余りなので、f＝０ならbは偶数である。偶数のときだけcに加算する。
-                  </p>
+                </p>
                 <p class="explanation-text">ループ条件は更新前のbで判定するため、処理中にbが100以上になった回も出力・集計される。</p>
               </section>
               <div class="content-title-orange">⑴</div>
@@ -829,12 +875,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <blockquote class="official-question__body">
                 <p>流れ図の処理について説明した文のうち、正しいものはどれかア、イ、ウの中から選び、記号で答えなさい。</p>
                 <p>ア．（イ）で出力される c の値は、（ア）で出力された b の偶数の和である。<br>
-イ．（イ）で出力される c の値は、（ア）で出力された b の奇数の和である。<br>
-ウ．（ア）で出力される b の値は、必ず偶数である。</p>
+                  イ．（イ）で出力される c の値は、（ア）で出力された b の奇数の和である。<br>
+                  ウ．（ア）で出力される b の値は、必ず偶数である。</p>
               </blockquote>
               <p class="explanation-text">ア．f＝０の場合のみbをcに加えるため、偶数の和となる。<br>
-イ．奇数の場合はcに加算されない。<br>
-ウ．偶数か奇数かを判定する前にbを出力するため、奇数も出力される。</p>
+                イ．奇数の場合はcに加算されない。<br>
+                ウ．偶数か奇数かを判定する前にbを出力するため、奇数も出力される。</p>
               <p class="explanation-text">
                 fはbを２で割った余りである。f＝０のときだけcにbを加算するので、cは（ア）で出力されたbのうち偶数の合計となる。bには奇数も含まれ、奇数の合計を求める処理ではない。</p>
               <div class="answer-red-bold-underline">Ａ．ア</div>
@@ -868,7 +914,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     MsgBox Gokei
     MsgBox Heikin
 End Sub</code></pre>
-                  <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=58" rel="noopener noreferrer" target="_blank">公式PDFのプログラムを確認する（冊子56ページ）</a></p>
+                  <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=58"
+                      rel="noopener noreferrer" target="_blank">公式PDFのプログラムを確認する（冊子56ページ）</a></p>
                 </details>
                 <details class="official-question">
                   <summary class="official-question__header">Pythonによる問題</summary>
@@ -883,7 +930,8 @@ End Sub</code></pre>
         Heikin = Gokei / Ken
         print(Gokei)
         print(Heikin)</code></pre>
-                  <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=59" rel="noopener noreferrer" target="_blank">公式PDFのプログラムを確認する（冊子57ページ）</a></p>
+                  <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=59"
+                      rel="noopener noreferrer" target="_blank">公式PDFのプログラムを確認する（冊子57ページ）</a></p>
                 </details>
                 <details class="official-question">
                   <summary class="official-question__header">Javaによる問題</summary>
@@ -908,26 +956,27 @@ public class Program1 {
         System.out.println(Heikin);
     }
 }</code></pre>
-                  <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=60" rel="noopener noreferrer" target="_blank">公式PDFのプログラムを確認する（冊子58ページ）</a></p>
+                  <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=60"
+                      rel="noopener noreferrer" target="_blank">公式PDFのプログラムを確認する（冊子58ページ）</a></p>
                 </details>
                 <p>解答群</p>
                 <p>ア．Heikin<br>
-イ．Ken<br>
-ウ．1<br>
-エ．Atai</p>
+                  イ．Ken<br>
+                  ウ．1<br>
+                  エ．Atai</p>
               </blockquote>
               <p class="explanation-text">解答群の各選択肢<br>
-ア．Heikin：平均値を保持する変数。<br>
-イ．Ken：読み込んだデータの件数を保持する変数。<br>
-ウ．１：１件読み込むたびに件数に加える値。<br>
-エ．Atai：今回読み込んだ数値を保持する変数。</p>
+                ア．Heikin：平均値を保持する変数。<br>
+                イ．Ken：読み込んだデータの件数を保持する変数。<br>
+                ウ．１：１件読み込むたびに件数に加える値。<br>
+                エ．Atai：今回読み込んだ数値を保持する変数。</p>
               <div class="content-title-orange">⑴</div>
               <p class="explanation-text">Ataiには今回読み込んだ数値が格納される。Gokeiはこれまでの合計を記憶しているため、今回のAtaiを加える。</p>
               <div class="explanation-box-green" style="overflow-wrap:anywhere;">
                 <code>Gokei = Gokei + Atai</code>
               </div>
               <p class="explanation-text">例えば10、20、30を順に読むと、Gokeiは０→10→30→60と変化する。平均を求める前に合計を保持するので、KenやHeikinを加えてはいけない。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．エ．Atai</div>
               <div class="content-title-orange">⑵</div>
               <p class="explanation-text">
@@ -963,7 +1012,8 @@ public class Program1 {
     MsgBox MinSu
     MsgBox MinCode
 End Sub</code></pre>
-                  <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=58" rel="noopener noreferrer" target="_blank">公式PDFのプログラムを確認する（冊子56ページ）</a></p>
+                  <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=58"
+                      rel="noopener noreferrer" target="_blank">公式PDFのプログラムを確認する（冊子56ページ）</a></p>
                 </details>
                 <details class="official-question">
                   <summary class="official-question__header">Pythonによる問題</summary>
@@ -981,7 +1031,8 @@ End Sub</code></pre>
                 MinCode += ", " + Code
         print(MinSu)
         print(MinCode)</code></pre>
-                  <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=59" rel="noopener noreferrer" target="_blank">公式PDFのプログラムを確認する（冊子57ページ）</a></p>
+                  <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=59"
+                      rel="noopener noreferrer" target="_blank">公式PDFのプログラムを確認する（冊子57ページ）</a></p>
                 </details>
                 <details class="official-question">
                   <summary class="official-question__header">Javaによる問題</summary>
@@ -1010,32 +1061,33 @@ public class Program2 {
         System.out.println(MinCode);
     }
 }</code></pre>
-                  <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=60" rel="noopener noreferrer" target="_blank">公式PDFのプログラムを確認する（冊子58ページ）</a></p>
+                  <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=60"
+                      rel="noopener noreferrer" target="_blank">公式PDFのプログラムを確認する（冊子58ページ）</a></p>
                 </details>
                 <p>解答群</p>
                 <p>ア．Su &lt; MinSu<br>
-イ．MinCode = Code<br>
-ウ．Code = MinCode<br>
-エ．0<br>
-オ．Su &gt; MinSu<br>
-カ．999</p>
+                  イ．MinCode = Code<br>
+                  ウ．Code = MinCode<br>
+                  エ．0<br>
+                  オ．Su &gt; MinSu<br>
+                  カ．999</p>
               </blockquote>
               <p class="explanation-text">解答群の各選択肢<br>
-ア．Su &lt; MinSu：今回の値が現在の最小値より小さいかを判定する。<br>
-イ．MinCode = Code：今回のコードを最小値のコードへ代入する。<br>
-ウ．Code = MinCode：代入の向きが逆である。<br>
-エ．０：初期値の候補だが、正のデータを読み込んでも最小値を更新できない。<br>
-オ．Su &gt; MinSu：今回の値が現在の最小値より大きいかを判定する。<br>
-カ．999：十分大きい初期値として用いる数値の候補。</p>
+                ア．Su &lt; MinSu：今回の値が現在の最小値より小さいかを判定する。<br>
+                イ．MinCode = Code：今回のコードを最小値のコードへ代入する。<br>
+                ウ．Code = MinCode：代入の向きが逆である。<br>
+                エ．０：初期値の候補だが、正のデータを読み込んでも最小値を更新できない。<br>
+                オ．Su &gt; MinSu：今回の値が現在の最小値より大きいかを判定する。<br>
+                カ．999：十分大きい初期値として用いる数値の候補。</p>
               <div class="content-title-orange">⑴</div>
               <p class="explanation-text">
                 最小値を求める処理では、最初に十分大きい値をMinSuに設定する。そうすると、それより小さな値が読み込まれたとき、MinSuを実際のデータで更新できる。解答群にある数値のうち、その意図に適するのは999である。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">問題文・選択肢に基づく解答：カ．999</div>
               <div class="answer-red-bold-underline">公式審査基準（冊子64ページ）：オ</div>
               <aside aria-label="注意・補足" class="exam-tip">注意：オは <code>Su &gt; MinSu</code>
                 という比較式であり、最小値の初期化に適する数値ではない。３言語の設問すべてで選択肢は同じである。なお、実際のプログラムでは全入力値が999未満であることが保証されていないため、最初のデータで初期化するか、データ型の十分大きい値を使用する方が堅牢である。
-                </aside>
+              </aside>
               <div class="content-title-orange">⑵</div>
               <p class="explanation-text">
                 新しい入力値Suが現在の最小値MinSuより小さければ、より小さい値が見つかったことになる。そのときだけMinSuをSuに更新するため、<code>Su &lt; MinSu</code>
@@ -1157,8 +1209,9 @@ public class Program2 {
                   </table>
                 </div>
                 <p>処理条件<br>
-１．第１図の店舗番号は１（日本橋店）～14（堺店）であり、商品番号は１（生ウインナー３点セット）～21（放牧豚のハム８種詰め合わせ）である。<br>
-２．次の各配列にデータを記憶する。配列Tmeiに店舗名を、配列Smeiに商品名を、配列Tankaに単価を記憶する。なお、Tmeiの添字は店舗番号と、SmeiとTankaの添字は商品番号と対応している。</p>
+                  １．第１図の店舗番号は１（日本橋店）～14（堺店）であり、商品番号は１（生ウインナー３点セット）～21（放牧豚のハム８種詰め合わせ）である。<br>
+                  ２．次の各配列にデータを記憶する。配列Tmeiに店舗名を、配列Smeiに商品名を、配列Tankaに単価を記憶する。なお、Tmeiの添字は店舗番号と、SmeiとTankaの添字は商品番号と対応している。
+                </p>
                 <div aria-label="配列Tmei（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0">
                   <table class="calc-table">
                     <thead>
@@ -1221,7 +1274,8 @@ public class Program2 {
                     </tbody>
                   </table>
                 </div>
-                <p>３．第１図の入力データを読み、次の処理を行う。売上金額を次の計算式で求め、配列Skeiに集計する。なお、Skeiの０行目には店舗名ごとの売上金額合計を、０列目には商品名ごとの売上金額合計を求める。また、Skeiの行方向の添字は商品番号と、列方向の添字は店舗番号と対応している。<br>
+                <p>
+                  ３．第１図の入力データを読み、次の処理を行う。売上金額を次の計算式で求め、配列Skeiに集計する。なお、Skeiの０行目には店舗名ごとの売上金額合計を、０列目には商品名ごとの売上金額合計を求める。また、Skeiの行方向の添字は商品番号と、列方向の添字は店舗番号と対応している。<br>
                   売上金額 ＝ 数量 × 単価</p>
                 <div aria-label="配列Skei（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0">
                   <table class="calc-table">
@@ -1280,9 +1334,9 @@ public class Program2 {
                   </table>
                 </div>
                 <p>４．入力データが終了したら次の処理を行う。<br>
-・店舗名と売上金額合計を第２図のように表示する。<br>
-・Skei(0, 0)に売上金額総計を求め、第２図のように表示する。<br>
-・配列Workを利用して、商品名ごとに売上金額計の降順に並べ替える。なお、売上金額計が同じ場合は、店舗番号の昇順とする。</p>
+                  ・店舗名と売上金額合計を第２図のように表示する。<br>
+                  ・Skei(0, 0)に売上金額総計を求め、第２図のように表示する。<br>
+                  ・配列Workを利用して、商品名ごとに売上金額計の降順に並べ替える。なお、売上金額計が同じ場合は、店舗番号の昇順とする。</p>
                 <div aria-label="配列Work（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0">
                   <table class="calc-table">
                     <thead>
@@ -1308,286 +1362,344 @@ public class Program2 {
                   </table>
                 </div>
                 <p>・商品名を第２図のように表示する。<br>
-・商品ごとに店舗名と店舗名ごとの売上金額計を第２図のように表示する。<br>
-・売上金額合計を第２図のように表示する。<br>
-５．データにエラーはないものとする。</p>
+                  ・商品ごとに店舗名と店舗名ごとの売上金額計を第２図のように表示する。<br>
+                  ・売上金額合計を第２図のように表示する。<br>
+                  ５．データにエラーはないものとする。</p>
                 <p>解答群</p>
                 <p>ア．Tmei(Work(r))，Skei(i，Work(r))<br>
-イ．i → Work(i)<br>
-ウ．Suryo × Tanka(Tban) → Ukin<br>
-エ．Skei(i，Work(p)) ＞ Skei(i，Work(Max))<br>
-オ．Suryo × Tanka(Sban) → Ukin<br>
-カ．Skei(i，Work(p)) ＜ Skei(i，Work(Max))<br>
-キ．Work(Max) → Work(m)<br>
-ク．Tmei(r)，Skei(i，r)<br>
-ケ．Work(m) → Work(Max)<br>
-コ．k → Work(k)</p>
+                  イ．i → Work(i)<br>
+                  ウ．Suryo × Tanka(Tban) → Ukin<br>
+                  エ．Skei(i，Work(p)) ＞ Skei(i，Work(Max))<br>
+                  オ．Suryo × Tanka(Sban) → Ukin<br>
+                  カ．Skei(i，Work(p)) ＜ Skei(i，Work(Max))<br>
+                  キ．Work(Max) → Work(m)<br>
+                  ク．Tmei(r)，Skei(i，r)<br>
+                  ケ．Work(m) → Work(Max)<br>
+                  コ．k → Work(k)</p>
                 <p>＜流れ図＞</p>
-                <svg aria-label="第６問の流れ図（集計・前半）" font-family="inherit" font-size="14" height="932" role="img" style="max-width:100%;height:auto" viewBox="0 0 440 932" width="440" xmlns="http://www.w3.org/2000/svg">
+                <svg aria-label="第６問の流れ図（集計・前半）" font-family="inherit" font-size="14" height="932" role="img"
+                  style="max-width:100%;height:auto" viewBox="0 0 440 932" width="440"
+                  xmlns="http://www.w3.org/2000/svg">
                   <title>第６問の流れ図（集計・前半）</title>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" rx="21" width="300" x="50.0" y="12"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="33.0">はじめ</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="33.0">はじめ</text>
                   <path d="M200 54 V69" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="66.0,69 350.0,69 334.0,111 50.0,111"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="81.5">配列 Tmei、Smei、Tanka に</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="98.5">データを記憶する</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="81.5">配列 Tmei、Smei、Tanka に</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="98.5">データを記憶する</text>
                   <path d="M200 111 V126" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="126"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="147.0">配列 Skei を初期化する</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="147.0">配列 Skei を初期化する</text>
                   <path d="M200 168 V183" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M64.0 183 H336.0 L350.0 197 V225 H50.0 V197 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="195.5">ループ1</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="212.5">データがある間</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="195.5">ループ1</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="212.5">データがある間</text>
                   <path d="M200 225 V240" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="66.0,240 350.0,240 334.0,282 50.0,282"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="261.0">データを読む</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="261.0">データを読む</text>
                   <path d="M200 282 V297" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="297"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="318.0">⑴</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="318.0">⑴</text>
                   <path d="M200 339 V354" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="354"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="366.5">Skei(Sban,Tban)＋Ukin</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="383.5">→ Skei(Sban,Tban)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="366.5">Skei(Sban,Tban)＋Ukin</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="383.5">→ Skei(Sban,Tban)</text>
                   <path d="M200 396 V411" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="411"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="423.5">Skei(0,Tban)＋Ukin</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="440.5">→ Skei(0,Tban)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="423.5">Skei(0,Tban)＋Ukin</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="440.5">→ Skei(0,Tban)</text>
                   <path d="M200 453 V468" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="468"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="480.5">Skei(Sban,0)＋Ukin</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="497.5">→ Skei(Sban,0)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="480.5">Skei(Sban,0)＋Ukin</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="497.5">→ Skei(Sban,0)</text>
                   <path d="M200 510 V525" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M50.0 525 H350.0 V553 L336.0 567 H64.0 L50.0 553 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="546.0">ループ1</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="546.0">ループ1</text>
                   <path d="M200 567 V582" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M64.0 582 H336.0 L350.0 596 V624 H50.0 V596 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="594.5">ループ2</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="611.5">h：1 から 14 まで</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="594.5">ループ2</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="611.5">h：1 から 14 まで</text>
                   <path d="M200 624 V639" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="66.0,639 350.0,639 334.0,681 50.0,681"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="660.0">Tmei(h)、Skei(0,h) を表示</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="660.0">Tmei(h)、Skei(0,h) を表示</text>
                   <path d="M200 681 V696" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="696"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="708.5">Skei(0,0)＋Skei(0,h)</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="725.5">→ Skei(0,0)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="708.5">Skei(0,0)＋Skei(0,h)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="725.5">→ Skei(0,0)</text>
                   <path d="M200 738 V753" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M50.0 753 H350.0 V781 L336.0 795 H64.0 L50.0 781 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="774.0">ループ2</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="774.0">ループ2</text>
                   <path d="M200 795 V810" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="66.0,810 350.0,810 334.0,852 50.0,852"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="831.0">Skei(0,0) を表示</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="831.0">Skei(0,0) を表示</text>
                   <path d="M200 852 V867" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" rx="21" width="300" x="50.0" y="867"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="888.0">A</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="888.0">A</text>
                 </svg>
-                <svg aria-label="第６問の流れ図（並べ替え・後半）" font-family="inherit" font-size="14" height="1331" role="img" style="max-width:100%;height:auto" viewBox="0 0 440 1331" width="440" xmlns="http://www.w3.org/2000/svg">
+                <svg aria-label="第６問の流れ図（並べ替え・後半）" font-family="inherit" font-size="14" height="1331" role="img"
+                  style="max-width:100%;height:auto" viewBox="0 0 440 1331" width="440"
+                  xmlns="http://www.w3.org/2000/svg">
                   <title>第６問の流れ図（並べ替え・後半）</title>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" rx="21" width="300" x="50.0" y="12"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="33.0">A</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="33.0">A</text>
                   <path d="M200 54 V69" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M64.0 69 H336.0 L350.0 83 V111 H50.0 V83 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="81.5">ループ3</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="98.5">i：1 から 21 まで</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="81.5">ループ3</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="98.5">i：1 から 21 まで</text>
                   <path d="M200 111 V126" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M64.0 126 H336.0 L350.0 140 V168 H50.0 V140 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="138.5">ループ4</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="155.5">k：1 から 14 まで</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="138.5">ループ4</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="155.5">k：1 から 14 まで</text>
                   <path d="M200 168 V183" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="183"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="204.0">⑵</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="204.0">⑵</text>
                   <path d="M200 225 V240" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M50.0 240 H350.0 V268 L336.0 282 H64.0 L50.0 268 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="261.0">ループ4</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="261.0">ループ4</text>
                   <path d="M200 282 V297" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M64.0 297 H336.0 L350.0 311 V339 H50.0 V311 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="309.5">ループ5</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="326.5">m：1 から 13 まで</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="309.5">ループ5</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="326.5">m：1 から 13 まで</text>
                   <path d="M200 339 V354" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="354"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="375.0">m → Max</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="375.0">m → Max</text>
                   <path d="M200 396 V411" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M64.0 411 H336.0 L350.0 425 V453 H50.0 V425 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="423.5">ループ6</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="440.5">p：m＋1 から 14 まで</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="423.5">ループ6</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="440.5">p：m＋1 から 14 まで</text>
                   <path d="M200 453 V468" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="200,468 350.0,489.0 200,510 50.0,489.0"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="489.0">⑶</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="489.0">⑶</text>
                   <path d="M200 510 V525" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="525"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="546.0">p → Max</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="546.0">p → Max</text>
                   <path d="M200 567 V582" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M50.0 582 H350.0 V610 L336.0 624 H64.0 L50.0 610 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="603.0">ループ6</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="603.0">ループ6</text>
                   <path d="M200 624 V639" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="200,639 350.0,660.0 200,681 50.0,660.0"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="660.0">m ≠ Max</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="660.0">m ≠ Max</text>
                   <path d="M200 681 V696" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="696"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="717.0">Work(m) → Work(0)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="717.0">Work(m) → Work(0)</text>
                   <path d="M200 738 V753" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="753"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="774.0">⑷</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="774.0">⑷</text>
                   <path d="M200 795 V810" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="810"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="831.0">Work(0) → Work(Max)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="831.0">Work(0) → Work(Max)</text>
                   <path d="M200 852 V867" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M50.0 867 H350.0 V895 L336.0 909 H64.0 L50.0 895 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="888.0">ループ5</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="888.0">ループ5</text>
                   <path d="M200 909 V924" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="66.0,924 350.0,924 334.0,966 50.0,966"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="945.0">Smei(i) を表示</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="945.0">Smei(i) を表示</text>
                   <path d="M200 966 V981" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M64.0 981 H336.0 L350.0 995 V1023 H50.0 V995 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="993.5">ループ7</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1010.5">r：1 から 14 まで</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="993.5">ループ7</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1010.5">r：1 から 14 まで</text>
                   <path d="M200 1023 V1038" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="66.0,1038 350.0,1038 334.0,1080 50.0,1080"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1059.0">⑸ を表示</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1059.0">⑸ を表示</text>
                   <path d="M200 1080 V1095" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M50.0 1095 H350.0 V1123 L336.0 1137 H64.0 L50.0 1123 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1116.0">ループ7</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1116.0">ループ7</text>
                   <path d="M200 1137 V1152" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="66.0,1152 350.0,1152 334.0,1194 50.0,1194"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1173.0">Skei(i,0) を表示</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1173.0">Skei(i,0) を表示</text>
                   <path d="M200 1194 V1209" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M50.0 1209 H350.0 V1237 L336.0 1251 H64.0 L50.0 1237 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1230.0">ループ3</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1230.0">ループ3</text>
                   <path d="M200 1251 V1266" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" rx="21" width="300" x="50.0" y="1266"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1287.0">おわり</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1287.0">おわり</text>
                   <path d="M350.0 489.0 H400 V574 H200" fill="none" stroke="currentColor" stroke-width="1.2"></path>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="368.0" y="481.0">NO</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="220" y="517">YES</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="368.0"
+                    y="481.0">NO</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="220"
+                    y="517">YES</text>
                   <path d="M350.0 660.0 H400 V859 H200" fill="none" stroke="currentColor" stroke-width="1.2"></path>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="368.0" y="652.0">NO</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="220" y="688">YES</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="368.0"
+                    y="652.0">NO</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="220"
+                    y="688">YES</text>
                 </svg>
-                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=61" rel="noopener noreferrer" target="_blank">公式PDFの処理条件を確認する（冊子59ページ）</a></p>
-                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=62" rel="noopener noreferrer" target="_blank">公式PDFの流れ図を確認する（冊子60ページ）</a></p>
+                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=61"
+                    rel="noopener noreferrer" target="_blank">公式PDFの処理条件を確認する（冊子59ページ）</a></p>
+                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=62"
+                    rel="noopener noreferrer" target="_blank">公式PDFの流れ図を確認する（冊子60ページ）</a></p>
               </blockquote>
               <p class="explanation-text">解答群の各選択肢<br>
-ア．Workで指定した店舗の店舗名と商品別売上金額を取り出す。<br>
-イ．iをWork(i)に記憶する。iは商品番号であり店舗番号の初期化には適さない。<br>
-ウ．数量に店舗番号を添字とした単価を掛ける。単価の添字は商品番号である。<br>
-エ．現在の最大位置より候補の金額が大きいかを比較する。<br>
-オ．数量に商品番号に対応する単価を掛ける。<br>
-カ．現在の最大位置より候補の金額が小さいかを比較する。<br>
-キ．最大位置の店舗番号を現在の位置mに移す。<br>
-ク．Workを参照せず元の店舗番号rで表示する。<br>
-ケ．現在位置の店舗番号を最大位置へ移す。交換処理の途中では代入の向きが適切でない。<br>
-コ．Work(k)へ店舗番号kを記憶する。</p>
+                ア．Workで指定した店舗の店舗名と商品別売上金額を取り出す。<br>
+                イ．iをWork(i)に記憶する。iは商品番号であり店舗番号の初期化には適さない。<br>
+                ウ．数量に店舗番号を添字とした単価を掛ける。単価の添字は商品番号である。<br>
+                エ．現在の最大位置より候補の金額が大きいかを比較する。<br>
+                オ．数量に商品番号に対応する単価を掛ける。<br>
+                カ．現在の最大位置より候補の金額が小さいかを比較する。<br>
+                キ．最大位置の店舗番号を現在の位置mに移す。<br>
+                ク．Workを参照せず元の店舗番号rで表示する。<br>
+                ケ．現在位置の店舗番号を最大位置へ移す。交換処理の途中では代入の向きが適切でない。<br>
+                コ．Work(k)へ店舗番号kを記憶する。</p>
               <section aria-label="一般的な解法" class="general-method">
                 <h4>一般的な解法</h4>
                 <p class="explanation-text">
                   Skeiの行方向の添字は商品番号、列方向の添字は店舗番号である。Skei(Sban,Tban)に商品・店舗別売上金額を集計する。０行目は店舗別の合計、０列目は商品別の合計、(０,０)は総合計である。商品ごとの並べ替えでは、集計表自体を移動するのではなく、店舗番号を格納する配列Workを並べ替える。
-                  </p>
+                </p>
                 <p class="explanation-text">選択交換法では、未整列部分から最大の要素の位置を探し、現在の位置mと交換する。Workに記憶されるのは売上金額ではなく店舗番号である点が重要となる。
-                  </p>
+                </p>
               </section>
               <div class="content-title-orange">⑴</div>
               <p class="explanation-text">数量Suryoに商品単価を乗じて売上金額Ukinを求める。Tankaの添字は商品番号に対応しているため、店舗番号Tbanではなく商品番号Sbanを使用する。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．オ．<code>Suryo × Tanka(Sban) → Ukin</code></div>
               <div class="content-title-orange">⑵</div>
               <p class="explanation-text">
                 商品ごとに店舗の順番を新たに決めるため、ループ４ではkを１から14まで変化させ、Work(k)に元の店舗番号kを記憶する。外側のiは商品番号なので、iを代入するとすべてのWorkの要素が同じ番号になってしまう。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．コ．<code>k → Work(k)</code></div>
               <div class="content-title-orange">⑶</div>
               <p class="explanation-text">
                 ループ６は未整列部分のp番目と現在の最大位置Maxを比較する。Work(p)とWork(Max)は、それぞれの位置に記憶されている店舗番号である。商品iについて、その２店舗の売上金額を比較する。降順に並べ替えるため、新しい候補の金額が大きいときにMaxをpへ更新する。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．エ．<code>Skei(i,Work(p)) ＞ Skei(i,Work(Max))</code></div>
-              <aside aria-label="注意・補足" class="exam-tip">
-                注意：本問の選択肢ではこの比較が適切だが、選択交換法は一般に安定ソートではない。等しい場合に更新しないだけでは、処理条件にある「同額の場合は店舗番号の昇順」をすべての入力で保証できない。厳密に満たすには、同額かつWork(p)&lt;Work(Max)の場合も最大位置を更新するなど、第２キーとして店舗番号を比較する必要がある。
-                </aside>
               <div class="content-title-orange">⑷</div>
               <p class="explanation-text">
                 直前にWork(m)がWork(０)へ退避されている。続いて最大位置Maxにある店舗番号を現在位置mへ移す。その後、Work(０)に退避していた元の店舗番号をWork(Max)へ戻せば、二つの要素を交換できる。代入の向きが逆の選択肢ケでは交換にならない。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．キ．<code>Work(Max) → Work(m)</code></div>
               <div class="content-title-orange">⑸</div>
               <p class="explanation-text">
                 ループ７のrは表示順を表している。r番目に表示すべき店舗番号はWork(r)に記憶されているため、店舗名はTmei(Work(r))、その商品の売上金額はSkei(i,Work(r))から取り出す。Tmei(r)やSkei(i,r)では並べ替え結果を反映できない。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．ア．<code>Tmei(Work(r)), Skei(i,Work(r))</code></div>
             </section>
             <section class="question-section reveal" id="programming-group-8">
@@ -1597,10 +1709,11 @@ public class Program2 {
               <blockquote class="official-question__body">
                 <p>次のビジネスの諸課題を読み、各問いに答えなさい。</p>
                 <p>ビジネスの諸課題<br>
-状況：Ｇさんは300円均一ショップに勤めている。このショップは常時50アイテムを取りそろえ、顧客からは人気を集めている。<br>
-課題：300円ショップのアイテムは流行や季節もの、さまざまな顧客層に対応するため、商品の入れ替えが激しく、その時点の品ぞろえが店舗の売り上げに大きく影響をする。そこでＧさんは、この３か月の売上数をもとに ⑴ を用いて分析し、売上数累計の下位10％未満の商品一覧を作成することにした。</p>
+                  状況：Ｇさんは300円均一ショップに勤めている。このショップは常時50アイテムを取りそろえ、顧客からは人気を集めている。<br>
+                  課題：300円ショップのアイテムは流行や季節もの、さまざまな顧客層に対応するため、商品の入れ替えが激しく、その時点の品ぞろえが店舗の売り上げに大きく影響をする。そこでＧさんは、この３か月の売上数をもとに
+                  ⑴ を用いて分析し、売上数累計の下位10％未満の商品一覧を作成することにした。</p>
                 <p>①入力データの検討<br>
-・アイテムは、商品コードと商品名で管理している。過去３か月分のデータを次のように作成した。なお、商品コードと商品名は配列ScとSmに記憶されており、それぞれ添字で対応している。</p>
+                  ・アイテムは、商品コードと商品名で管理している。過去３か月分のデータを次のように作成した。なお、商品コードと商品名は配列ScとSmに記憶されており、それぞれ添字で対応している。</p>
                 <div aria-label="入力データ（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0">
                   <table class="calc-table">
                     <thead>
@@ -1673,7 +1786,7 @@ public class Program2 {
                   </table>
                 </div>
                 <p>②出力データの検討<br>
-・下図のように売上数累計が下位10％未満の商品コード、商品名、売上数を表示する。</p>
+                  ・下図のように売上数累計が下位10％未満の商品コード、商品名、売上数を表示する。</p>
                 <div aria-label="売上数累計が下位10％未満の商品一覧（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0">
                   <table class="calc-table">
                     <thead>
@@ -1713,7 +1826,7 @@ public class Program2 {
                   </table>
                 </div>
                 <p>③データ集計の検討<br>
-・データ集計のために配列Dsを使用する。入力データを読み、商品コードをもとに配列Scを探索し、配列Dsに売上数を集計する。なお、配列Dsは配列Sc、Smとそれぞれ添字で対応している。</p>
+                  ・データ集計のために配列Dsを使用する。入力データを読み、商品コードをもとに配列Scを探索し、配列Dsに売上数を集計する。なお、配列Dsは配列Sc、Smとそれぞれ添字で対応している。</p>
                 <div aria-label="配列Ds（横方向にスクロールできます）" class="table-scroll" role="region" tabindex="0">
                   <table class="calc-table">
                     <thead>
@@ -1745,255 +1858,306 @@ public class Program2 {
                   </table>
                 </div>
                 <p>④処理の検討<br>
-・入力データが終了したら、隣接交換法を用いて売上数累計が下位10％未満の間、売上数の降順に並べ替える。<br>
-・②出力データの検討のように表示する。<br>
-⑤その他<br>
-・データにエラーはないものとする。</p>
+                  ・入力データが終了したら、隣接交換法を用いて売上数累計が下位10％未満の間、売上数の降順に並べ替える。<br>
+                  ・②出力データの検討のように表示する。<br>
+                  ⑤その他<br>
+                  ・データにエラーはないものとする。</p>
                 <p>問１．「ビジネスの諸課題」の文章中の⑴について、適切な語句を答えなさい。<br>
-問２．流れ図の⑵～⑸にあてはまる答えを解答群から選び、記号で答えなさい。</p>
+                  問２．流れ図の⑵～⑸にあてはまる答えを解答群から選び、記号で答えなさい。</p>
                 <p>解答群</p>
                 <p>ア．Gkei ＋ Ssu → Gkei<br>
-イ．m ＋ 1 → m<br>
-ウ．Ds(m ＋ 1) × 100 ÷ Gkei<br>
-エ．Ds(n) ＜ Ds(n ＋ 1)<br>
-オ．Ds(n) ＞ Ds(n ＋ 1)<br>
-カ．Ds(n) ＞ Ds(m)<br>
-キ．Ds(0) ＋ Ssu → Ds(0)<br>
-ク．j ＋ 1 → j<br>
-ケ．Ds(m ＋ 1) × 100 ÷ Ds(0)<br>
-コ．m ＋ 1 → j</p>
+                  イ．m ＋ 1 → m<br>
+                  ウ．Ds(m ＋ 1) × 100 ÷ Gkei<br>
+                  エ．Ds(n) ＜ Ds(n ＋ 1)<br>
+                  オ．Ds(n) ＞ Ds(n ＋ 1)<br>
+                  カ．Ds(n) ＞ Ds(m)<br>
+                  キ．Ds(0) ＋ Ssu → Ds(0)<br>
+                  ク．j ＋ 1 → j<br>
+                  ケ．Ds(m ＋ 1) × 100 ÷ Ds(0)<br>
+                  コ．m ＋ 1 → j</p>
                 <p>＜流れ図＞</p>
-                <svg aria-label="第７問の流れ図（原本をもとに再現）" font-family="inherit" font-size="14" height="1388" role="img" style="max-width:100%;height:auto" viewBox="0 0 440 1388" width="440" xmlns="http://www.w3.org/2000/svg">
+                <svg aria-label="第７問の流れ図（原本をもとに再現）" font-family="inherit" font-size="14" height="1388" role="img"
+                  style="max-width:100%;height:auto" viewBox="0 0 440 1388" width="440"
+                  xmlns="http://www.w3.org/2000/svg">
                   <title>第７問の流れ図（原本をもとに再現）</title>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" rx="21" width="300" x="50.0" y="12"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="33.0">はじめ</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="33.0">はじめ</text>
                   <path d="M200 54 V69" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="66.0,69 350.0,69 334.0,111 50.0,111"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="81.5">配列 Sc、Sm に</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="98.5">データを記憶する</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="81.5">配列 Sc、Sm に</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="98.5">データを記憶する</text>
                   <path d="M200 111 V126" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="126"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="147.0">配列 Ds を初期化する</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="147.0">配列 Ds を初期化する</text>
                   <path d="M200 168 V183" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="183"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="204.0">0 → Gkei</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="204.0">0 → Gkei</text>
                   <path d="M200 225 V240" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="240"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="261.0">0 → Rui</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="261.0">0 → Rui</text>
                   <path d="M200 282 V297" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M64.0 297 H336.0 L350.0 311 V339 H50.0 V311 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="309.5">ループ1</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="326.5">データがある間</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="309.5">ループ1</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="326.5">データがある間</text>
                   <path d="M200 339 V354" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="66.0,354 350.0,354 334.0,396 50.0,396"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="375.0">データを読む</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="375.0">データを読む</text>
                   <path d="M200 396 V411" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="411"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="432.0">1 → j</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="432.0">1 → j</text>
                   <path d="M200 453 V468" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M64.0 468 H336.0 L350.0 482 V510 H50.0 V482 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="480.5">ループ2</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="497.5">Sc(j) ≠ Scode の間</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="480.5">ループ2</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="497.5">Sc(j) ≠ Scode の間</text>
                   <path d="M200 510 V525" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="525"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="546.0">⑵</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="546.0">⑵</text>
                   <path d="M200 567 V582" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M50.0 582 H350.0 V610 L336.0 624 H64.0 L50.0 610 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="603.0">ループ2</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="603.0">ループ2</text>
                   <path d="M200 624 V639" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="639"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="660.0">Ds(j)＋Ssu → Ds(j)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="660.0">Ds(j)＋Ssu → Ds(j)</text>
                   <path d="M200 681 V696" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="696"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="717.0">⑶</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="717.0">⑶</text>
                   <path d="M200 738 V753" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M50.0 753 H350.0 V781 L336.0 795 H64.0 L50.0 781 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="774.0">ループ1</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="774.0">ループ1</text>
                   <path d="M200 795 V810" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M64.0 810 H336.0 L350.0 824 V852 H50.0 V824 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="822.5">ループ3</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="839.5">m：49 から 1 まで 1 ずつ減らす</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="822.5">ループ3</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="839.5">m：49 から 1 まで 1 ずつ減らす</text>
                   <path d="M200 852 V867" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M64.0 867 H336.0 L350.0 881 V909 H50.0 V881 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="879.5">ループ4</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="896.5">n：1 から m まで</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="879.5">ループ4</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="896.5">n：1 から m まで</text>
                   <path d="M200 909 V924" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="200,924 350.0,945.0 200,966 50.0,945.0"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="945.0">⑷</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="945.0">⑷</text>
                   <path d="M200 966 V981" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="981"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1002.0">入替処理</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1002.0">入替処理</text>
                   <path d="M200 1023 V1038" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M50.0 1038 H350.0 V1066 L336.0 1080 H64.0 L50.0 1066 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1059.0">ループ4</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1059.0">ループ4</text>
                   <path d="M200 1080 V1095" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="1095"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1116.0">Rui ＋ ⑸ → Rui</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1116.0">Rui ＋ ⑸ → Rui</text>
                   <path d="M200 1137 V1152" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="200,1152 350.0,1173.0 200,1194 50.0,1173.0"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1173.0">Rui ＜ 10</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1173.0">Rui ＜ 10</text>
                   <path d="M200 1194 V1209" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <polygon points="66.0,1209 350.0,1209 334.0,1251 50.0,1251"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1221.5">Sc(m＋1)、Sm(m＋1)、</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1238.5">Ds(m＋1) を表示</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1221.5">Sc(m＋1)、Sm(m＋1)、</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1238.5">Ds(m＋1) を表示</text>
                   <path d="M200 1251 V1266" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <path d="M50.0 1266 H350.0 V1294 L336.0 1308 H64.0 L50.0 1294 Z"></path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1287.0">ループ3</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1287.0">ループ3</text>
                   <path d="M200 1308 V1323" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" rx="21" width="300" x="50.0" y="1323"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="1344.0">おわり</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="1344.0">おわり</text>
                   <path d="M350.0 945.0 H400 V1030 H200" fill="none" stroke="currentColor" stroke-width="1.2"></path>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="368.0" y="937.0">NO</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="220" y="973">YES</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="368.0"
+                    y="937.0">NO</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="220"
+                    y="973">YES</text>
                   <path d="M350.0 1173.0 H400 V1315 H200" fill="none" stroke="currentColor" stroke-width="1.2"></path>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="368.0" y="1165.0">NO</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="220" y="1201">YES</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="368.0"
+                    y="1165.0">NO</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="220"
+                    y="1201">YES</text>
                 </svg>
                 <p>入替処理</p>
-                <svg aria-label="第７問 入替処理" font-family="inherit" font-size="14" height="647" role="img" style="max-width:100%;height:auto" viewBox="0 0 440 647" width="440" xmlns="http://www.w3.org/2000/svg">
+                <svg aria-label="第７問 入替処理" font-family="inherit" font-size="14" height="647" role="img"
+                  style="max-width:100%;height:auto" viewBox="0 0 440 647" width="440"
+                  xmlns="http://www.w3.org/2000/svg">
                   <title>第７問 入替処理</title>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" rx="21" width="300" x="50.0" y="12"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="33.0">入口</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="33.0">入口</text>
                   <path d="M200 54 V69" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="69"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="90.0">Ds(n) → Ds(0)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="90.0">Ds(n) → Ds(0)</text>
                   <path d="M200 111 V126" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="126"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="147.0">Ds(n＋1) → Ds(n)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="147.0">Ds(n＋1) → Ds(n)</text>
                   <path d="M200 168 V183" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="183"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="204.0">Ds(0) → Ds(n＋1)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="204.0">Ds(0) → Ds(n＋1)</text>
                   <path d="M200 225 V240" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="240"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="261.0">Sc(n) → Sc(0)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="261.0">Sc(n) → Sc(0)</text>
                   <path d="M200 282 V297" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="297"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="318.0">Sc(n＋1) → Sc(n)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="318.0">Sc(n＋1) → Sc(n)</text>
                   <path d="M200 339 V354" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="354"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="375.0">Sc(0) → Sc(n＋1)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="375.0">Sc(0) → Sc(n＋1)</text>
                   <path d="M200 396 V411" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="411"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="432.0">Sm(n) → Sm(0)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="432.0">Sm(n) → Sm(0)</text>
                   <path d="M200 453 V468" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="468"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="489.0">Sm(n＋1) → Sm(n)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="489.0">Sm(n＋1) → Sm(n)</text>
                   <path d="M200 510 V525" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" width="300" x="50.0" y="525"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="546.0">Sm(0) → Sm(n＋1)</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="546.0">Sm(0) → Sm(n＋1)</text>
                   <path d="M200 567 V582" fill="none" stroke="currentColor" stroke-width="1.2"></path>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <rect height="42" rx="21" width="300" x="50.0" y="582"></rect>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200" y="603.0">出口</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="15" text-anchor="middle" x="200"
+                    y="603.0">出口</text>
                 </svg>
-                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=63" rel="noopener noreferrer" target="_blank">公式PDFの諸課題を確認する（冊子61ページ）</a></p>
-                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=64" rel="noopener noreferrer" target="_blank">公式PDFの流れ図を確認する（冊子62ページ）</a></p>
+                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=63"
+                    rel="noopener noreferrer" target="_blank">公式PDFの諸課題を確認する（冊子61ページ）</a></p>
+                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=64"
+                    rel="noopener noreferrer" target="_blank">公式PDFの流れ図を確認する（冊子62ページ）</a></p>
               </blockquote>
               <p class="explanation-text">解答群の各選択肢（問２）<br>
-ア．全商品の売上数合計Gkeiに今回の売上数を加算する。<br>
-イ．mを１増加する。mは外側の並べ替えループで減少させる添字である。<br>
-ウ．末尾に確定した商品の売上数を全体の売上総数で割り、構成比を求める。<br>
-エ．隣接する売上数を比較し、左が小さいときに交換する条件である。<br>
-オ．左が大きいときに交換する条件であり、昇順の並べ替えに対応する。<br>
-カ．n番目とm番目を比較しており、隣接要素の比較とは限らない。<br>
-キ．Ds(0)に売上数を加算するが、Ds(0)は入替時の退避領域である。<br>
-ク．探索対象の添字jを１増加する。<br>
-ケ．退避領域Ds(0)を分母にしており、全体の売上総数に対する構成比を求められない。<br>
-コ．m＋１をjへ代入するが、探索位置を順に進める処理にならない。</p>
+                ア．全商品の売上数合計Gkeiに今回の売上数を加算する。<br>
+                イ．mを１増加する。mは外側の並べ替えループで減少させる添字である。<br>
+                ウ．末尾に確定した商品の売上数を全体の売上総数で割り、構成比を求める。<br>
+                エ．隣接する売上数を比較し、左が小さいときに交換する条件である。<br>
+                オ．左が大きいときに交換する条件であり、昇順の並べ替えに対応する。<br>
+                カ．n番目とm番目を比較しており、隣接要素の比較とは限らない。<br>
+                キ．Ds(0)に売上数を加算するが、Ds(0)は入替時の退避領域である。<br>
+                ク．探索対象の添字jを１増加する。<br>
+                ケ．退避領域Ds(0)を分母にしており、全体の売上総数に対する構成比を求められない。<br>
+                コ．m＋１をjへ代入するが、探索位置を順に進める処理にならない。</p>
               <section aria-label="一般的な解法" class="general-method">
                 <h4>一般的な解法</h4>
                 <p class="explanation-text">
                   入力された商品コードScodeを配列Scから線形探索し、対応する添字jを使って売上数をDs(j)に集計する。同時に全商品の売上総数をGkeiに加算する。入力が終了したら隣接交換法（バブルソート）で売上数の大きい商品を前方、小さい商品を後方へ移動させる。各パスで末尾に確定した商品の構成比を累積し、下位10％未満に該当する商品を表示する。
-                  </p>
+                </p>
               </section>
               <div class="content-title-orange">⑴</div>
               <p class="explanation-text">
                 商品を売上高や売上数などの指標で並べ、構成比や累積構成比に基づいて重要度を分類する手法をABC分析という。本問では売上数の小さい側から累積し、下位10％未満の商品を抽出する。商品別の売上数の少なさだけでなく、全体に占める割合を考える。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．ABC分析</div>
               <div class="content-title-orange">⑵</div>
               <p class="explanation-text">
-                jは最初に１へ初期化される。ループ２ではSc(j)とScodeが一致しない間、次の添字を調べる。したがって、jを１ずつ増加させる。一致した時点でループを終了し、その添字のDs(j)へ売上数を加える。入力データにエラーがないという前提から、対象商品は配列内に存在する。
-                </p>
+                jは最初に１へ初期化される。ループ２ではSc(j)とScodeが一致しない間、次の添字を調べる。（線形探索）したがって、jを１ずつ増加させる。一致した時点でループを終了し、その添字のDs(j)へ売上数を加える。
+              </p>
               <div class="answer-red-bold-underline">Ａ．ク．<code>j + 1 → j</code></div>
               <div class="content-title-orange">⑶</div>
               <p class="explanation-text">
                 Ds(j)には商品別の売上数を加算しているが、後で全体に対する割合を求めるためには、全商品の売上数合計も必要である。Gkeiは０に初期化されているので、各入力データのSsuを加算する。Ds(０)は入替処理で一時退避に用いるため、合計値の保存場所としては適さない。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．ア．<code>Gkei + Ssu → Gkei</code></div>
               <div class="content-title-orange">⑷</div>
               <p class="explanation-text">
                 降順に並べ替えるには、左側の値が右側の値より小さい場合に交換する。この処理を左から右へ繰り返すと、未整列部分の最小値が右端m＋１へ移動する。オの「＞」を使用すると昇順になり、右端には大きい値が移動してしまう。カのようにnとmを比較するのではなく、隣り合うnとn＋１を比較する。
-                </p>
+              </p>
               <p class="explanation-text">入替処理では売上数Dsだけでなく、商品コードSc、商品名Smも同時に交換して対応関係を維持する。</p>
               <div class="answer-red-bold-underline">Ａ．エ．<code>Ds(n) ＜ Ds(n+1)</code></div>
               <div class="content-title-orange">⑸</div>
@@ -2001,7 +2165,7 @@ public class Program2 {
                 ループ４の終了時点で、未整列部分の最小値がDs(m＋１)に確定する。これを全商品の売上総数Gkeiで割り、100を掛けるとその商品の構成比（％）となる。Ruiにその値を加算する。</p>
               <p class="explanation-text">
                 例えば総売上数が100個で、末尾から１個、２個、３個、５個と確定すると、累積構成比は１％、３％、６％、11％と変化する。Rui&lt;10の条件を満たす最初の３商品を表示し、11％になった商品は表示しない。ちょうど10％の場合も「未満」なので表示しない。Ds(０)は交換用の領域であり、分母には使用しない。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．ウ．<code>Ds(m+1) × 100 ÷ Gkei</code></div>
               <hr>
             </section>
@@ -2013,33 +2177,33 @@ public class Program2 {
                 <p>次のＡ群の語句に最も関係の深い説明文をＢ群から選び、記号で答えなさい。</p>
                 <p>＜Ａ群＞</p>
                 <p>１．インタプリタ<br>
-２．デバッグ<br>
-３．シーケンスチェック<br>
-４．情報落ち<br>
-５．オブジェクト</p>
+                  ２．デバッグ<br>
+                  ３．シーケンスチェック<br>
+                  ４．情報落ち<br>
+                  ５．オブジェクト</p>
                 <p>＜Ｂ群＞</p>
                 <p>ア．プログラム言語で記述されたソースコードを１行ずつ機械語に翻訳し、そのつど実行する言語プロセッサ。<br>
-イ．欠陥のあるプログラムを修正し、開発者の意図した処理結果を導き出すための作業。<br>
-ウ．データが、昇順などあらかじめ定められた正しい順番で並んでいるかどうかを確認する検査。<br>
-エ．コンピュータで絶対値の大きさが極端に異なる数値を加減算した際、絶対値の小さい値が無視されてしまう現象。<br>
-オ．Javaなどのプログラム言語において、処理や機能について書かれたソースコードのまとまりや操作する対象となるもの。<br>
-カ．システムの処理の流れを時系列で分かりやすく可視化するため、複数のオブジェクトが、どのような順番でメッセージをやり取りするかを、時間軸に沿って表した図。（シーケンス図）<br>
-キ．悪意のあるプログラムの解析や、他社製品の技術調査などの目的とし、完成した製品やプログラムを分解して、元の設計やしくみを分析・解明すること。（リバースエンジニアリング）<br>
-ク．複数のデータ項目を処理した後に、その合計値を使って、データの入力や計算に間違いがないかを確認すること。（トータルチェック）<br>
-ケ．プログラムが文法的には正しいにもかかわらず、意図したとおりに動作しない、または間違った結果を出力するエラー。（論理エラー）<br>
-コ．コンピュータがメモリからデータを取り出す際の方法の一つで、命令にデータの入っている場所を直接書き込む方式のこと。（直接アドレス指定方式）</p>
+                  イ．欠陥のあるプログラムを修正し、開発者の意図した処理結果を導き出すための作業。<br>
+                  ウ．データが、昇順などあらかじめ定められた正しい順番で並んでいるかどうかを確認する検査。<br>
+                  エ．コンピュータで絶対値の大きさが極端に異なる数値を加減算した際、絶対値の小さい値が無視されてしまう現象。<br>
+                  オ．Javaなどのプログラム言語において、処理や機能について書かれたソースコードのまとまりや操作する対象となるもの。<br>
+                  カ．システムの処理の流れを時系列で分かりやすく可視化するため、複数のオブジェクトが、どのような順番でメッセージをやり取りするかを、時間軸に沿って表した図。（シーケンス図）<br>
+                  キ．悪意のあるプログラムの解析や、他社製品の技術調査などの目的とし、完成した製品やプログラムを分解して、元の設計やしくみを分析・解明すること。（リバースエンジニアリング）<br>
+                  ク．複数のデータ項目を処理した後に、その合計値を使って、データの入力や計算に間違いがないかを確認すること。（トータルチェック）<br>
+                  ケ．プログラムが文法的には正しいにもかかわらず、意図したとおりに動作しない、または間違った結果を出力するエラー。（論理エラー）<br>
+                  コ．コンピュータがメモリからデータを取り出す際の方法の一つで、命令にデータの入っている場所を直接書き込む方式のこと。（直接アドレス指定方式）</p>
               </blockquote>
               <p class="explanation-text">Ｂ群の各説明に対応する用語<br>
-ア．インタプリタ（逐次解釈・実行）<br>
-イ．デバッグ（不具合の調査と修正）<br>
-ウ．シーケンスチェック（順序の検査）<br>
-エ．情報落ち（絶対値の小さい値が結果に反映されない）<br>
-オ．オブジェクト（データと処理をまとめた実体）<br>
-カ．シーケンス図（時系列のメッセージ）<br>
-キ．リバースエンジニアリング（完成品の分析）<br>
-ク．トータルチェック（合計値による検査）<br>
-ケ．論理エラー（文法は正しいが結果が意図と異なる）<br>
-コ．直接アドレス指定方式（データの格納場所を直接指定）</p>
+                ア．インタプリタ（逐次解釈・実行）<br>
+                イ．デバッグ（不具合の調査と修正）<br>
+                ウ．シーケンスチェック（順序の検査）<br>
+                エ．情報落ち（絶対値の小さい値が結果に反映されない）<br>
+                オ．オブジェクト（データと処理をまとめた実体）<br>
+                カ．シーケンス図（時系列のメッセージ）<br>
+                キ．リバースエンジニアリング（完成品の分析）<br>
+                ク．トータルチェック（合計値による検査）<br>
+                ケ．論理エラー（文法は正しいが結果が意図と異なる）<br>
+                コ．直接アドレス指定方式（データの格納場所を直接指定）</p>
               <div class="content-title-orange">１．</div>
               <blockquote class="official-question__body">
                 <p>インタプリタ</p>
@@ -2067,7 +2231,7 @@ public class Program2 {
               </blockquote>
               <p class="explanation-text">
                 浮動小数点数などで絶対値が極端に異なる数値を加減算すると、小さい方の数値が有効桁数の範囲外となり、結果に反映されなくなることがある。これが情報落ちである。近い値同士の減算で有効桁数が減少する桁落ちとは区別する。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">Ａ．エ</div>
               <div class="content-title-orange">５．</div>
               <blockquote class="official-question__body">
@@ -2087,72 +2251,82 @@ public class Program2 {
               <div class="content-title-orange">１．</div>
               <blockquote class="official-question__body">
                 <p>次の図のように二つの円形A、円形Bから三日月の図形を作成する際の論理演算は何か。なお、円形は、円形A、円形Bの順で作成された。</p>
-                <svg aria-label="円形AとBから作成した図形（模式図）" font-family="inherit" font-size="14" height="150" role="img" style="max-width:100%;height:auto" viewBox="0 0 440 150" width="440" xmlns="http://www.w3.org/2000/svg">
+                <svg aria-label="円形AとBから作成した図形（模式図）" font-family="inherit" font-size="14" height="150" role="img"
+                  style="max-width:100%;height:auto" viewBox="0 0 440 150" width="440"
+                  xmlns="http://www.w3.org/2000/svg">
                   <title>円形AとBから作成した図形（模式図）</title>
                   <g fill="none" stroke="currentColor" stroke-width="1.4">
                     <circle cx="75" cy="68" r="49"></circle>
                     <circle cx="130" cy="68" r="49"></circle>
                     <path d="M210 68 H245 M236 60 L245 68 L236 76"></path>
                   </g>
-                  <path d="M330 24.22 A49 49 0 1 0 330 111.78 A49 49 0 0 1 330 24.22 Z" fill="currentColor" fill-opacity=".15" stroke="currentColor" stroke-width="1.4"></path>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="56" y="68">A</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="148" y="68">B</text>
+                  <path d="M330 24.22 A49 49 0 1 0 330 111.78 A49 49 0 0 1 330 24.22 Z" fill="currentColor"
+                    fill-opacity=".15" stroke="currentColor" stroke-width="1.4"></path>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="56"
+                    y="68">A</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="148"
+                    y="68">B</text>
                 </svg>
-                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=68" rel="noopener noreferrer" target="_blank">公式PDFの図表を確認する（冊子66ページ）</a></p>
+                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=68"
+                    rel="noopener noreferrer" target="_blank">公式PDFの図表を確認する（冊子66ページ）</a></p>
                 <p>ア．否定<br>
-イ．論理和<br>
-ウ．排他的論理和</p>
+                  イ．論理和<br>
+                  ウ．排他的論理和</p>
               </blockquote>
               <p class="explanation-text">ア．否定（NOT）は対象の領域を除く操作であり、本問ではBが重なる部分をAから除くことを意図している。<br>
-イ．論理和はAとBの領域を両方残す。<br>
-ウ．排他的論理和はAだけの部分とBだけの部分を両方残す。</p>
+                イ．論理和はAとBの領域を両方残す。<br>
+                ウ．排他的論理和はAだけの部分とBだけの部分を両方残す。</p>
               <p class="explanation-text">右側の円形Bが重なる部分を左側の円形Aから取り除くと、AのうちBに含まれない三日月形が残る。集合の式では A AND NOT B
                 と表現できる。選択肢の中では「否定」が意図された答えである。論理和は両円を結合し、排他的論理和はAだけの部分とBだけの部分を両方残す。</p>
               <div class="answer-red-bold-underline">Ａ．ア．否定</div>
               <aside aria-label="注意・補足" class="exam-tip">補足：単独のNOT Bでは全領域のうちB以外を表す。図形演算として厳密にはAとNOT Bの論理積（差集合）となる。
-                </aside>
+              </aside>
               <div class="content-title-orange">２．</div>
               <blockquote class="official-question__body">
                 <p>２進数を15ビットで表現するときの表現範囲。</p>
                 <p>ア．０～32767<br>
-イ．０～65535<br>
-ウ．０～16777215</p>
+                  イ．０～65535<br>
+                  ウ．０～16777215</p>
               </blockquote>
               <p class="explanation-text">ア．０～32,767は符号なし15ビットの表現範囲である。<br>
-イ．０～65,535は符号なし16ビットの表現範囲である。<br>
-ウ．０～16,777,215は符号なし24ビットの表現範囲である。</p>
+                イ．０～65,535は符号なし16ビットの表現範囲である。<br>
+                ウ．０～16,777,215は符号なし24ビットの表現範囲である。</p>
               <p class="explanation-text">
                 符号なし２進数の15ビットでは２¹⁵＝32,768通りの値を表現できる。０を含むため最大値は32,768−１＝32,767となる。65,535は16ビットの符号なし整数の最大値である。</p>
               <div class="answer-red-bold-underline">Ａ．ア．０～32,767</div>
               <div class="content-title-orange">３．</div>
               <blockquote class="official-question__body">
                 <p>次の条件で動作するCPUの平均命令実行回数を求めなさい。<br>
-条件<br>
+                  条件<br>
                   CPUのクロック周波数：1.2GHz<br>
                   メインメモリ：８GB<br>
                   １命令要するクロック数：0.7クロック</p>
               </blockquote>
               <p class="explanation-text">1.2GHzは１秒間に1.2×10⁹回のクロックを刻むことを表す。１命令当たり0.7クロックなので、１秒間当たりの平均命令実行回数は次のように求める。
-                </p>
+              </p>
               <p class="explanation-text">1.2×10⁹÷0.7＝1.714285…×10⁹回/秒（約17.14億回/秒）。メインメモリの容量は本問の計算に用いない。</p>
               <div class="answer-red-bold-underline">問題文に基づく解答：約17.14億回/秒</div>
               <div class="answer-red-bold-underline">公式資料末尾の解答：15億回</div>
               <aside aria-label="注意・補足" class="exam-tip">注意：提示条件では15億回にならない。問題条件または解答の訂正の有無を確認する必要がある。</aside>
               <div class="content-title-orange">４．</div>
               <blockquote class="official-question__body">
-                <p>Aさん一人では40日間、Bさん一人では30日間、Cさん一人では20日間かかる仕事がある。この仕事を三人が共同で行った場合、この仕事の開始から終了までに要する日数は最短で何日間か、整数で求めなさい。ただし、各作業員の作業能力は一定である。</p>
+                <p>
+                  Aさん一人では40日間、Bさん一人では30日間、Cさん一人では20日間かかる仕事がある。この仕事を三人が共同で行った場合、この仕事の開始から終了までに要する日数は最短で何日間か、整数で求めなさい。ただし、各作業員の作業能力は一定である。
+                </p>
               </blockquote>
               <p class="explanation-text">仕事全体を１とすると、A・B・Cの１日当たりの作業量はそれぞれ１/40、１/30、１/20となる。３人で同時に作業すれば、１日当たりの作業量は次のとおり。
-                </p>
+              </p>
               <p class="explanation-text">１/40＋１/30＋１/20＝３/120＋４/120＋６/120＝13/120。</p>
               <p class="explanation-text">１÷(13/120)＝120/13＝9.2307…日。終了までの日数を整数で答えるので、小数部分を切り上げる。９日では仕事が終了しない。</p>
               <div class="answer-red-bold-underline">問題文に基づく解答：10日間</div>
               <div class="answer-red-bold-underline">公式資料末尾の解答：18日間</div>
               <aside aria-label="注意・補足" class="exam-tip">注意：３人が同時に作業し、能力が一定という問題の条件では10日となる。18日を導く条件は問題文に示されていない。
-                </aside>
+              </aside>
               <div class="content-title-orange">５．</div>
               <blockquote class="official-question__body">
-                <p>３台の処理装置からなる並列システムがあり、１台以上の処理装置が正常に稼働していればシステムは稼働する。各装置の稼働率がいずれも0.85であるときのシステム全体の稼働率。ただし，小数第３位未満を四捨五入して，小数第３位まで答えなさい。</p>
+                <p>
+                  ３台の処理装置からなる並列システムがあり、１台以上の処理装置が正常に稼働していればシステムは稼働する。各装置の稼働率がいずれも0.85であるときのシステム全体の稼働率。ただし，小数第３位未満を四捨五入して，小数第３位まで答えなさい。
+                </p>
               </blockquote>
               <p class="explanation-text">
                 ３台のうち１台以上が稼働すればシステムが稼働する。全台が停止する場合だけシステムが停止する。各装置の稼働・停止が独立しているものとすると、１台の停止確率は１−0.85＝0.15である。</p>
@@ -2162,7 +2336,7 @@ public class Program2 {
               <div class="answer-red-bold-underline">問題文に基づく解答：0.997（独立を仮定）</div>
               <div class="answer-red-bold-underline">公式資料末尾の解答：0.999</div>
               <aside aria-label="注意・補足" class="exam-tip">注意：稼働率0.85の装置３台を独立した並列構成にした場合の計算結果は0.997である。公式訂正が確認できるまでは区別する。
-                </aside>
+              </aside>
             </section>
             <section class="question-section reveal" id="programming-group-12">
               <div class="question-main-title">
@@ -2175,7 +2349,9 @@ public class Program2 {
               <div class="content-title-orange">１．</div>
               <blockquote class="official-question__body">
                 <p>次の図は、乗客がICカードによって駅の自動改札機を通る振る舞いを表したものである。このように、オブジェクト間のやり取りを時系列で表す図の名称として適切なものを選び、記号で答えなさい。</p>
-                <svg aria-label="乗客・改札・ICカードシステムのやり取り" font-family="inherit" font-size="14" height="290" role="img" style="max-width:100%;height:auto" viewBox="0 0 460 290" width="460" xmlns="http://www.w3.org/2000/svg">
+                <svg aria-label="乗客・改札・ICカードシステムのやり取り" font-family="inherit" font-size="14" height="290" role="img"
+                  style="max-width:100%;height:auto" viewBox="0 0 460 290" width="460"
+                  xmlns="http://www.w3.org/2000/svg">
                   <title>乗客・改札・ICカードシステムのやり取り</title>
                   <g fill="none" stroke="currentColor" stroke-width="1.2">
                     <circle cx="65" cy="20" r="9"></circle>
@@ -2187,32 +2363,43 @@ public class Program2 {
                     <rect fill="white" height="140" width="10" x="211" y="95"></rect>
                     <rect fill="white" height="118" width="10" x="372" y="117"></rect>
                     <path d="M70 105 H211 l-8 -4 m8 4 l-8 4 M221 135 H372 l-8 -4 m8 4 l-8 4"></path>
-                    <path d="M372 185 H221 l8 -4 m-8 4 l8 4 M211 215 H70 l8 -4 m-8 4 l8 4" stroke-dasharray="5 3"></path>
+                    <path d="M372 185 H221 l8 -4 m-8 4 l8 4 M211 215 H70 l8 -4 m-8 4 l8 4" stroke-dasharray="5 3">
+                    </path>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="12" text-anchor="middle" x="65" y="77">乗客</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="216" y="30">改札</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="12" text-anchor="middle" x="377" y="30">ICカードシステム</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="139" y="91">ICカードをタッチする</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="12" text-anchor="middle" x="296" y="122">残高を確認</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="12" text-anchor="middle" x="296" y="172">料金引き落とし</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="12" text-anchor="middle" x="140" y="202">改札の扉が開く</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="12" text-anchor="middle" x="65"
+                    y="77">乗客</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="216"
+                    y="30">改札</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="12" text-anchor="middle" x="377"
+                    y="30">ICカードシステム</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="11" text-anchor="middle" x="139"
+                    y="91">ICカードをタッチする</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="12" text-anchor="middle" x="296"
+                    y="122">残高を確認</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="12" text-anchor="middle" x="296"
+                    y="172">料金引き落とし</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="12" text-anchor="middle" x="140"
+                    y="202">改札の扉が開く</text>
                 </svg>
-                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=69" rel="noopener noreferrer" target="_blank">公式PDFの図表を確認する（冊子67ページ）</a></p>
+                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=69"
+                    rel="noopener noreferrer" target="_blank">公式PDFの図表を確認する（冊子67ページ）</a></p>
                 <p>ア．シーケンス図<br>
-イ．クラス図<br>
-ウ．ベン図</p>
+                  イ．クラス図<br>
+                  ウ．ベン図</p>
               </blockquote>
               <p class="explanation-text">ア．シーケンス図はオブジェクト間のやり取りを時系列で表す。<br>
-イ．クラス図はクラスの構造や関係を表す。<br>
-ウ．ベン図は集合の関係を表す。</p>
+                イ．クラス図はクラスの構造や関係を表す。<br>
+                ウ．ベン図は集合の関係を表す。</p>
               <p class="explanation-text">
                 乗客、改札機、ICカードシステムなどの間でどのようなメッセージがどの順序でやり取りされるかを表す図である。縦方向に時間の経過、横方向にオブジェクト等を配置する。クラス図はクラスの構造や関係、ベン図は集合の関係を表現する。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">解答例：ア．シーケンス図</div>
               <div class="content-title-orange">２．</div>
               <blockquote class="official-question__body">
                 <p>次の図は、本と図鑑の対応関係を表したものである。このように、システムの構成要素の関係を表現するために用いられる図の名称として適切なものを選び、記号で答えなさい。</p>
-                <svg aria-label="本と図鑑の対応関係" font-family="inherit" font-size="14" height="120" role="img" style="max-width:100%;height:auto" viewBox="0 0 320 120" width="320" xmlns="http://www.w3.org/2000/svg">
+                <svg aria-label="本と図鑑の対応関係" font-family="inherit" font-size="14" height="120" role="img"
+                  style="max-width:100%;height:auto" viewBox="0 0 320 120" width="320"
+                  xmlns="http://www.w3.org/2000/svg">
                   <title>本と図鑑の対応関係</title>
                   <g fill="none" stroke="currentColor" stroke-width="1.3">
                     <rect height="68" width="90" x="25" y="25"></rect>
@@ -2220,20 +2407,23 @@ public class Program2 {
                     <path d="M25 48 H115 M25 70 H115 M205 48 H295 M205 70 H295 M133 59 H205"></path>
                     <polygon points="115,59 133,50 133,68"></polygon>
                   </g>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="70" y="36">本</text>
-                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="250" y="36">図鑑</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="70"
+                    y="36">本</text>
+                  <text dominant-baseline="middle" fill="currentColor" font-size="14" text-anchor="middle" x="250"
+                    y="36">図鑑</text>
                 </svg>
-                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=69" rel="noopener noreferrer" target="_blank">公式PDFの図表を確認する（冊子67ページ）</a></p>
+                <p><a class="text-link" href="https://zensho.or.jp/websystem/joho_sampletest_2.pdf#page=69"
+                    rel="noopener noreferrer" target="_blank">公式PDFの図表を確認する（冊子67ページ）</a></p>
                 <p>ア．クラス図<br>
-イ．シーケンス図<br>
-ウ．ベン図</p>
+                  イ．シーケンス図<br>
+                  ウ．ベン図</p>
               </blockquote>
               <p class="explanation-text">ア．クラス図は構成要素の属性・操作・関係を表現する。<br>
-イ．シーケンス図は時系列のやり取りを表現する。<br>
-ウ．ベン図は集合間の関係を表現する。</p>
+                イ．シーケンス図は時系列のやり取りを表現する。<br>
+                ウ．ベン図は集合間の関係を表現する。</p>
               <p class="explanation-text">
                 クラス図はシステムを構成するクラスの属性・操作・クラス間の関係を表現する。図では図鑑から本への白抜き三角形の矢印が描かれている。これは一般に汎化（継承）を表し、図鑑が本の一種であるという関係を示している。時系列のやり取りを表すシーケンス図とは異なる。
-                </p>
+              </p>
               <div class="answer-red-bold-underline">解答例：ア．クラス図</div>
             </section>
           </main>
@@ -2266,17 +2456,17 @@ public class Program2 {
               </ul>
               <p class="exam-toc-label">問題別解説</p>
               <ol class="exam-toc-questions">
-                  <li><a href="#programming-group-2">【１】</a></li>
-                  <li><a href="#programming-group-3">【２】</a></li>
-                  <li><a href="#programming-group-4">【３】</a></li>
-                  <li><a href="#programming-group-5">【４】</a></li>
-                  <li><a href="#programming-group-6">【５】</a></li>
-                  <li><a href="#programming-group-7">【６】</a></li>
-                  <li><a href="#programming-group-8">【７】</a></li>
-                  <li><a href="#programming-group-10" aria-label="参考❶【２】">❶</a></li>
-                  <li><a href="#programming-group-11" aria-label="参考❷【３】">❷</a></li>
-                  <li><a href="#programming-group-12" aria-label="参考❸【３】">❸</a></li>
-                </ol>
+                <li><a href="#programming-group-2">【１】</a></li>
+                <li><a href="#programming-group-3">【２】</a></li>
+                <li><a href="#programming-group-4">【３】</a></li>
+                <li><a href="#programming-group-5">【４】</a></li>
+                <li><a href="#programming-group-6">【５】</a></li>
+                <li><a href="#programming-group-7">【６】</a></li>
+                <li><a href="#programming-group-8">【７】</a></li>
+                <li><a href="#programming-group-10" aria-label="参考❶【２】">❶</a></li>
+                <li><a href="#programming-group-11" aria-label="参考❷【３】">❷</a></li>
+                <li><a href="#programming-group-12" aria-label="参考❸【３】">❸</a></li>
+              </ol>
             </nav>
           </aside>
         </section>
@@ -2290,7 +2480,7 @@ public class Program2 {
     </svg>
     <span>上へ</span>
   </button>
-  <div data-include="footer" data-zns-exam="information-programming"></div>
+  <div data-include="footer" data-footer-variant="exam"></div>
   <script>
     (() => {
       const topButton = document.getElementById('pageTopButton');

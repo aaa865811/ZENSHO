@@ -1,0 +1,316 @@
+@import url('https://fonts.googleapis.com/css2?family=BIZ+UDGothic:wght@400;700&display=swap');
+
+.lp-page {
+    margin: 0;
+    color: #20242a;
+    background: #fff;
+    font-family: 'BIZ UDGothic', 'Yu Gothic', sans-serif;
+    line-height: 1.8;
+    overflow-wrap: anywhere
+}
+
+.lp-page * {
+    box-sizing: border-box
+}
+
+.lp-page img {
+    display: block;
+    max-width: 100%;
+    height: auto
+}
+
+.lp-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #eefff1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px max(20px, calc((100% - 1120px)/2));
+    min-height: 64px;
+    border-bottom: 1px solid #c9e1d0
+}
+
+.lp-logo {
+    width: min(40%, 320px);
+    min-width: 0
+}
+
+.lp-logo img {
+    max-height: 55px;
+    object-fit: contain;
+    object-position: left center
+}
+
+.lp-wrap {
+    width: min(1120px, calc(100% - 40px));
+    margin-inline: auto
+}
+
+.lp-hero {
+    background: #eefff1;
+    padding: clamp(42px, 8vw, 100px) 0
+}
+
+.lp-split {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: clamp(24px, 5vw, 64px);
+    align-items: center
+}
+
+.lp-page h1,
+.lp-page h2,
+.lp-page h3 {
+    line-height: 1.4;
+    color: #004d25
+}
+
+.lp-page h1 {
+    font-size: clamp(30px, 4.7vw, 58px);
+    margin: 12px 0 22px;
+    letter-spacing: -.035em
+}
+
+.lp-page h2 {
+    font-size: clamp(24px, 3.3vw, 36px);
+    margin: 8px 0 24px
+}
+
+.lp-page h3 {
+    font-size: 20px;
+    margin: 8px 0
+}
+
+.lp-kicker {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    color: #235a9f;
+    margin: 0 0 8px
+}
+
+.lp-lead {
+    font-size: clamp(16px, 1.8vw, 20px)
+}
+
+.lp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #004d25;
+    color: white !important;
+    text-decoration: none;
+    border: 2px solid #004d25;
+    border-radius: 6px;
+    padding: 12px 20px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center
+}
+
+.lp-btn:hover {
+    background: #17643b
+}
+
+.lp-outline {
+    background: white;
+    color: #004d25 !important
+}
+
+.lp-outline:hover {
+    background: #e1f2e6
+}
+
+.lp-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 28px
+}
+
+.lp-demo {
+    background: white;
+    border: 1px solid #c9e1d0;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 12px 36px #004d2514
+}
+
+.lp-demo-head {
+    border-bottom: 1px solid #d8dee8;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #004d25
+}
+
+.lp-demo-head span {
+    float: right;
+    font-size: 11px;
+    color: #667085
+}
+
+.lp-demo h2 {
+    font-size: 23px
+}
+
+.lp-entry {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid #d8dee8;
+    border-radius: 5px;
+    font-size: 14px
+}
+
+.lp-entry div {
+    padding: 12px
+}
+
+.lp-entry div+div {
+    border-left: 1px solid #d8dee8
+}
+
+.lp-note {
+    background: #eaf2fc;
+    color: #235a9f;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: bold
+}
+
+.lp-section {
+    padding-block: clamp(40px, 7vw, 84px);
+    scroll-margin-top: 90px
+}
+
+.lp-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px
+}
+
+.lp-grid article {
+    padding: 24px;
+    border: 1px solid #d8dee8;
+    border-top: 3px solid #235a9f;
+    border-radius: 7px;
+    background: white
+}
+
+.lp-num {
+    font-size: 28px;
+    color: #235a9f;
+    font-weight: bold
+}
+
+.lp-band {
+    background: #f4f8f5
+}
+
+.lp-blue {
+    background: #eaf2fc
+}
+
+.lp-exams {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px
+}
+
+.lp-exams span,
+.lp-route span {
+    background: white;
+    border: 1px solid #d8dee8;
+    border-radius: 6px;
+    padding: 16px;
+    text-align: center;
+    font-weight: bold;
+    color: #235a9f
+}
+
+.lp-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    padding-left: 24px
+}
+
+.lp-steps li::marker {
+    color: #235a9f;
+    font-weight: bold
+}
+
+.lp-route {
+    display: grid;
+    gap: 8px;
+    text-align: center;
+    color: #235a9f
+}
+
+.lp-final {
+    background: #004d25;
+    color: white;
+    padding: 52px 0;
+    text-align: center
+}
+
+.lp-final h2 {
+    color: white
+}
+
+.lp-white {
+    background: white;
+    color: #004d25 !important;
+    border-color: white
+}
+
+.lp-white:hover {
+    background: #eefff1
+}
+
+.lp-page .site-footer {
+    margin-top: 0
+}
+
+.lp-page a:focus-visible {
+    outline: 3px solid #235a9f;
+    outline-offset: 3px
+}
+
+@media(max-width:700px) {
+
+    .lp-split,
+    .lp-grid,
+    .lp-steps {
+        grid-template-columns: 1fr
+    }
+
+    .lp-exams {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .lp-header {
+        padding: 8px 12px;
+        gap: 8px
+    }
+
+    .lp-header .lp-btn {
+        font-size: 12px;
+        padding: 8px
+    }
+
+    .lp-actions .lp-btn {
+        width: 100%
+    }
+
+    .lp-demo {
+        padding: 18px
+    }
+
+    .lp-grid article {
+        padding: 18px
+    }
+}
